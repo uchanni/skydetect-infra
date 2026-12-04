@@ -1,0 +1,20 @@
+{
+  "template": "skyd-ai-20261204164718490500000001",
+  "members": [
+    {
+      "vm": "skyd-ai-99gp",
+      "id": "5229495360241487950",
+      "zone": "asia-northeast3-b",
+      "state": "RUNNING",
+      "action": "NONE",
+      "template": "skyd-ai-20261204164718490500000001"
+    }
+  ],
+  "machine": "e2-standard-4",
+  "os_image": "debian-12-bookworm-v20261202",
+  "M1_os_image": "debian-12-bookworm-v20261202",
+  "same_OS_image": true,
+  "M1_zone": "asia-northeast3-a",
+  "client": "operator laptop, public HTTPS; access network identity not independently verified",
+  "camera": false
+}

@@ -1,0 +1,25 @@
+{
+  "start": "2026-12-05T01:56:02.082+09:00",
+  "end": "2026-12-05T02:00:29.086+09:00",
+  "metric": "compute.googleapis.com/instance/cpu/utilization",
+  "member_ids": [
+    "5229495360241487950"
+  ],
+  "series": [
+    {
+      "vm_id": "5229495360241487950",
+      "zone": "asia-northeast3-b",
+      "points": [
+        {
+          "time": "2026-12-04T16:57:00Z",
+          "cpu_pct": 69.9046
+        },
+        {
+          "time": "2026-12-04T16:58:00Z",
+          "cpu_pct": 73.6375
+        }
+      ]
+    }
+  ],
+  "samples": 2
+}

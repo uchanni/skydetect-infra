@@ -1,0 +1,63 @@
+{
+  "phase": "P2",
+  "started": "2026-12-05T01:47:04+09:00",
+  "finished": "2026-12-05T01:47:04+09:00",
+  "sha256": "0f450d4cc5b6d920a33849336a133165c75c5675cba4148d7f3b76b79c83dc20",
+  "actions": {
+    "google_compute_instance_template.service[\"ai\"]": [
+      "create",
+      "delete"
+    ],
+    "google_compute_region_instance_group_manager.service[\"ai\"]": [
+      "update"
+    ]
+  },
+  "counts": {
+    "create": 1,
+    "update": 1,
+    "delete": 1
+  },
+  "address_actions_match": true,
+  "changed_fields": {
+    "google_compute_instance_template.service[\"ai\"]": [
+      "confidential_instance_config",
+      "creation_timestamp",
+      "description",
+      "disk",
+      "id",
+      "instance_description",
+      "key_revocation_action_type",
+      "metadata_fingerprint",
+      "metadata_startup_script",
+      "min_cpu_platform",
+      "name",
+      "network_interface",
+      "numeric_id",
+      "scheduling",
+      "self_link",
+      "self_link_unique",
+      "tags_fingerprint"
+    ],
+    "google_compute_region_instance_group_manager.service[\"ai\"]": [
+      "version"
+    ]
+  },
+  "inputs": {
+    "enable_camera": false,
+    "group_sizes": {
+      "app": 2,
+      "ai": 1
+    },
+    "autoheal": {
+      "app": true,
+      "ai": false
+    },
+    "ai_storage": "local",
+    "retain_ai_repair_check": false,
+    "image_digests": {
+      "ai": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+      "app": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+    }
+  },
+  "data_reads": []
+}

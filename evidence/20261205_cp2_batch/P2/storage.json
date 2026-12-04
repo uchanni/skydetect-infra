@@ -1,0 +1,11 @@
+[
+  {
+    "vm": "skyd-ai-99gp",
+    "zone": "asia-northeast3-b",
+    "mounts": [
+      "/var/lib/skydetect-ai-local/storage -> /app/storage",
+      "/var/lib/skydetect-ai-local/artifacts -> /app/artifacts"
+    ],
+    "fstype": "ext4"
+  }
+]
