@@ -1,0 +1,33 @@
+{
+  "verify_started": "2026-12-04T18:51:33+09:00",
+  "verify_finished": "2026-12-04T18:51:45+09:00",
+  "managed_resources": [
+    "google_artifact_registry_repository.images",
+    "google_billing_budget.monthly[0]",
+    "google_project_service.apis[\"artifactregistry.googleapis.com\"]",
+    "google_project_service.apis[\"billingbudgets.googleapis.com\"]",
+    "google_project_service.apis[\"cloudresourcemanager.googleapis.com\"]",
+    "google_project_service.apis[\"compute.googleapis.com\"]",
+    "google_project_service.apis[\"iam.googleapis.com\"]",
+    "google_project_service.apis[\"iap.googleapis.com\"]",
+    "google_project_service.apis[\"logging.googleapis.com\"]",
+    "google_project_service.apis[\"monitoring.googleapis.com\"]",
+    "google_project_service.apis[\"secretmanager.googleapis.com\"]",
+    "google_project_service.apis[\"servicenetworking.googleapis.com\"]",
+    "google_project_service.apis[\"sqladmin.googleapis.com\"]",
+    "google_storage_bucket.tfstate"
+  ],
+  "verified_project_budget": {
+    "currency": "KRW",
+    "monthly_amount": 50000,
+    "thresholds": [
+      0.5,
+      0.9,
+      1
+    ],
+    "single_project_scope_verified": true
+  },
+  "verification_command": "terraform plan -input=false -detailed-exitcode -no-color",
+  "terraform_plan_exit": 0,
+  "result": "No changes. Your infrastructure matches the configuration."
+}

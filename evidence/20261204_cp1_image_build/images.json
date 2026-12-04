@@ -1,0 +1,21 @@
+{
+  "verify_start_kst": "2026-12-04T18:57:24+09:00",
+  "verify_end_kst": "2026-12-04T18:57:29+09:00",
+  "script_sha256": "4c956da81b18fadc7aeafe2f65ea1d3972150705d2479f02326d3b71a3cff897",
+  "images": [
+    {
+      "tag": "skydetect-local/backend:3be7836",
+      "id": "sha256:e0dabcb2782ba3ed37b60610e80e8bffb37aaa17fc0c98173c7aa28d48e79203",
+      "platform": "linux/amd64",
+      "source_commit": "3be783658820bebdfb43fbd1e5908d8dbf22f96b",
+      "jar_sha256": "3bd8db88f54de568dd176d6c027a30cec35aa6e16592c4debd22af7665a42bdf"
+    },
+    {
+      "tag": "skydetect-local/ai-multirocket:11eb0e7",
+      "id": "sha256:63c8b7e079582192a50917d78e3a2af0005c5cc43e467385d5360fdf43fe5da6",
+      "platform": "linux/amd64",
+      "source_commit": "11eb0e79070f3421e1605f67efed39c2a4287758",
+      "model_sha256": "50aad05fa4fdad4d3ee7fbdcddb18677db1e320cd5a0aeb2be0b28bf3054d667"
+    }
+  ]
+}

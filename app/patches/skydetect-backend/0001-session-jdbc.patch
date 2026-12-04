@@ -1,0 +1,25 @@
+--- a/build.gradle
++++ b/build.gradle
+@@ -21,4 +21,5 @@
+ 	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+ 	implementation 'org.springframework.boot:spring-boot-starter-security'
++	implementation 'org.springframework.boot:spring-boot-starter-session-jdbc'
+ 	implementation 'org.springframework.boot:spring-boot-starter-mail'
+ 	implementation 'org.springframework.boot:spring-boot-starter-validation'
+--- a/src/main/resources/application.yaml
++++ b/src/main/resources/application.yaml
+@@ -7,4 +7,8 @@
+   config:
+     import: optional:application-local.yaml
++
++  session:
++    jdbc:
++      initialize-schema: always
+ 
+   datasource:
+@@ -42,4 +46,5 @@
+       timeout: 30m
+       cookie:
++        name: JSESSIONID
+         http-only: true
+         same-site: lax

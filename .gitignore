@@ -1,0 +1,33 @@
+# Terraform: state와 실제 값은 저장소·제출물에 넣지 않는다 (과제 감점 항목)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+crash.log
+.terraform.lock.hcl.bak
+
+# 시크릿·로컬 설정
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*-key.json
+kubeconfig
+
+# 팀 저장소 clone, 빌드 산출물 (팀 코드는 커밋하지 않는다)
+.build/
+node_modules/
+
+# 측정 원본 중 큰 파일
+*.mp4
+*.mov
+results/raw/
+
+.DS_Store
+
+# plan JSON에는 시크릿이 들어갈 수 있다
+plan.json
+*.plan.json

@@ -1,0 +1,55 @@
+{
+  "started_utc": "2026-12-04T10:00:52+00:00",
+  "finished_utc": "2026-12-04T10:01:20+00:00",
+  "source_commit": "3be783658820bebdfb43fbd1e5908d8dbf22f96b",
+  "backend_image_id": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8",
+  "mysql_version": "8.4.13",
+  "app_instances": 2,
+  "checks": [
+    {
+      "check": "B anonymous GET /me",
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "check": "A anonymous GET /me",
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "check": "A login",
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "check": "A authenticated test user",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "DB security context rows",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "B GET /me with only A session cookie",
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "check": "B authenticated same principal and role",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "B logout",
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "check": "A GET /me after B logout",
+      "actual": 401,
+      "expected": 401
+    }
+  ]
+}
