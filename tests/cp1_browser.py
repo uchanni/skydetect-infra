@@ -174,6 +174,8 @@ def main():
             page = context.new_page()
             page.set_default_timeout(30000)
             page.goto(site, wait_until="domcontentloaded")
+            page.get_by_role("button", name="한국어", exact=True).click()
+            page.wait_for_function('document.documentElement.lang === "ko"')
             response = context.request.get(site + "/api/auth/me", max_redirects=0)
             assert response.status == 401
             for prefix in ["/ai", "/ai-minirocket"]:
