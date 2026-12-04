@@ -1,0 +1,72 @@
+{
+  "started_kst": "2026-12-04T19:21:41+09:00",
+  "finished_kst": "2026-12-04T19:22:06+09:00",
+  "gateway_template_sha256": "be5e9f5054a50b4f048f699f98b6826d684a9086d4181e03a47c0a10d73854c5",
+  "nginx": "nginx@sha256:552e7481ca93ffccd046aa658dbbed22caefbc09c66fa7cd247cbb90b8a5c609",
+  "images": {
+    "ai-multirocket": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+    "backend": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+  },
+  "checks": [
+    {
+      "check": "Spring ready",
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "check": "/ai anonymous",
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "check": "/ai-minirocket anonymous",
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "check": "Public signup disabled",
+      "actual": 403,
+      "expected": 403
+    },
+    {
+      "check": "Anonymous session",
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "check": "Operator login",
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "check": "JSESSIONID Secure and HttpOnly",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "/ai operator GET",
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "check": "/ai operator POST empty upload reaches FastAPI validation",
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "check": "/ai-minirocket operator GET",
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "check": "/ai-minirocket operator POST empty upload reaches FastAPI validation",
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "check": "Spring stopped, readiness fails",
+      "actual": 502,
+      "expected": 502
+    }
+  ]
+}
