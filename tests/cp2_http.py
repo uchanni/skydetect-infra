@@ -168,7 +168,15 @@ def download(client, base, url, row):
 
 def job(index, client, base, clip, peer=None):
     fixture, data, content_type = clip
-    row = {"attempt": index, "started": now(), "passed": False, "stage": "upload"}
+    row = {
+        "attempt": index,
+        "started": now(),
+        "passed": False,
+        "stage": "upload",
+        "upload_s": None,
+        "analysis_s": None,
+        "download_s": None,
+    }
     start = time.monotonic()
     try:
         with client.open(
@@ -181,6 +189,7 @@ def job(index, client, base, clip, peer=None):
         ) as response:
             uploaded = json.load(response)
             row["upload_status"] = response.status
+        row["upload_s"] = round(time.monotonic() - start, 3)
         row["stage"] = "analyze"
         settings = {
             "source_video_id": uploaded["source_video_id"],
@@ -217,7 +226,9 @@ def job(index, client, base, clip, peer=None):
         )
         row["stage"] = "download"
         overlay = result["download_urls"]["overlay"]
+        download_started = time.monotonic()
         info, finished = download(client, base, overlay, row)
+        row["download_s"] = round(finished - download_started, 3)
         row.update(overlay=info, end_to_end_s=round(finished - start, 3))
         if info["frames"] != int(fixture["stream"]["nb_frames"]):
             raise ValueError("Incomplete overlay")
