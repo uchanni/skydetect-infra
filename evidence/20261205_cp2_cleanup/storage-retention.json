@@ -1,0 +1,17 @@
+[
+  {
+    "tier": "ai",
+    "soft_deleted_at": "2026-12-04T15:03:41.630Z",
+    "hard_delete_at": "2026-12-11T15:04:40.783Z"
+  },
+  {
+    "tier": "clips",
+    "soft_deleted_at": "2026-12-04T15:03:39.353Z",
+    "hard_delete_at": "2026-12-11T15:04:39.050Z"
+  },
+  {
+    "tier": "web",
+    "soft_deleted_at": "2026-12-04T15:03:33.144Z",
+    "hard_delete_at": "2026-12-11T15:04:32.315Z"
+  }
+]

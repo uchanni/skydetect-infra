@@ -1,0 +1,30 @@
+{
+  "verified_kst": "2026-12-05T00:07:43+09:00",
+  "bootstrap_addresses": [
+    "google_artifact_registry_repository.images",
+    "google_billing_budget.monthly[0]",
+    "google_project_service.apis[\"artifactregistry.googleapis.com\"]",
+    "google_project_service.apis[\"billingbudgets.googleapis.com\"]",
+    "google_project_service.apis[\"cloudresourcemanager.googleapis.com\"]",
+    "google_project_service.apis[\"compute.googleapis.com\"]",
+    "google_project_service.apis[\"iam.googleapis.com\"]",
+    "google_project_service.apis[\"iap.googleapis.com\"]",
+    "google_project_service.apis[\"logging.googleapis.com\"]",
+    "google_project_service.apis[\"monitoring.googleapis.com\"]",
+    "google_project_service.apis[\"secretmanager.googleapis.com\"]",
+    "google_project_service.apis[\"servicenetworking.googleapis.com\"]",
+    "google_project_service.apis[\"sqladmin.googleapis.com\"]",
+    "google_storage_bucket.tfstate"
+  ],
+  "bootstrap_managed_count": 14,
+  "bootstrap_deployed_config_plan_exit": 0,
+  "state_bucket_active": true,
+  "registry_packages": [
+    "ai-multirocket",
+    "backend"
+  ],
+  "verified_deployment_digests": {
+    "ai-multirocket": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+    "backend": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+  }
+}

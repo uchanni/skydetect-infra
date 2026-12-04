@@ -1,0 +1,15 @@
+{
+  "plan_sha256": "4610fe535b231cb8433ed8d2dc49cb5b1ac36ce39e2bf41a75d3b4d9cbbae8ab",
+  "apply_started_kst": "2026-12-04T23:59:56+0900",
+  "apply_ended_kst": "2026-12-05T00:07:07+0900",
+  "verified_kst": "2026-12-05T00:07:43+09:00",
+  "created": 0,
+  "changed": 0,
+  "destroyed": 62,
+  "active_test_resources_found": 0,
+  "main_state_entries": 0,
+  "bootstrap_managed_resources": 14,
+  "images_verified": 2,
+  "cp2_first_apply_start_kst": "2026-12-04T21:23:18+0900",
+  "cp2_first_apply_to_cleanup_end_seconds": 9829
+}
