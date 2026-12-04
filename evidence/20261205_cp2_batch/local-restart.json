@@ -1,0 +1,61 @@
+{
+  "start": "2026-12-05T00:20:41+09:00",
+  "runtime": "29.2.1",
+  "image": "skydetect-local/ai-multirocket@sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+  "isolation": "Docker Desktop, linux/amd64, --network none, no mounts",
+  "cases": [
+    {
+      "candidate": "stop",
+      "before": {
+        "time": "2026-12-05T00:21:12+09:00",
+        "state": "running",
+        "exit": 0,
+        "restart_count": 0,
+        "policy": "on-failure"
+      },
+      "after": {
+        "time": "2026-12-05T00:21:28+09:00",
+        "state": "exited",
+        "exit": 0,
+        "restart_count": 0,
+        "policy": "on-failure"
+      },
+      "manual_start_health": 200
+    },
+    {
+      "candidate": "kill",
+      "before": {
+        "time": "2026-12-05T00:21:58+09:00",
+        "state": "running",
+        "exit": 0,
+        "restart_count": 0,
+        "policy": "on-failure"
+      },
+      "after": {
+        "time": "2026-12-05T00:22:13+09:00",
+        "state": "exited",
+        "exit": 137,
+        "restart_count": 0,
+        "policy": "on-failure"
+      }
+    },
+    {
+      "candidate": "process_exit_control",
+      "before": {
+        "time": "2026-12-05T00:22:13+09:00",
+        "state": "running",
+        "exit": 0,
+        "restart_count": 0,
+        "policy": "on-failure"
+      },
+      "after": {
+        "time": "2026-12-05T00:22:28+09:00",
+        "state": "running",
+        "exit": 0,
+        "restart_count": 1,
+        "policy": "on-failure"
+      }
+    }
+  ],
+  "last_observed": "2026-12-05T00:22:28+09:00"
+}

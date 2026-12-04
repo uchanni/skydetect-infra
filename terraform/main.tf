@@ -11,6 +11,7 @@ locals {
 
 module "network" {
   source          = "./modules/network"
+  enable_camera   = var.enable_camera
   name            = var.name
   region          = var.region
   publisher_cidrs = var.publisher_cidrs
@@ -18,6 +19,7 @@ module "network" {
 
 module "iam" {
   source              = "./modules/iam"
+  roles               = var.enable_camera ? ["app", "ai", "camera"] : ["app", "ai"]
   name                = var.name
   project_id          = var.project_id
   region              = var.region
@@ -39,6 +41,7 @@ module "database" {
 
 module "storage" {
   source           = "./modules/storage"
+  enable_camera    = var.enable_camera
   name             = var.name
   project_id       = var.project_id
   region           = var.region

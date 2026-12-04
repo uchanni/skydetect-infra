@@ -32,7 +32,7 @@ resource "google_storage_bucket_iam_member" "web_public" {
 }
 
 resource "google_storage_bucket" "private" {
-  for_each = toset(["ai", "clips"])
+  for_each = toset(var.enable_camera ? ["ai", "clips"] : ["ai"])
 
   name                        = "${local.prefix}-${each.value}"
   location                    = var.region
@@ -73,13 +73,25 @@ resource "google_storage_bucket_iam_member" "ai_rw" {
   member = "serviceAccount:${var.service_accounts["ai"]}"
 }
 
+moved {
+  from = google_storage_bucket_iam_member.clips_rw
+  to   = google_storage_bucket_iam_member.clips_rw[0]
+}
+
 resource "google_storage_bucket_iam_member" "clips_rw" {
+  count  = var.enable_camera ? 1 : 0
   bucket = google_storage_bucket.private["clips"].name
   role   = "roles/storage.objectUser"
   member = "serviceAccount:${var.service_accounts["camera"]}"
 }
 
+moved {
+  from = google_storage_bucket_iam_member.clips_ro
+  to   = google_storage_bucket_iam_member.clips_ro[0]
+}
+
 resource "google_storage_bucket_iam_member" "clips_ro" {
+  count  = var.enable_camera ? 1 : 0
   bucket = google_storage_bucket.private["clips"].name
   role   = "roles/storage.objectViewer"
   member = "serviceAccount:${var.service_accounts["app"]}"

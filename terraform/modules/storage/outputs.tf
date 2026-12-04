@@ -7,5 +7,5 @@ output "ai_bucket" {
 }
 
 output "clips_bucket" {
-  value = google_storage_bucket.private["clips"].name
+  value = var.enable_camera ? google_storage_bucket.private["clips"].name : null
 }

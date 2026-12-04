@@ -1,0 +1,54 @@
+{
+  "method": "preceding 60s comparison windows; reconstructed HTTP intervals from request starts and reported durations, rounded to ms; overlap denotes client wall time, not attributed CPU time",
+  "windows": [
+    {
+      "minute_end": "2026-12-04T14:45:00Z",
+      "cpu_pct": 62.208,
+      "upload_overlap_s": 6.718,
+      "analysis_overlap_s": 8.295,
+      "download_overlap_s": 0
+    },
+    {
+      "minute_end": "2026-12-04T14:46:00Z",
+      "cpu_pct": 63.393,
+      "upload_overlap_s": 19.745,
+      "analysis_overlap_s": 38.03,
+      "download_overlap_s": 2.075
+    },
+    {
+      "minute_end": "2026-12-04T14:47:00Z",
+      "cpu_pct": 60.065,
+      "upload_overlap_s": 17.601,
+      "analysis_overlap_s": 40.317,
+      "download_overlap_s": 1.954
+    },
+    {
+      "minute_end": "2026-12-04T14:48:00Z",
+      "cpu_pct": 60.725,
+      "upload_overlap_s": 15.528,
+      "analysis_overlap_s": 43.144,
+      "download_overlap_s": 1.227
+    },
+    {
+      "minute_end": "2026-12-04T14:49:00Z",
+      "cpu_pct": 62.193,
+      "upload_overlap_s": 20.365,
+      "analysis_overlap_s": 37.517,
+      "download_overlap_s": 1.951
+    },
+    {
+      "minute_end": "2026-12-04T14:50:00Z",
+      "cpu_pct": 63.802,
+      "upload_overlap_s": 19.433,
+      "analysis_overlap_s": 38.568,
+      "download_overlap_s": 1.814
+    },
+    {
+      "minute_end": "2026-12-04T14:51:00Z",
+      "cpu_pct": 60.948,
+      "upload_overlap_s": 19.459,
+      "analysis_overlap_s": 38.497,
+      "download_overlap_s": 1.879
+    }
+  ]
+}

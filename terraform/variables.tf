@@ -47,3 +47,9 @@ variable "retention_days" {
   type    = number
   default = 30
 }
+
+variable "enable_camera" {
+  description = "카메라 연동용 네트워크·권한·저장소를 생성한다."
+  type        = bool
+  default     = false
+}

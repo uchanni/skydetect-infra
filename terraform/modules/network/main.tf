@@ -22,7 +22,7 @@ resource "google_compute_network" "vpc" {
 }
 
 resource "google_compute_subnetwork" "subnets" {
-  for_each = var.subnet_cidrs
+  for_each = { for role, cidr in var.subnet_cidrs : role => cidr if var.enable_camera || role != "camera" }
 
   name                     = "${var.name}-${each.key}"
   region                   = var.region
@@ -89,7 +89,7 @@ resource "google_compute_firewall" "internal_to_ai" {
   name        = "${var.name}-allow-internal-to-ai"
   network     = google_compute_network.vpc.id
   direction   = "INGRESS"
-  source_tags = ["app", "camera"]
+  source_tags = var.enable_camera ? ["app", "camera"] : ["app"]
   target_tags = ["ai"]
 
   allow {
@@ -98,7 +98,13 @@ resource "google_compute_firewall" "internal_to_ai" {
   }
 }
 
+moved {
+  from = google_compute_firewall.app_to_camera
+  to   = google_compute_firewall.app_to_camera[0]
+}
+
 resource "google_compute_firewall" "app_to_camera" {
+  count       = var.enable_camera ? 1 : 0
   name        = "${var.name}-allow-app-to-camera"
   network     = google_compute_network.vpc.id
   direction   = "INGRESS"
@@ -111,7 +117,13 @@ resource "google_compute_firewall" "app_to_camera" {
   }
 }
 
+moved {
+  from = google_compute_firewall.hc_to_camera
+  to   = google_compute_firewall.hc_to_camera[0]
+}
+
 resource "google_compute_firewall" "hc_to_camera" {
+  count         = var.enable_camera ? 1 : 0
   name          = "${var.name}-allow-hc-to-camera"
   network       = google_compute_network.vpc.id
   direction     = "INGRESS"
@@ -125,7 +137,7 @@ resource "google_compute_firewall" "hc_to_camera" {
 }
 
 resource "google_compute_firewall" "rtsp_publish" {
-  count         = length(var.publisher_cidrs) > 0 ? 1 : 0
+  count         = var.enable_camera && length(var.publisher_cidrs) > 0 ? 1 : 0
   name          = "${var.name}-allow-rtsp-publish"
   network       = google_compute_network.vpc.id
   direction     = "INGRESS"
@@ -139,7 +151,7 @@ resource "google_compute_firewall" "rtsp_publish" {
 }
 
 resource "google_compute_firewall" "webrtc_media" {
-  count         = length(var.webrtc_viewer_cidrs) > 0 ? 1 : 0
+  count         = var.enable_camera && length(var.webrtc_viewer_cidrs) > 0 ? 1 : 0
   name          = "${var.name}-allow-webrtc-media"
   network       = google_compute_network.vpc.id
   direction     = "INGRESS"
@@ -161,7 +173,7 @@ resource "google_compute_firewall" "iap_ssh" {
   network       = google_compute_network.vpc.id
   direction     = "INGRESS"
   source_ranges = [local.iap_range]
-  target_tags   = ["app", "ai", "camera"]
+  target_tags   = var.enable_camera ? ["app", "ai", "camera"] : ["app", "ai"]
 
   allow {
     protocol = "tcp"
