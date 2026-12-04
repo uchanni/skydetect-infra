@@ -1,0 +1,27 @@
+{
+  "checked_kst": "2026-12-04T22:20:21+09:00",
+  "initial_apply_started_kst": "2026-12-04T22:17:28+0900",
+  "original_plan_sha256": "f0289dbfc75bfbe5449b8c63979743442235c48c9f30ccae4f5d19e33b93ba53",
+  "error": "HTTP 400 resourceInUseByAnotherResource",
+  "first_operation": "delete AI repair health check",
+  "actual_target_after_failed_apply": 2,
+  "actual_repair_attached": true,
+  "first_recovery_plan": {
+    "file": "cp2-ai-one-detach.tfplan",
+    "sha256": "a051272bffcca991931e869d24d1346183b91aea30d33f1249018b6ecf3ac8e0",
+    "create": 0,
+    "update": 1,
+    "delete": 0,
+    "address": "google_compute_region_instance_group_manager.service[\"ai\"]",
+    "target_size": [
+      2,
+      1
+    ],
+    "repair_attached": [
+      true,
+      false
+    ],
+    "same_configured_before_after_as_original_plan": true
+  },
+  "follow_up": "After detachment, plan again and verify the only remaining action is deleting the unused AI repair check."
+}

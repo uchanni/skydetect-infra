@@ -128,7 +128,10 @@ output "site_url" {
 
 # More conservative than the traffic checks. A briefly busy VM should not be recreated.
 resource "google_compute_region_health_check" "repair" {
-  for_each            = { for role, cfg in local.roles : role => cfg if var.autoheal[role] }
+  for_each = {
+    for role, cfg in local.roles : role => cfg
+    if var.autoheal[role] || (role == "ai" && var.retain_ai_repair_check)
+  }
   name                = "${var.name}-${each.key}-repair"
   region              = var.region
   check_interval_sec  = 10

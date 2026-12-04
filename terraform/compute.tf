@@ -22,6 +22,13 @@ variable "autoheal" {
   default     = { app = false, ai = false }
 }
 
+# When disabling AI autohealing, first detach the policy with this switch on.
+# After MIG convergence, clear the switch to delete the unused check.
+variable "retain_ai_repair_check" {
+  type    = bool
+  default = false
+}
+
 variable "ai_storage" {
   description = "M3 단일 VM 비용 비교에만 local을 사용한다."
   type        = string
