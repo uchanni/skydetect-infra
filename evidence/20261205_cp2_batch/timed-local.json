@@ -1,0 +1,24 @@
+{
+  "time": "2026-12-05T00:37:31.240786+09:00",
+  "source": "two local stub clients; no external service",
+  "checks": [
+    {
+      "case": "deadline",
+      "completed": 14,
+      "elapsed_s": 1.151,
+      "passed": true
+    },
+    {
+      "case": "stop_and_drain",
+      "completed": 2,
+      "elapsed_s": 0.165,
+      "passed": true
+    },
+    {
+      "case": "failures",
+      "completed": 2,
+      "elapsed_s": 1.005,
+      "passed": true
+    }
+  ]
+}

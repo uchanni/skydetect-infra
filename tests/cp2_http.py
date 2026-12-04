@@ -11,7 +11,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from http.client import HTTPException
 from http.cookiejar import CookieJar
+from itertools import count
 from pathlib import Path
+from threading import Lock
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import (
@@ -254,6 +256,34 @@ def job(index, client, base, clip, peer=None):
     return row
 
 
+def timed_load(clients, base, clip, seconds, stop_file, record):
+    """Keep one request per client active until the deadline; drain in-flight jobs."""
+    deadline = time.monotonic() + seconds
+    lock = Lock()
+    indices = count(1)
+    record({"event": "load_ready", "time": now(), "seconds": seconds})
+
+    def run_client(client):
+        passed = True
+        while True:
+            with lock:
+                if time.monotonic() >= deadline or (stop_file and stop_file.exists()):
+                    return passed
+                index = next(indices)
+            row = job(index, client, base, clip)
+            with lock:
+                record(row)
+            if not row["passed"]:
+                passed = False
+                # A stopped backend can reject immediately. Bound failed submissions
+                # per client without slowing the other client's successful requests.
+                time.sleep(max(0.0, min(5.0, deadline - time.monotonic())))
+
+    with ThreadPoolExecutor(max_workers=len(clients)) as pool:
+        results = list(pool.map(run_client, clients))
+    return all(results)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("session", "cross-read", "load"))
@@ -261,9 +291,22 @@ def main():
     parser.add_argument("--ports", nargs=2, type=int, metavar=("ZONE_A", "ZONE_B"))
     parser.add_argument("--clip", choices=("A", "B"), default="A")
     parser.add_argument("--concurrency", type=int, default=1)
-    parser.add_argument("--runs", type=int, default=1)
+    limit = parser.add_mutually_exclusive_group()
+    limit.add_argument("--runs", type=int)
+    limit.add_argument(
+        "--seconds", type=int, help="Timed load; finish in-flight requests"
+    )
+    parser.add_argument(
+        "--stop-file", type=Path, help="End timed submissions when this file appears"
+    )
     args = parser.parse_args()
-    if args.runs < args.concurrency or args.concurrency < 1:
+    if args.seconds is not None and (args.mode != "load" or args.seconds < 1):
+        parser.error("--seconds requires load mode and a positive duration")
+    if args.stop_file and (args.seconds is None or args.stop_file.exists()):
+        parser.error("--stop-file requires timed load and a fresh path")
+    if args.seconds is None and args.runs is None:
+        args.runs = 1
+    if args.concurrency < 1 or (args.runs is not None and args.runs < args.concurrency):
         parser.error("Require runs >= concurrency >= 1")
     if args.mode == "cross-read" and (
         not args.ports
@@ -312,27 +355,37 @@ def main():
             site, password = public_settings()
             # Each concurrent operator has its own authenticated cookie jar.
             clients = [login(site, password) for _ in range(args.concurrency)]
-            passed = True
-            with ThreadPoolExecutor(max_workers=args.concurrency) as pool:
-                pending = {}
-                for i, client in enumerate(clients, 1):
-                    pending[
-                        pool.submit(job, i, client, site + "/ai-minirocket", clip)
-                    ] = client
-                sent = len(clients)
-                while pending:
-                    future = next(as_completed(pending))
-                    client = pending.pop(future)
-                    row = future.result()
-                    record(row)
-                    passed &= row["passed"]
-                    if sent < args.runs:
-                        sent += 1
+            if args.seconds is not None:
+                passed = timed_load(
+                    clients,
+                    site + "/ai-minirocket",
+                    clip,
+                    args.seconds,
+                    args.stop_file,
+                    record,
+                )
+            else:
+                passed = True
+                with ThreadPoolExecutor(max_workers=args.concurrency) as pool:
+                    pending = {}
+                    for i, client in enumerate(clients, 1):
                         pending[
-                            pool.submit(
-                                job, sent, client, site + "/ai-minirocket", clip
-                            )
+                            pool.submit(job, i, client, site + "/ai-minirocket", clip)
                         ] = client
+                    sent = len(clients)
+                    while pending:
+                        future = next(as_completed(pending))
+                        client = pending.pop(future)
+                        row = future.result()
+                        record(row)
+                        passed &= row["passed"]
+                        if sent < args.runs:
+                            sent += 1
+                            pending[
+                                pool.submit(
+                                    job, sent, client, site + "/ai-minirocket", clip
+                                )
+                            ] = client
         record({"event": "end", "time": now(), "passed": passed})
     raise SystemExit(0 if passed else 1)
 
