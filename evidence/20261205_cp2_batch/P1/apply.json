@@ -1,0 +1,8 @@
+{
+  "start": "2026-12-05T00:36:44+09:00",
+  "plan_sha256": "6cc301932c367f8454046810d1aee89ab7d2102505c2e878e294a076ff6a2959",
+  "end": "2026-12-05T00:44:49+09:00",
+  "exit": 0,
+  "result": "Apply complete! Resources: 52 added, 0 changed, 0 destroyed.",
+  "in_use": false
+}

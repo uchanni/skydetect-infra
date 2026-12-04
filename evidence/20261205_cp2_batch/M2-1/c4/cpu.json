@@ -1,0 +1,33 @@
+{
+  "start": "2026-12-05T01:15:13.281+09:00",
+  "end": "2026-12-05T01:19:45.458+09:00",
+  "metric": "compute.googleapis.com/instance/cpu/utilization",
+  "member_ids": [
+    "7530493487431508382"
+  ],
+  "series": [
+    {
+      "vm_id": "7530493487431508382",
+      "zone": "asia-northeast3-b",
+      "points": [
+        {
+          "time": "2026-12-04T16:16:00Z",
+          "cpu_pct": 85.4117
+        },
+        {
+          "time": "2026-12-04T16:17:00Z",
+          "cpu_pct": 95.339
+        },
+        {
+          "time": "2026-12-04T16:18:00Z",
+          "cpu_pct": 97.4625
+        },
+        {
+          "time": "2026-12-04T16:19:00Z",
+          "cpu_pct": 95.8389
+        }
+      ]
+    }
+  ],
+  "samples": 4
+}

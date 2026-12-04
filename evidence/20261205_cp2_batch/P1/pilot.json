@@ -1,0 +1,12 @@
+{
+  "vm": "skyd-ai-pw1g",
+  "id": "7530493487431508382",
+  "zone": "asia-northeast3-b",
+  "before": "running 0 0 on-failure",
+  "command_start": "2026-12-05T01:08:40.377+09:00",
+  "command_end": "2026-12-05T01:08:44.546+09:00",
+  "after": "exited 137 0 on-failure",
+  "lb_unhealthy": "2026-12-05T01:09:06.171+09:00",
+  "manual_start": "2026-12-05T01:09:10.621+09:00",
+  "healthy": "2026-12-05T01:09:23.117+09:00"
+}

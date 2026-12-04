@@ -1,0 +1,38 @@
+{
+  "first": "2026-12-05T01:19:49.721+09:00",
+  "last": "2026-12-05T01:24:15.128+09:00",
+  "attempted": 20,
+  "completed": 20,
+  "failed": 0,
+  "target_met": true,
+  "concurrency": 8,
+  "rounds": 1,
+  "wall_s": 265.407,
+  "jobs_per_min": 4.52135776373645,
+  "stats": {
+    "upload_s": {
+      "median": 29.572,
+      "p95": 40.631,
+      "min": 13.532,
+      "max": 40.631
+    },
+    "analysis_s": {
+      "median": 74.902,
+      "p95": 85.778,
+      "min": 30.575,
+      "max": 86.747
+    },
+    "download_s": {
+      "median": 0.5415,
+      "p95": 0.943,
+      "min": 0.461,
+      "max": 0.974
+    },
+    "end_to_end_s": {
+      "median": 105.122,
+      "p95": 116.9,
+      "min": 45.163,
+      "max": 117.019
+    }
+  }
+}

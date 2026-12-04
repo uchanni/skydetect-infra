@@ -1,0 +1,61 @@
+{
+  "time": "2026-12-05T01:08:02.239+09:00",
+  "ai": {
+    "target": 1,
+    "stable": true,
+    "repair": false,
+    "template": "skyd-ai-20261204154227238100000002",
+    "members": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "id": "7530493487431508382",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204154227238100000002"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-pw1g",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "app": {
+    "target": 2,
+    "stable": true,
+    "repair": true,
+    "template": "skyd-app-20261204154227238000000001",
+    "members": [
+      {
+        "vm": "skyd-app-1n9v",
+        "id": "2457076520221368731",
+        "zone": "asia-northeast3-a",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-app-20261204154227238000000001"
+      },
+      {
+        "vm": "skyd-app-fvj7",
+        "id": "2449542151151772060",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-app-20261204154227238000000001"
+      }
+    ],
+    "health": [
+      [
+        "skyd-app-1n9v",
+        "HEALTHY"
+      ],
+      [
+        "skyd-app-fvj7",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "cert": "ACTIVE",
+  "web": 200
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "vm": "skyd-ai-pw1g",
+    "zone": "asia-northeast3-b",
+    "mounts": [
+      "/mnt/skydetect-ai/storage -> /app/storage",
+      "/mnt/skydetect-ai/artifacts -> /app/artifacts"
+    ],
+    "fstype": "fuse.gcsfuse"
+  }
+]
