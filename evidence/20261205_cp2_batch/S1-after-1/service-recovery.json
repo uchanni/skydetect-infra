@@ -1,0 +1,43 @@
+{
+  "healthy_recovered": "2026-12-05T03:00:08.117+09:00",
+  "stable_observed_until": "2026-12-05T03:05:13.251+09:00",
+  "end_state": {
+    "target": 2,
+    "stable": true,
+    "repair": true,
+    "template": "skyd-ai-20261204170101692500000001",
+    "members": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "id": "2881621388752275974",
+        "zone": "asia-northeast3-a",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204170101692500000001"
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "id": "423900605010890506",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204170101692500000001"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-f0fg",
+        "HEALTHY"
+      ],
+      [
+        "skyd-ai-tqqk",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "unchanged_id": "2881621388752275974",
+  "creation": "2026-12-04T09:14:17.447-08:00",
+  "last_stop": "2026-12-04T09:57:12.938-08:00",
+  "last_start": "2026-12-04T09:57:25.068-08:00",
+  "reason": "The preexisting monitor also required a different numeric VM ID. The test protocol ends after two healthy members remain stable for five minutes. Stop submissions once that interval is observed, retaining the full response log and in-flight drain."
+}

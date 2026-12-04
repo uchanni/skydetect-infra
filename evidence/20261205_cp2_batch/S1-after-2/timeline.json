@@ -1,0 +1,326 @@
+{
+  "label": "S1-after-2",
+  "target": {
+    "vm": "skyd-ai-f0fg",
+    "id": "2881621388752275974",
+    "zone": "asia-northeast3-a",
+    "state": "RUNNING",
+    "action": "NONE",
+    "template": "skyd-ai-20261204170101692500000001"
+  },
+  "initial": {
+    "target": 2,
+    "stable": true,
+    "repair": true,
+    "template": "skyd-ai-20261204170101692500000001",
+    "members": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "id": "2881621388752275974",
+        "zone": "asia-northeast3-a",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204170101692500000001"
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "id": "423900605010890506",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204170101692500000001"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-f0fg",
+        "HEALTHY"
+      ],
+      [
+        "skyd-ai-tqqk",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "docker_pre": "running 0 0 on-failure",
+  "before": false,
+  "initial_created_at": "2026-12-04T09:14:17.447-08:00",
+  "clock_alignment": {
+    "samples": [
+      {
+        "vm_minus_client_s": 0.0325,
+        "half_rtt_s": 0.0335,
+        "local_at": "2026-12-05T03:09:20.027+09:00"
+      },
+      {
+        "vm_minus_client_s": 0.0323,
+        "half_rtt_s": 0.0335,
+        "local_at": "2026-12-05T03:09:20.093+09:00"
+      },
+      {
+        "vm_minus_client_s": 0.0322,
+        "half_rtt_s": 0.0335,
+        "local_at": "2026-12-05T03:09:20.158+09:00"
+      }
+    ],
+    "best": {
+      "vm_minus_client_s": 0.0325,
+      "half_rtt_s": 0.0335,
+      "local_at": "2026-12-05T03:09:20.027+09:00"
+    }
+  },
+  "load_start": "2026-12-05T03:09:23.681+09:00",
+  "client_before_inject_command": "2026-12-05T03:14:27.836+09:00",
+  "client_after_inject_command": "2026-12-05T03:14:30.935+09:00",
+  "injection": "2026-12-04T18:14:30.322+00:00",
+  "kill_returned": "2026-12-04T18:14:30.776+00:00",
+  "docker_immediate": "exited 137 0 on-failure",
+  "docker_ps_after": "ai exited Exited (137) 5 seconds ago",
+  "lb_unhealthy_first_seen": "2026-12-05T03:14:43.206+09:00",
+  "first_mig_repair_observation": "2026-12-05T03:15:44.045+09:00",
+  "healthy_recovered": "2026-12-05T03:25:16.088+09:00",
+  "recovered_state": {
+    "target": 2,
+    "stable": true,
+    "repair": true,
+    "template": "skyd-ai-20261204170101692500000001",
+    "members": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "id": "2881621388752275974",
+        "zone": "asia-northeast3-a",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204170101692500000001"
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "id": "423900605010890506",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204170101692500000001"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-f0fg",
+        "HEALTHY"
+      ],
+      [
+        "skyd-ai-tqqk",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "stable_observed_until": "2026-12-05T03:30:17.114+09:00",
+  "final_creations": [
+    {
+      "vm": "skyd-ai-f0fg",
+      "id": "2881621388752275974",
+      "zone": "asia-northeast3-a",
+      "created_at": "2026-12-04T09:14:17.447-08:00",
+      "last_start": "2026-12-04T10:22:42.838-08:00",
+      "last_stop": "2026-12-04T10:22:31.477-08:00"
+    },
+    {
+      "vm": "skyd-ai-tqqk",
+      "id": "423900605010890506",
+      "zone": "asia-northeast3-b",
+      "created_at": "2026-12-04T09:01:25.793-08:00",
+      "last_start": "2026-12-04T09:01:33.787-08:00",
+      "last_stop": null
+    }
+  ],
+  "load_exit": 0,
+  "first_error_observed": null,
+  "first_new_success_finished": "2026-12-05T03:15:23.579+09:00",
+  "first_new_success_after_error": null,
+  "inflight": [
+    {
+      "attempt": 17,
+      "passed": true,
+      "error": null
+    },
+    {
+      "attempt": 18,
+      "passed": true,
+      "error": null
+    }
+  ],
+  "windows": {
+    "baseline": {
+      "start": "2026-12-05T03:09:23.681000+09:00",
+      "end": "2026-12-04T18:14:30.322000+00:00",
+      "wholly_inside": 16,
+      "failed": 0,
+      "failure_rate": 0.0,
+      "completions_by_finish": 16,
+      "jobs_per_min": 3.130696808319827,
+      "e2e_s": {
+        "median": 33.944,
+        "p95": 51.706,
+        "min": 21.416,
+        "max": 51.706
+      },
+      "analysis_s": {
+        "median": 24.534,
+        "p95": 38.568,
+        "min": 14.283,
+        "max": 38.568
+      }
+    },
+    "fault_to_recovery": {
+      "start": "2026-12-04T18:14:30.322000+00:00",
+      "end": "2026-12-05T03:25:16.088000+09:00",
+      "wholly_inside": 23,
+      "failed": 0,
+      "failure_rate": 0.0,
+      "completions_by_finish": 25,
+      "jobs_per_min": 2.322822818172527,
+      "e2e_s": {
+        "median": 51.788,
+        "p95": 52.348,
+        "min": 51.156,
+        "max": 52.525
+      },
+      "analysis_s": {
+        "median": 38.522,
+        "p95": 38.954,
+        "min": 38.0,
+        "max": 39.085
+      }
+    },
+    "recovered": {
+      "start": "2026-12-05T03:25:16.088000+09:00",
+      "end": "2026-12-05T03:30:17.114000+09:00",
+      "wholly_inside": 15,
+      "failed": 0,
+      "failure_rate": 0.0,
+      "completions_by_finish": 17,
+      "jobs_per_min": 3.388411632217815,
+      "e2e_s": {
+        "median": 32.776,
+        "p95": 51.988,
+        "min": 21.149,
+        "max": 51.988
+      },
+      "analysis_s": {
+        "median": 25.985,
+        "p95": 39.039,
+        "min": 14.303,
+        "max": 39.039
+      }
+    },
+    "lb_degraded": {
+      "start": "2026-12-05T03:14:43.206000+09:00",
+      "end": "2026-12-05T03:25:16.088000+09:00",
+      "wholly_inside": 22,
+      "failed": 0,
+      "failure_rate": 0.0,
+      "completions_by_finish": 24,
+      "jobs_per_min": 2.275305665195092,
+      "e2e_s": {
+        "median": 51.751,
+        "p95": 52.348,
+        "min": 51.156,
+        "max": 52.525
+      },
+      "analysis_s": {
+        "median": 38.5135,
+        "p95": 38.954,
+        "min": 38.0,
+        "max": 39.085
+      }
+    }
+  },
+  "client_aligned": {
+    "lo": "2026-12-04T18:14:30.256000+00:00",
+    "hi": "2026-12-04T18:14:30.323000+00:00",
+    "midpoint": "2026-12-04T18:14:30.289500+00:00",
+    "possibly_inflight": [
+      {
+        "attempt": 17,
+        "passed": true,
+        "stage": "done"
+      },
+      {
+        "attempt": 18,
+        "passed": true,
+        "stage": "done"
+      }
+    ],
+    "definitely_inflight": [
+      {
+        "attempt": 17,
+        "passed": true,
+        "stage": "done"
+      },
+      {
+        "attempt": 18,
+        "passed": true,
+        "stage": "done"
+      }
+    ],
+    "midpoint_inflight": [
+      {
+        "attempt": 17,
+        "passed": true,
+        "stage": "done"
+      },
+      {
+        "attempt": 18,
+        "passed": true,
+        "stage": "done"
+      }
+    ],
+    "first_error": null,
+    "first_new_success": "2026-12-05T03:15:23.579+09:00",
+    "windows": {
+      "baseline": {
+        "start": "2026-12-05T03:09:23.681000+09:00",
+        "end": "2026-12-04T18:14:30.289500+00:00",
+        "wholly_inside": 16,
+        "failed": 0,
+        "failure_rate": 0.0,
+        "completions_by_finish": 16,
+        "jobs_per_min": 3.131028657065933,
+        "e2e_s": {
+          "median": 33.944,
+          "p95": 51.706,
+          "min": 21.416,
+          "max": 51.706
+        },
+        "analysis_s": {
+          "median": 24.534,
+          "p95": 38.568,
+          "min": 14.283,
+          "max": 38.568
+        }
+      },
+      "fault_to_recovery": {
+        "start": "2026-12-04T18:14:30.289500+00:00",
+        "end": "2026-12-05T03:25:16.088000+09:00",
+        "wholly_inside": 23,
+        "failed": 0,
+        "failure_rate": 0.0,
+        "completions_by_finish": 25,
+        "jobs_per_min": 2.3227059214290526,
+        "e2e_s": {
+          "median": 51.788,
+          "p95": 52.348,
+          "min": 51.156,
+          "max": 52.525
+        },
+        "analysis_s": {
+          "median": 38.522,
+          "p95": 38.954,
+          "min": 38.0,
+          "max": 39.085
+        }
+      }
+    }
+  },
+  "attempts": 60,
+  "completed": 60
+}
