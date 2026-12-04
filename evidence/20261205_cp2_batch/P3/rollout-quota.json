@@ -1,0 +1,30 @@
+[
+  {
+    "error": {
+      "code": "QUOTA_EXCEEDED",
+      "message": "Instance 'skyd-ai-f0fg' creation failed: Quota 'CPUS_ALL_REGIONS' exceeded.  Limit: 12.0 globally."
+    },
+    "timestamp": "2026-12-04T09:05:44.544-08:00"
+  },
+  {
+    "error": {
+      "code": "QUOTA_EXCEEDED",
+      "message": "Instance 'skyd-ai-f0fg' creation failed: Quota 'CPUS_ALL_REGIONS' exceeded.  Limit: 12.0 globally."
+    },
+    "timestamp": "2026-12-04T09:03:23.743-08:00"
+  },
+  {
+    "error": {
+      "code": "QUOTA_EXCEEDED",
+      "message": "Instance 'skyd-ai-f0fg' creation failed: Quota 'CPUS_ALL_REGIONS' exceeded.  Limit: 12.0 globally."
+    },
+    "timestamp": "2026-12-04T09:01:48.157-08:00"
+  },
+  {
+    "error": {
+      "code": "QUOTA_EXCEEDED",
+      "message": "Instance 'skyd-ai-f0fg' creation failed: Quota 'CPUS_ALL_REGIONS' exceeded.  Limit: 12.0 globally."
+    },
+    "timestamp": "2026-12-04T09:01:41.533-08:00"
+  }
+]

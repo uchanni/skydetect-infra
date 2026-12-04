@@ -1,0 +1,67 @@
+{
+  "scope": "Each 60-second VM CPU observation vs client phase intervals across ALL concurrent requests. Coverage is a per-phase time union. A request is not assigned to a particular backend. CPU cannot be attributed to a phase.",
+  "observations": [
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:39:00Z",
+      "cpu_pct": 80.7608,
+      "client_phase_seconds": {
+        "upload": 3.051,
+        "analysis": 0,
+        "download": 0
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:40:00Z",
+      "cpu_pct": 76.5852,
+      "client_phase_seconds": {
+        "upload": 33.272,
+        "analysis": 45.232,
+        "download": 0.525
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:41:00Z",
+      "cpu_pct": 52.378,
+      "client_phase_seconds": {
+        "upload": 60.0,
+        "analysis": 56.967,
+        "download": 3.64
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:39:00Z",
+      "cpu_pct": 75.286,
+      "client_phase_seconds": {
+        "upload": 3.051,
+        "analysis": 0,
+        "download": 0
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:40:00Z",
+      "cpu_pct": 74.9576,
+      "client_phase_seconds": {
+        "upload": 33.272,
+        "analysis": 45.232,
+        "download": 0.525
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:41:00Z",
+      "cpu_pct": 98.1675,
+      "client_phase_seconds": {
+        "upload": 60.0,
+        "analysis": 56.967,
+        "download": 3.64
+      }
+    }
+  ],
+  "sample_count": 6,
+  "upload_and_analysis_overlap_count": 4
+}

@@ -1,0 +1,147 @@
+{
+  "scope": "Each 60-second VM CPU observation vs client phase intervals across ALL concurrent requests. Coverage is a per-phase time union. A request is not assigned to a particular backend. CPU cannot be attributed to a phase.",
+  "observations": [
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:29:00Z",
+      "cpu_pct": 16.6628,
+      "client_phase_seconds": {
+        "upload": 16.731,
+        "analysis": 16.625,
+        "download": 0
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:30:00Z",
+      "cpu_pct": 21.2189,
+      "client_phase_seconds": {
+        "upload": 19.138,
+        "analysis": 49.558,
+        "download": 1.786
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:31:00Z",
+      "cpu_pct": 35.627,
+      "client_phase_seconds": {
+        "upload": 24.311,
+        "analysis": 60.0,
+        "download": 1.59
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:32:00Z",
+      "cpu_pct": 48.1221,
+      "client_phase_seconds": {
+        "upload": 41.568,
+        "analysis": 55.686,
+        "download": 2.115
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:33:00Z",
+      "cpu_pct": 28.8833,
+      "client_phase_seconds": {
+        "upload": 22.057,
+        "analysis": 58.04,
+        "download": 1.114
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:34:00Z",
+      "cpu_pct": 7.8183,
+      "client_phase_seconds": {
+        "upload": 19.551,
+        "analysis": 57.231,
+        "download": 1.661
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:35:00Z",
+      "cpu_pct": 31.1881,
+      "client_phase_seconds": {
+        "upload": 13.524,
+        "analysis": 49.821,
+        "download": 1.553
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:29:00Z",
+      "cpu_pct": 58.6476,
+      "client_phase_seconds": {
+        "upload": 16.731,
+        "analysis": 16.625,
+        "download": 0
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:30:00Z",
+      "cpu_pct": 77.4386,
+      "client_phase_seconds": {
+        "upload": 19.138,
+        "analysis": 49.558,
+        "download": 1.786
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:31:00Z",
+      "cpu_pct": 73.2166,
+      "client_phase_seconds": {
+        "upload": 24.311,
+        "analysis": 60.0,
+        "download": 1.59
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:32:00Z",
+      "cpu_pct": 62.1555,
+      "client_phase_seconds": {
+        "upload": 41.568,
+        "analysis": 55.686,
+        "download": 2.115
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:33:00Z",
+      "cpu_pct": 77.192,
+      "client_phase_seconds": {
+        "upload": 22.057,
+        "analysis": 58.04,
+        "download": 1.114
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:34:00Z",
+      "cpu_pct": 88.5244,
+      "client_phase_seconds": {
+        "upload": 19.551,
+        "analysis": 57.231,
+        "download": 1.661
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:35:00Z",
+      "cpu_pct": 57.8924,
+      "client_phase_seconds": {
+        "upload": 13.524,
+        "analysis": 49.821,
+        "download": 1.553
+      }
+    }
+  ],
+  "sample_count": 14,
+  "upload_and_analysis_overlap_count": 14
+}

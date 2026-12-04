@@ -1,0 +1,42 @@
+{
+  "first": "2026-12-05T02:38:56.949+09:00",
+  "last": "2026-12-05T02:43:51.704+09:00",
+  "wall_s": 294.755,
+  "requested": 20,
+  "concurrency": 8,
+  "attempts": 20,
+  "completed": 20,
+  "failed": 0,
+  "jobs_per_min": 4.0712,
+  "stats": {
+    "upload_s": {
+      "median": 35.5035,
+      "p95": 49.77,
+      "min": 7.569,
+      "max": 50.018
+    },
+    "analysis_s": {
+      "median": 55.015,
+      "p95": 147.995,
+      "min": 14.107,
+      "max": 148.919
+    },
+    "download_s": {
+      "median": 0.528,
+      "p95": 0.81,
+      "min": 0.485,
+      "max": 0.815
+    },
+    "end_to_end_s": {
+      "median": 80.8705,
+      "p95": 190.83,
+      "min": 30.878,
+      "max": 195.081
+    }
+  },
+  "output_hashes": [
+    "9135d63591954ecce3800324de903bc8463681a8e8ca44b0b60cfe90a3d8ed65",
+    "ee029b7a8cac4a9bf302b3e6a94cf446dfbda1383fc7affdae824e714f053c8d"
+  ],
+  "exit": 0
+}
