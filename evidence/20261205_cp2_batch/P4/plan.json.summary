@@ -1,0 +1,192 @@
+{
+  "phase": "P4",
+  "started": "2026-12-05T03:53:25+09:00",
+  "finished": "2026-12-05T03:53:35+09:00",
+  "sha256": "b93882972626fb6d738ec8287bb785e8142ba9bd455c87a6cec892ea1236222c",
+  "actions": {
+    "google_compute_address.ai": [
+      "delete"
+    ],
+    "google_compute_backend_bucket.web": [
+      "delete"
+    ],
+    "google_compute_backend_service.app": [
+      "delete"
+    ],
+    "google_compute_forwarding_rule.ai": [
+      "delete"
+    ],
+    "google_compute_global_address.web": [
+      "delete"
+    ],
+    "google_compute_global_forwarding_rule.web": [
+      "delete"
+    ],
+    "google_compute_health_check.app": [
+      "delete"
+    ],
+    "google_compute_instance_template.service[\"ai\"]": [
+      "delete"
+    ],
+    "google_compute_instance_template.service[\"app\"]": [
+      "delete"
+    ],
+    "google_compute_managed_ssl_certificate.web": [
+      "delete"
+    ],
+    "google_compute_region_backend_service.ai": [
+      "delete"
+    ],
+    "google_compute_region_health_check.ai": [
+      "delete"
+    ],
+    "google_compute_region_health_check.repair[\"ai\"]": [
+      "delete"
+    ],
+    "google_compute_region_health_check.repair[\"app\"]": [
+      "delete"
+    ],
+    "google_compute_region_instance_group_manager.service[\"ai\"]": [
+      "delete"
+    ],
+    "google_compute_region_instance_group_manager.service[\"app\"]": [
+      "delete"
+    ],
+    "google_compute_target_https_proxy.web": [
+      "delete"
+    ],
+    "google_compute_url_map.web": [
+      "delete"
+    ],
+    "module.database.google_secret_manager_secret.s[\"db-password\"]": [
+      "delete"
+    ],
+    "module.database.google_secret_manager_secret.s[\"operator-password\"]": [
+      "delete"
+    ],
+    "module.database.google_secret_manager_secret_iam_member.reader[\"db-password\"]": [
+      "delete"
+    ],
+    "module.database.google_secret_manager_secret_iam_member.reader[\"operator-password\"]": [
+      "delete"
+    ],
+    "module.database.google_secret_manager_secret_version.s[\"db-password\"]": [
+      "delete"
+    ],
+    "module.database.google_secret_manager_secret_version.s[\"operator-password\"]": [
+      "delete"
+    ],
+    "module.database.google_sql_database.app": [
+      "delete"
+    ],
+    "module.database.google_sql_database_instance.main": [
+      "delete"
+    ],
+    "module.database.google_sql_user.app": [
+      "delete"
+    ],
+    "module.database.random_password.db": [
+      "delete"
+    ],
+    "module.database.random_password.operator": [
+      "delete"
+    ],
+    "module.iam.google_artifact_registry_repository_iam_member.reader[\"ai\"]": [
+      "delete"
+    ],
+    "module.iam.google_artifact_registry_repository_iam_member.reader[\"app\"]": [
+      "delete"
+    ],
+    "module.iam.google_project_iam_member.observability[\"ai:roles/logging.logWriter\"]": [
+      "delete"
+    ],
+    "module.iam.google_project_iam_member.observability[\"ai:roles/monitoring.metricWriter\"]": [
+      "delete"
+    ],
+    "module.iam.google_project_iam_member.observability[\"app:roles/logging.logWriter\"]": [
+      "delete"
+    ],
+    "module.iam.google_project_iam_member.observability[\"app:roles/monitoring.metricWriter\"]": [
+      "delete"
+    ],
+    "module.iam.google_service_account.role[\"ai\"]": [
+      "delete"
+    ],
+    "module.iam.google_service_account.role[\"app\"]": [
+      "delete"
+    ],
+    "module.network.google_compute_firewall.hc_to_ai": [
+      "delete"
+    ],
+    "module.network.google_compute_firewall.iap_ssh": [
+      "delete"
+    ],
+    "module.network.google_compute_firewall.internal_to_ai": [
+      "delete"
+    ],
+    "module.network.google_compute_firewall.lb_to_app": [
+      "delete"
+    ],
+    "module.network.google_compute_global_address.private_services": [
+      "delete"
+    ],
+    "module.network.google_compute_network.vpc": [
+      "delete"
+    ],
+    "module.network.google_compute_router.router": [
+      "delete"
+    ],
+    "module.network.google_compute_router_nat.nat": [
+      "delete"
+    ],
+    "module.network.google_compute_subnetwork.subnets[\"ai\"]": [
+      "delete"
+    ],
+    "module.network.google_compute_subnetwork.subnets[\"app\"]": [
+      "delete"
+    ],
+    "module.network.google_service_networking_connection.private_services": [
+      "delete"
+    ],
+    "module.storage.google_storage_bucket.private[\"ai\"]": [
+      "delete"
+    ],
+    "module.storage.google_storage_bucket.web": [
+      "delete"
+    ],
+    "module.storage.google_storage_bucket_iam_member.ai_rw": [
+      "delete"
+    ],
+    "module.storage.google_storage_bucket_iam_member.web_public": [
+      "delete"
+    ],
+    "module.storage.random_id.suffix": [
+      "delete"
+    ]
+  },
+  "counts": {
+    "create": 0,
+    "update": 0,
+    "delete": 53
+  },
+  "address_actions_match": true,
+  "changed_fields": {},
+  "inputs": {
+    "enable_camera": false,
+    "group_sizes": {
+      "app": 2,
+      "ai": 1
+    },
+    "autoheal": {
+      "app": true,
+      "ai": false
+    },
+    "ai_storage": "gcsfuse",
+    "retain_ai_repair_check": false,
+    "image_digests": {
+      "ai": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+      "app": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+    }
+  },
+  "data_reads": []
+}

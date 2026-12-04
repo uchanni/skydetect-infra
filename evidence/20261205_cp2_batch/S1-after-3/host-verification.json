@@ -1,0 +1,11 @@
+{
+  "vm": "skyd-ai-f0fg",
+  "id": "2881621388752275974",
+  "zone": "asia-northeast3-a",
+  "last_start": "2026-12-04T10:22:42.838-08:00",
+  "guest_agent_generated_new_boot_host_key": true,
+  "key_obtained_over": "authenticated GCP IAP tunnel scoped to this instance and port 22",
+  "fingerprint": "SHA256:BRBOJvdTaYdhKbopmTV0AMKE3tUXRnZ1nks5MAWLML4",
+  "strict_host_key_checking": true,
+  "personal_known_hosts_modified": false
+}

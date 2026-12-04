@@ -15,6 +15,6 @@
   "M1_os_image": "debian-12-bookworm-v20261202",
   "same_OS_image": true,
   "M1_zone": "asia-northeast3-a",
-  "client": "same operator laptop / home network, public HTTPS",
+  "client": "operator laptop, public HTTPS; access network identity not independently verified",
   "camera": false
 }

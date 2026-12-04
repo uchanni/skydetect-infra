@@ -1,0 +1,47 @@
+{
+  "verified": "2026-12-05T04:00:55.460+09:00",
+  "main_state": 0,
+  "active_counts": {
+    "instances": 0,
+    "disks": 0,
+    "snapshots": 0,
+    "instance-templates": 0,
+    "instance-groups managed": 0,
+    "instance-groups": 0,
+    "addresses": 0,
+    "forwarding-rules": 0,
+    "backend-services": 0,
+    "backend-buckets": 0,
+    "health-checks": 0,
+    "ssl-certificates": 0,
+    "target-https-proxies": 0,
+    "url-maps": 0,
+    "routers": 0,
+    "firewall-rules": 0,
+    "networks subnets": 0,
+    "networks": 0,
+    "sql": 0,
+    "sql_backups": 0,
+    "secrets": 0,
+    "accounts": 0,
+    "project_test_iam": 0,
+    "registry_test_iam": 0,
+    "active_buckets": 0
+  },
+  "soft_deleted": [
+    {
+      "tier": "ai",
+      "until": "2026-12-11T18:58:55.316Z"
+    },
+    {
+      "tier": "web",
+      "until": "2026-12-11T18:58:33.302Z"
+    }
+  ],
+  "bootstrap_count": 14,
+  "bootstrap_plan_exit": 0,
+  "image_digests": {
+    "ai-multirocket": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+    "backend": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+  }
+}

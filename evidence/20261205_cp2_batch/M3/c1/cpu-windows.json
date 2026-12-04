@@ -20,8 +20,28 @@
         "analysis": 42.459,
         "download": 0.201
       }
+    },
+    {
+      "vm_id": "5229495360241487950",
+      "end": "2026-12-04T16:59:00Z",
+      "cpu_pct": 76.7048,
+      "client_phase_seconds": {
+        "upload": 14.632,
+        "analysis": 45.09,
+        "download": 0.198
+      }
+    },
+    {
+      "vm_id": "5229495360241487950",
+      "end": "2026-12-04T17:00:00Z",
+      "cpu_pct": 77.8735,
+      "client_phase_seconds": {
+        "upload": 14.342,
+        "analysis": 45.414,
+        "download": 0.195
+      }
     }
   ],
-  "sample_count": 2,
-  "upload_and_analysis_overlap_count": 2
+  "sample_count": 4,
+  "upload_and_analysis_overlap_count": 4
 }

@@ -1,0 +1,41 @@
+{
+  "member": "skyd-ai-f0fg",
+  "window": [
+    "2026-12-04T18:36:14.934+00:00",
+    "2026-12-05T03:46:56.495+09:00"
+  ],
+  "operations": [
+    {
+      "inserted": "2026-12-04T10:43:18.692-08:00",
+      "ended": "2026-12-04T10:44:28.048-08:00",
+      "type": "update",
+      "status": "DONE",
+      "error_codes": []
+    },
+    {
+      "inserted": "2026-12-04T10:37:15.872-08:00",
+      "ended": "2026-12-04T10:37:15.872-08:00",
+      "type": "compute.instances.repair.recreateInstance",
+      "status": "DONE",
+      "error_codes": []
+    }
+  ],
+  "final_creations": [
+    {
+      "vm": "skyd-ai-f0fg",
+      "id": "2881621388752275974",
+      "zone": "asia-northeast3-a",
+      "created_at": "2026-12-04T09:14:17.447-08:00",
+      "last_start": "2026-12-04T10:44:25.242-08:00",
+      "last_stop": "2026-12-04T10:44:10.115-08:00"
+    },
+    {
+      "vm": "skyd-ai-tqqk",
+      "id": "423900605010890506",
+      "zone": "asia-northeast3-b",
+      "created_at": "2026-12-04T09:01:25.793-08:00",
+      "last_start": "2026-12-04T09:01:33.787-08:00",
+      "last_stop": null
+    }
+  ]
+}

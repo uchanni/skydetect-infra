@@ -32,6 +32,26 @@
       }
     },
     {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:42:00Z",
+      "cpu_pct": 13.255,
+      "client_phase_seconds": {
+        "upload": 41.574,
+        "analysis": 60.0,
+        "download": 0.498
+      }
+    },
+    {
+      "vm_id": "2881621388752275974",
+      "end": "2026-12-04T17:43:00Z",
+      "cpu_pct": 10.1048,
+      "client_phase_seconds": {
+        "upload": 0,
+        "analysis": 60.0,
+        "download": 0
+      }
+    },
+    {
       "vm_id": "423900605010890506",
       "end": "2026-12-04T17:39:00Z",
       "cpu_pct": 75.286,
@@ -60,8 +80,28 @@
         "analysis": 56.967,
         "download": 3.64
       }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:42:00Z",
+      "cpu_pct": 99.8773,
+      "client_phase_seconds": {
+        "upload": 41.574,
+        "analysis": 60.0,
+        "download": 0.498
+      }
+    },
+    {
+      "vm_id": "423900605010890506",
+      "end": "2026-12-04T17:43:00Z",
+      "cpu_pct": 92.9485,
+      "client_phase_seconds": {
+        "upload": 0,
+        "analysis": 60.0,
+        "download": 0
+      }
     }
   ],
-  "sample_count": 6,
-  "upload_and_analysis_overlap_count": 4
+  "sample_count": 10,
+  "upload_and_analysis_overlap_count": 6
 }
