@@ -1,7 +1,7 @@
 {
   "denominator": 5,
   "success": 5,
-  "method": "nearest-rank p95; single worker; sequential browser jobs; automated selection included in E2E",
+  "method": "AI 1대에서 순차 실행한 브라우저 작업 5건. E2E에는 자동 ROI 선택 시간이 포함된다. nearest-rank p95는 5회 중 최댓값이다. geometry-13s.mp4는 인프라 경로와 다운로드 무결성 확인용이며, CP2 성능 비교의 기준 입력은 실촬영 클립 A다.",
   "end_to_end_seconds": [
     12.714,
     11.065,

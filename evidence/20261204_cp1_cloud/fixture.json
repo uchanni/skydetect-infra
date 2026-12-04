@@ -13,6 +13,6 @@
     }
   ],
   "generator": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
-  "purpose": "Synthetic geometric motion. Infrastructure latency and download integrity only.",
+  "purpose": "Synthetic geometric motion for end-to-end infrastructure path and download integrity checks only.",
   "command": "ffmpeg -hide_banner -loglevel error -y -f lavfi -i 'color=c=0x6f808f:s=1280x720:r=20:d=13' -f lavfi -i 'testsrc2=s=48x48:r=20:d=13' -filter_complex_threads 1 -filter_complex \"overlay=x='160+35*t':y='320+12*sin(t)':shortest=1\" -c:v libx264 -threads 1 -pix_fmt yuv420p -crf 18 -movflags +faststart .build/cp1/geometry-13s.mp4"
 }
