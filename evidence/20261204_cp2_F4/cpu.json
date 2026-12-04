@@ -1,0 +1,18 @@
+{
+  "metric": "compute.googleapis.com/instance/cpu/utilization",
+  "vm": "skyd-ai-0q8m",
+  "zone": "asia-northeast3-a",
+  "start": "2026-12-04T14:42:31.413000Z",
+  "end": "2026-12-04T14:44:41.081000Z",
+  "samples": 2,
+  "points": [
+    {
+      "utc": "2026-12-04T14:43:00Z",
+      "cpu_pct": 39.293
+    },
+    {
+      "utc": "2026-12-04T14:44:00Z",
+      "cpu_pct": 60.988
+    }
+  ]
+}

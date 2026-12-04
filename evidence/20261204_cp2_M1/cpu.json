@@ -1,0 +1,38 @@
+{
+  "metric": "compute.googleapis.com/instance/cpu/utilization",
+  "vm": "skyd-ai-0q8m",
+  "zone": "asia-northeast3-a",
+  "start": "2026-12-04T14:44:44.987000Z",
+  "end": "2026-12-04T14:51:58.783000Z",
+  "samples": 7,
+  "points": [
+    {
+      "utc": "2026-12-04T14:45:00Z",
+      "cpu_pct": 62.208
+    },
+    {
+      "utc": "2026-12-04T14:46:00Z",
+      "cpu_pct": 63.393
+    },
+    {
+      "utc": "2026-12-04T14:47:00Z",
+      "cpu_pct": 60.065
+    },
+    {
+      "utc": "2026-12-04T14:48:00Z",
+      "cpu_pct": 60.725
+    },
+    {
+      "utc": "2026-12-04T14:49:00Z",
+      "cpu_pct": 62.193
+    },
+    {
+      "utc": "2026-12-04T14:50:00Z",
+      "cpu_pct": 63.802
+    },
+    {
+      "utc": "2026-12-04T14:51:00Z",
+      "cpu_pct": 60.948
+    }
+  ]
+}

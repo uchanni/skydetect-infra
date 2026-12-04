@@ -1,0 +1,383 @@
+{
+  "start": "2026-12-04T23:52:08+09:00",
+  "end": "2026-12-04T23:52:18+09:00",
+  "file": "cp2-ai-one-cleanup.tfplan",
+  "sha256": "4610fe535b231cb8433ed8d2dc49cb5b1ac36ce39e2bf41a75d3b4d9cbbae8ab",
+  "create": 0,
+  "update": 0,
+  "delete": 62,
+  "changes": [
+    {
+      "address": "google_compute_address.ai",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_backend_bucket.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_backend_service.app",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_forwarding_rule.ai",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_global_address.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_global_forwarding_rule.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_health_check.app",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_instance_template.service[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_instance_template.service[\"app\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_managed_ssl_certificate.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_region_backend_service.ai",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_region_health_check.ai",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_region_health_check.repair[\"app\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_region_instance_group_manager.service[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_region_instance_group_manager.service[\"app\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_target_https_proxy.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_url_map.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_secret_manager_secret.s[\"db-password\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_secret_manager_secret.s[\"operator-password\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_secret_manager_secret_iam_member.reader[\"db-password\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_secret_manager_secret_iam_member.reader[\"operator-password\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_secret_manager_secret_version.s[\"db-password\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_secret_manager_secret_version.s[\"operator-password\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_sql_database.app",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_sql_database_instance.main",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.google_sql_user.app",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.random_password.db",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.database.random_password.operator",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_artifact_registry_repository_iam_member.reader[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_artifact_registry_repository_iam_member.reader[\"app\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_artifact_registry_repository_iam_member.reader[\"camera\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_project_iam_member.observability[\"ai:roles/logging.logWriter\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_project_iam_member.observability[\"ai:roles/monitoring.metricWriter\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_project_iam_member.observability[\"app:roles/logging.logWriter\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_project_iam_member.observability[\"app:roles/monitoring.metricWriter\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_project_iam_member.observability[\"camera:roles/logging.logWriter\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_project_iam_member.observability[\"camera:roles/monitoring.metricWriter\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_service_account.role[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_service_account.role[\"app\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.iam.google_service_account.role[\"camera\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.app_to_camera",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.hc_to_ai",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.hc_to_camera",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.iap_ssh",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.internal_to_ai",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.lb_to_app",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_global_address.private_services",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_network.vpc",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_router.router",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_router_nat.nat",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_subnetwork.subnets[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_subnetwork.subnets[\"app\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_compute_subnetwork.subnets[\"camera\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.network.google_service_networking_connection.private_services",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket.private[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket.private[\"clips\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket.web",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket_iam_member.ai_rw",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket_iam_member.clips_ro",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket_iam_member.clips_rw",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.google_storage_bucket_iam_member.web_public",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "module.storage.random_id.suffix",
+      "actions": [
+        "delete"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "ai-detach": {
+    "start": "2026-12-04T23:33:35+0900",
+    "end": "2026-12-04T23:33:59+0900",
+    "result": "Apply complete! Resources: 0 added, 1 changed, 0 destroyed."
+  },
+  "ai-repair-delete": {
+    "start": "2026-12-04T23:42:05+0900",
+    "end": "2026-12-04T23:42:18+0900",
+    "result": "Apply complete! Resources: 0 added, 0 changed, 1 destroyed."
+  },
+  "checks_after": [
+    "skyd-ai-health",
+    "skyd-app-repair",
+    "skyd-spring-health"
+  ],
+  "prior_plan_sha256": "a051272bffcca991931e869d24d1346183b91aea30d33f1249018b6ecf3ac8e0",
+  "delete_plan_sha256": "17fb8cf8b10fd56a7ab699f0df6ba45a0ecde8d58bf650050a1826a38f271fc8"
+}

@@ -1,0 +1,17 @@
+{
+  "start": "2026-12-04T23:41:34+09:00",
+  "end": "2026-12-04T23:41:45+09:00",
+  "file": "cp2-ai-one-repair.tfplan",
+  "sha256": "17fb8cf8b10fd56a7ab699f0df6ba45a0ecde8d58bf650050a1826a38f271fc8",
+  "create": 0,
+  "update": 0,
+  "delete": 1,
+  "changes": [
+    {
+      "address": "google_compute_region_health_check.repair[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    }
+  ]
+}
