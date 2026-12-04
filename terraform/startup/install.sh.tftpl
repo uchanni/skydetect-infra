@@ -1,0 +1,27 @@
+#!/bin/bash
+set -eu
+install -d -m 700 /opt/skydetect
+cat > /opt/skydetect/start <<'SKYDETECT_RUNTIME'
+${runtime}
+SKYDETECT_RUNTIME
+chmod 700 /opt/skydetect/start
+cat > /etc/systemd/system/skydetect.service <<'UNIT'
+[Unit]
+Description=SkyDetect service
+After=network-online.target docker.service
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/opt/skydetect/start
+Restart=on-failure
+RestartSec=20
+TimeoutStartSec=30min
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+systemctl daemon-reload
+systemctl enable --now skydetect.service

@@ -1,6 +1,5 @@
 # SkyDetect 인프라 (본 스택). 구성도는 docs/REPORT.md 참고.
-# 1단계(현재): 네트워크, IAM, 데이터베이스, 저장소
-# 2단계(다음): 앱·AI·카메라 VM(MIG), 외부·내부 로드밸런서, 모니터링·SLO
+# CP1은 compute.tf와 lb.tf에서 앱·AI VM과 두 로드밸런서를 연결한다.
 
 locals {
   labels = {
@@ -26,6 +25,7 @@ module "iam" {
 }
 
 module "database" {
+  depends_on                  = [module.network]
   source                      = "./modules/database"
   name                        = var.name
   region                      = var.region

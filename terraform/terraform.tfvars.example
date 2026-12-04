@@ -10,3 +10,9 @@ db_tier              = "db-g1-small"
 db_availability_type = "ZONAL"
 
 retention_days = 30
+
+# docker image inspect --format "{{.Descriptor.digest}}" 로 확인한 값으로 교체
+image_digests = {
+  app = "sha256:<backend digest>"
+  ai  = "sha256:<ai-multirocket digest>"
+}

@@ -5,7 +5,7 @@
 #   앱 → AI(8000), 카메라 → AI(8000)  : 내부 태그 기반
 #   앱 → 카메라(8080 clip-bridge, 8888 HLS, 8889 WHEP)
 #   송출 노트북 → 카메라(8554 RTSP)     : publisher_cidrs 만
-#   브라우저 → 카메라(8189 WebRTC 미디어): WebRTC 특성상 공개 (알려진 예외, 리포트에 기록)
+#   브라우저 → 카메라(8189): 시청 CIDR을 지정했을 때만 허용
 #   관리자 SSH                         : IAP 대역만
 
 locals {
@@ -139,6 +139,7 @@ resource "google_compute_firewall" "rtsp_publish" {
 }
 
 resource "google_compute_firewall" "webrtc_media" {
+  count         = length(var.webrtc_viewer_cidrs) > 0 ? 1 : 0
   name          = "${var.name}-allow-webrtc-media"
   network       = google_compute_network.vpc.id
   direction     = "INGRESS"

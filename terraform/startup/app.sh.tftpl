@@ -1,0 +1,27 @@
+if ! command -v nginx >/dev/null; then
+    apt-get -o Acquire::Retries=3 update
+    apt-get -o DPkg::Lock::Timeout=120 install -y nginx
+fi
+cat > /etc/nginx/sites-available/default <<'GATEWAY'
+${gateway}
+GATEWAY
+nginx -t
+systemctl enable --now nginx
+systemctl reload nginx
+
+read_secret() {
+    local url="https://secretmanager.googleapis.com/v1/projects/${project}/secrets/$1/versions/latest:access"
+    printf 'header = "Authorization: Bearer %s"\n' "$(access_token)" |
+        curl --config - -fsS "$url" |
+        python3 -c 'import sys,json,base64; sys.stdout.buffer.write(base64.b64decode(json.load(sys.stdin)["payload"]["data"]))'
+}
+SPRING_DATASOURCE_PASSWORD=$(read_secret '${db_secret}')
+SKYDETECT_AUTH_INITIAL_OPERATOR_PASSWORD=$(read_secret '${operator_secret}')
+export SPRING_DATASOURCE_PASSWORD SKYDETECT_AUTH_INITIAL_OPERATOR_PASSWORD
+if docker container inspect backend >/dev/null 2>&1; then docker rm -f backend >/dev/null; fi
+docker run -d --name backend --restart on-failure -p 127.0.0.1:8080:8080 \
+    -e 'SPRING_DATASOURCE_URL=jdbc:mysql://${database_ip}:3306/skydetect?sslMode=REQUIRED&serverTimezone=Asia/Seoul' \
+    -e SPRING_DATASOURCE_USERNAME='${database_user}' -e SPRING_DATASOURCE_PASSWORD \
+    -e SKYDETECT_AUTH_INITIAL_OPERATOR_USERNAME=operator -e SKYDETECT_AUTH_INITIAL_OPERATOR_PASSWORD \
+    -e SERVER_SERVLET_SESSION_COOKIE_SECURE=true -e SERVER_FORWARD_HEADERS_STRATEGY=framework \
+    "$image"

@@ -1,0 +1,45 @@
+--- a/src/components/LoginView.vue
++++ b/src/components/LoginView.vue
+@@ -13,8 +13,6 @@
+ import { ref, computed } from 'vue'
+ import { useAuth } from '../composables/useAuth.js'
+ import { useLocale } from '../composables/useLocale.js'
+-import LoginDemo from './LoginDemo.vue'
+-import LoginGuide from './LoginGuide.vue'
+ import AccountForms from './AccountForms.vue'
+ import InstallBanner from './InstallBanner.vue'
+ import DroneMark from './DroneMark.vue'
+@@ -26,9 +24,7 @@
+ const { t, isKo, setLocale } = useLocale()
+ 
+ const PARTS = [
+-  { key: 'live', title: 'login.enter.live', text: 'login.enter.live.text' },
+   { key: 'upload', title: 'login.enter.upload', text: 'login.enter.upload.text' },
+-  { key: 'history', title: 'login.enter.history', text: 'login.enter.history.text' },
+ ]
+ 
+ const username = ref('operator')
+@@ -123,11 +119,8 @@
+           <section class="login__hero">
+             <h1>{{ t('login.title') }}</h1>
+             <p class="dim">{{ t('login.subtitle') }}</p>
+-            <div class="login__demo"><LoginDemo /></div>
+-            <p class="login__hint mono">↓ {{ t('login.scroll') }}</p>
+           </section>
+ 
+-          <LoginGuide />
+         </div>
+       </div>
+     </aside>
+@@ -172,11 +165,6 @@
+ 
+         <p v-if="resetDone" class="login__ok" role="status">{{ t('acct.reset.done') }}</p>
+ 
+-        <nav class="login__links" :aria-label="t('acct.links')">
+-          <button type="button" @click="accountMode = 'signup'">{{ t('acct.link.signup') }}</button>
+-          <button type="button" @click="accountMode = 'find-id'">{{ t('acct.link.findid') }}</button>
+-          <button type="button" @click="accountMode = 'find-pw'">{{ t('acct.link.findpw') }}</button>
+-        </nav>
+       </form>
+ 
+       <!-- 로그인 후: 들어갈 파트 고르기 -->

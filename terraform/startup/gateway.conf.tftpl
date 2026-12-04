@@ -1,0 +1,61 @@
+map $uri $allowed_ai_path {
+    default 0;
+    ~^/(ai|ai-minirocket)/(health|api/(videos/upload|tracks/manual|files))$ 1;
+}
+
+log_format skydetect '$time_iso8601 $request_method $uri $status $request_time';
+upstream spring { server 127.0.0.1:8080; }
+upstream ai { server ${ai_ip}:8000; }
+
+server {
+    listen 80 default_server;
+    server_name _;
+    access_log /var/log/nginx/access.log skydetect;
+    client_max_body_size 256m;
+    proxy_read_timeout 600s;
+    proxy_send_timeout 600s;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header Host $host;
+    add_header Cache-Control "private, no-store" always;
+
+    location = /healthz {
+        access_log off;
+        proxy_connect_timeout 2s;
+        proxy_read_timeout 2s;
+        proxy_set_header Cookie "";
+        proxy_hide_header Set-Cookie;
+        proxy_pass http://spring/api/auth/me;
+        proxy_intercept_errors on;
+        error_page 401 = @spring_alive;
+    }
+    location @spring_alive { return 200 "ready\n"; }
+
+    location = /_session {
+        internal;
+        proxy_method GET;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_pass http://spring/api/auth/me;
+    }
+    location ~ ^/api/auth/(login|logout|me)$ { proxy_pass http://spring; }
+    location /api/auth/ { return 403; }
+    location /api/ { proxy_pass http://spring/api/; }
+    location /ai/ {
+        if ($allowed_ai_path = 0) { return 404; }
+        if ($http_sec_fetch_site = cross-site) { return 403; }
+        auth_request /_session;
+        proxy_set_header Cookie "";
+        proxy_set_header Authorization "";
+        proxy_pass http://ai/;
+    }
+    location /ai-minirocket/ {
+        if ($allowed_ai_path = 0) { return 404; }
+        if ($http_sec_fetch_site = cross-site) { return 403; }
+        auth_request /_session;
+        proxy_set_header Cookie "";
+        proxy_set_header Authorization "";
+        proxy_pass http://ai/;
+    }
+    location / { return 404; }
+}

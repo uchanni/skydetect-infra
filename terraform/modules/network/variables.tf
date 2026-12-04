@@ -32,5 +32,5 @@ variable "publisher_cidrs" {
 variable "webrtc_viewer_cidrs" {
   description = "WebRTC 미디어(8189)를 허용할 대역. 관제 기관 대역을 알면 좁힌다."
   type        = list(string)
-  default     = ["0.0.0.0/0"]
+  default     = []
 }

@@ -88,7 +88,7 @@ locals {
 }
 
 resource "google_secret_manager_secret" "s" {
-  for_each  = local.secrets
+  for_each  = toset(["db-password", "operator-password"])
   secret_id = "${var.name}-${each.key}"
   labels    = var.labels
 
@@ -102,14 +102,14 @@ resource "google_secret_manager_secret" "s" {
 }
 
 resource "google_secret_manager_secret_version" "s" {
-  for_each    = local.secrets
+  for_each    = toset(["db-password", "operator-password"])
   secret      = google_secret_manager_secret.s[each.key].id
-  secret_data = each.value
+  secret_data = local.secrets[each.key]
 }
 
 # 앱 VM 만 시크릿을 읽는다
 resource "google_secret_manager_secret_iam_member" "reader" {
-  for_each  = local.secrets
+  for_each  = toset(["db-password", "operator-password"])
   secret_id = google_secret_manager_secret.s[each.key].id
   role      = "roles/secretmanager.secretAccessor"
   member    = "serviceAccount:${var.reader_service_account}"

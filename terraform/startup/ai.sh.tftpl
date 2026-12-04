@@ -1,0 +1,20 @@
+if ! command -v gcsfuse >/dev/null; then
+    curl -fsS https://packages.cloud.google.com/apt/doc/apt-key.gpg -o /usr/share/keyrings/cloud.google.asc
+    chmod 644 /usr/share/keyrings/cloud.google.asc
+    echo 'deb [signed-by=/usr/share/keyrings/cloud.google.asc] https://packages.cloud.google.com/apt gcsfuse-bookworm main' > /etc/apt/sources.list.d/gcsfuse.list
+    apt-get -o Acquire::Retries=3 update
+    apt-get -o DPkg::Lock::Timeout=120 install -y gcsfuse
+fi
+mount_dir=/mnt/skydetect-ai
+mkdir -p "$mount_dir"
+if ! mountpoint -q "$mount_dir"; then
+    gcsfuse --implicit-dirs --metadata-cache-ttl-secs 0 --metadata-cache-negative-ttl-secs 0 \
+        -o allow_other '${bucket}' "$mount_dir"
+fi
+mountpoint -q "$mount_dir"
+mkdir -p "$mount_dir/storage/uploads" "$mount_dir/artifacts/manual_tracks"
+if docker container inspect ai >/dev/null 2>&1; then docker rm -f ai >/dev/null; fi
+docker run -d --name ai --restart on-failure -p 8000:8000 \
+    -e SKYDETECT_UPLOAD_DIR=/app/storage/uploads -e SKYDETECT_TRACK_OUTPUT_DIR=/app/artifacts/manual_tracks \
+    --mount "type=bind,src=$mount_dir/storage,dst=/app/storage" \
+    --mount "type=bind,src=$mount_dir/artifacts,dst=/app/artifacts" "$image"

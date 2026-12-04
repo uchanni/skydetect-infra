@@ -10,7 +10,7 @@ camera=false
 usage() {
     echo "Usage: $0 [--with-camera] [--push]"
     echo "Default: build and load backend and ai-multirocket locally."
-    echo "--with-camera also builds clip-bridge. --push publishes to the bootstrap registry."
+    echo "--with-camera includes clip-bridge. --push publishes existing local images without rebuilding."
 }
 
 for option in "$@"; do
@@ -24,11 +24,29 @@ done
 
 registry=skydetect-local
 if "$push"; then
-    registry=$(terraform -chdir="$root/terraform/bootstrap" output -raw image_repository)
-    if [[ "$registry" != "asia-northeast3-docker.pkg.dev/skydetect-516709/skydetect" ]]; then
-        echo "Bootstrap registry does not match the assignment project." >&2
-        exit 1
-    fi
+    destination=$(terraform -chdir="$root/terraform/bootstrap" output -raw image_repository)
+    project=$(gcloud config get-value project 2>/dev/null)
+    [[ -n "$project" && "$destination" == *-docker.pkg.dev/"$project"/skydetect ]] || {
+        echo "Bootstrap registry and active gcloud project must match." >&2; exit 1;
+    }
+    publish_existing() {
+        local name=$1 source_name=$2 revision tag local_digest remote_digest
+        revision=$(awk -v name="$source_name" '$1 == name {print $3}' "$root/app/sources.lock")
+        [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+        tag="$name:${revision:0:7}"
+        local_digest=$(docker image inspect --format '{{.Descriptor.digest}}' "$registry/$tag")
+        [[ "$local_digest" =~ ^sha256:[a-f0-9]{64}$ ]]
+        [[ "$(docker image inspect --format '{{index .Config.Labels "org.opencontainers.image.revision"}}' "$registry/$tag")" == "$revision" ]]
+        docker tag "$registry/$tag" "$destination/$tag"
+        docker push "$destination/$tag"
+        remote_digest=$(gcloud artifacts docker images describe "$destination/$tag" --format='value(image_summary.digest)')
+        [[ "$local_digest" == "$remote_digest" ]] || { echo "Registry digest mismatch for $name" >&2; return 1; }
+        echo "$name $remote_digest"
+    }
+    publish_existing backend skydetect-backend
+    publish_existing ai-multirocket skydetect-ai
+    if "$camera"; then publish_existing clip-bridge skydetect-ai; fi
+    exit 0
 fi
 
 docker buildx version >/dev/null
@@ -81,6 +99,5 @@ if "$camera"; then
 fi
 
 for tag in "${tags[@]}"; do
-    if "$push"; then docker push "$tag"; fi
     docker image inspect --format '{{.Os}}/{{.Architecture}} {{.Id}}' "$tag"
 done
