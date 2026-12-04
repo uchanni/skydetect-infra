@@ -38,7 +38,13 @@ server {
         proxy_set_header X-Forwarded-Proto https;
         proxy_pass http://spring/api/auth/me;
     }
-    location ~ ^/api/auth/(login|logout|me)$ { proxy_pass http://spring; }
+    location = /api/auth/me {
+        add_header Cache-Control "private, no-store" always;
+        # nginx adds this header on successful session lookup, not on 401.
+        add_header X-SkyDetect-App $hostname;
+        proxy_pass http://spring;
+    }
+    location ~ ^/api/auth/(login|logout)$ { proxy_pass http://spring; }
     location /api/auth/ { return 403; }
     location /api/ { proxy_pass http://spring/api/; }
     location /ai/ {

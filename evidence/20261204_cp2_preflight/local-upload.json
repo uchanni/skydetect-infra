@@ -1,0 +1,36 @@
+{
+  "started": "2026-12-04T21:12:21+09:00",
+  "image_digest": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+  "runtime": "Docker Desktop linux/amd64, localhost, one AI, local storage",
+  "uploads": {
+    "A": {
+      "source_sha256": "300887c96863fe2f1da418fbdf010f3db66ce47a63e7827bfc489a05d83d1780",
+      "transcoded": true,
+      "codec_before": "hevc",
+      "width": 1920,
+      "height": 1080,
+      "frames": 170,
+      "roi_xywh": [
+        938.0,
+        612.5,
+        17.0,
+        11.0
+      ]
+    },
+    "B": {
+      "source_sha256": "8dc83a5c58c32d5aa0c92ea0d5560f80bb4cd74c1701303bfa14f366fc0cd27b",
+      "transcoded": true,
+      "codec_before": "hevc",
+      "width": 1920,
+      "height": 1080,
+      "frames": 351,
+      "roi_xywh": [
+        458.5,
+        527.0,
+        15.0,
+        12.0
+      ]
+    }
+  },
+  "finished": "2026-12-04T21:12:47+09:00"
+}

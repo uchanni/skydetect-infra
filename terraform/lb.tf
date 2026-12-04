@@ -125,3 +125,18 @@ resource "google_compute_global_forwarding_rule" "web" {
 output "site_url" {
   value = "https://${local.https_host}"
 }
+
+# More conservative than the traffic checks. A briefly busy VM should not be recreated.
+resource "google_compute_region_health_check" "repair" {
+  for_each            = { for role, cfg in local.roles : role => cfg if var.autoheal[role] }
+  name                = "${var.name}-${each.key}-repair"
+  region              = var.region
+  check_interval_sec  = 10
+  timeout_sec         = 5
+  unhealthy_threshold = 6
+  healthy_threshold   = 2
+  http_health_check {
+    port         = each.value.port
+    request_path = each.key == "ai" ? "/health" : "/healthz"
+  }
+}

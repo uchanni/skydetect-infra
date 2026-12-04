@@ -1,3 +1,4 @@
+%{ if shared ~}
 if ! command -v gcsfuse >/dev/null; then
     curl -fsS https://packages.cloud.google.com/apt/doc/apt-key.gpg -o /usr/share/keyrings/cloud.google.asc
     chmod 644 /usr/share/keyrings/cloud.google.asc
@@ -12,6 +13,9 @@ if ! mountpoint -q "$mount_dir"; then
         -o allow_other '${bucket}' "$mount_dir"
 fi
 mountpoint -q "$mount_dir"
+%{ else ~}
+mount_dir=/var/lib/skydetect-ai-local
+%{ endif ~}
 mkdir -p "$mount_dir/storage/uploads" "$mount_dir/artifacts/manual_tracks"
 if docker container inspect ai >/dev/null 2>&1; then docker rm -f ai >/dev/null; fi
 docker run -d --name ai --restart on-failure -p 8000:8000 \

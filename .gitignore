@@ -20,10 +20,11 @@ kubeconfig
 # 팀 저장소 clone, 빌드 산출물 (팀 코드는 커밋하지 않는다)
 .build/
 node_modules/
+__pycache__/
 
 # 측정 원본 중 큰 파일
 *.mp4
-*.mov
+*.[Mm][Oo][Vv]
 results/raw/
 
 .DS_Store

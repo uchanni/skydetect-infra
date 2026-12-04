@@ -1,0 +1,54 @@
+{
+  "A": {
+    "path": "~/Desktop/테스트 영상/드론1.MOV",
+    "source": "팀 캡스톤 촬영 데이터",
+    "sha256": "300887c96863fe2f1da418fbdf010f3db66ce47a63e7827bfc489a05d83d1780",
+    "bytes": 14899479,
+    "stream": {
+      "codec_name": "hevc",
+      "width": 3840,
+      "height": 2160,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "duration": "5.666667",
+      "nb_frames": "170",
+      "side_data_list": [
+        {},
+        {}
+      ]
+    },
+    "start_frame": 0,
+    "roi_xywh": [
+      1876,
+      1225,
+      34,
+      22
+    ]
+  },
+  "B": {
+    "path": "~/Desktop/테스트 영상/새1.MOV",
+    "source": "팀 캡스톤 촬영 데이터",
+    "sha256": "8dc83a5c58c32d5aa0c92ea0d5560f80bb4cd74c1701303bfa14f366fc0cd27b",
+    "bytes": 38759326,
+    "stream": {
+      "codec_name": "hevc",
+      "width": 3840,
+      "height": 2160,
+      "r_frame_rate": "60000/1001",
+      "avg_frame_rate": "105300/1757",
+      "duration": "5.855000",
+      "nb_frames": "351",
+      "side_data_list": [
+        {},
+        {}
+      ]
+    },
+    "start_frame": 0,
+    "roi_xywh": [
+      917,
+      1054,
+      30,
+      24
+    ]
+  }
+}

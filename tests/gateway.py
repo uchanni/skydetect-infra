@@ -94,6 +94,18 @@ def main():
                 session = {"JSESSIONID": cookie.split(";",1)[0].split("=",1)[1]}
             finally:
                 conn.close()
+            for authenticated in (False, True):
+                conn = HTTPConnection("127.0.0.1", port, timeout=10)
+                try:
+                    headers = {"Cookie": "JSESSIONID=" + session["JSESSIONID"]} if authenticated else {}
+                    conn.request("GET", "/api/auth/me", headers=headers)
+                    me = conn.getresponse()
+                    check("Session probe status auth=" + str(authenticated), me.status, 200 if authenticated else 401)
+                    check("App identity header auth=" + str(authenticated), bool(me.getheader("X-SkyDetect-App")), authenticated)
+                    check("Session probe no-store auth=" + str(authenticated), "no-store" in (me.getheader("Cache-Control") or ""), True)
+                    me.read()
+                finally:
+                    conn.close()
             wait_until(lambda: request(port, "GET", "/ai/health", session)[0] == 200, "MultiRocket")
             for prefix in ["/ai", "/ai-minirocket"]:
                 check(prefix + " operator GET", request(port, "GET", prefix + "/health", session)[0], 200)

@@ -16,6 +16,22 @@ variable "group_sizes" {
   }
 }
 
+variable "autoheal" {
+  description = "역할별 MIG 애플리케이션 자동 복구. 1대 기준 시험에서는 AI를 끈다."
+  type        = object({ app = bool, ai = bool })
+  default     = { app = false, ai = false }
+}
+
+variable "ai_storage" {
+  description = "M3 단일 VM 비용 비교에만 local을 사용한다."
+  type        = string
+  default     = "gcsfuse"
+  validation {
+    condition     = contains(["gcsfuse", "local"], var.ai_storage)
+    error_message = "ai_storage must be gcsfuse or local."
+  }
+}
+
 locals {
   roles = {
     app = { image = "backend", machine = "e2-medium", port = 80 }
@@ -66,6 +82,7 @@ resource "google_compute_instance_template" "service" {
       }),
       each.key == "ai" ? templatefile("${path.module}/startup/ai.sh.tftpl", {
         bucket = module.storage.ai_bucket
+        shared = var.ai_storage == "gcsfuse"
         }) : templatefile("${path.module}/startup/app.sh.tftpl", {
         project         = var.project_id
         database_ip     = module.database.private_ip
@@ -80,16 +97,37 @@ resource "google_compute_instance_template" "service" {
 }
 
 resource "google_compute_region_instance_group_manager" "service" {
-  for_each                  = local.roles
-  name                      = "${var.name}-${each.key}"
-  region                    = var.region
-  distribution_policy_zones = [for suffix in ["a", "b"] : "${var.region}-${suffix}"]
-  base_instance_name        = "${var.name}-${each.key}"
-  target_size               = var.group_sizes[each.key]
+  for_each                         = local.roles
+  name                             = "${var.name}-${each.key}"
+  region                           = var.region
+  distribution_policy_target_shape = "EVEN"
+  distribution_policy_zones        = [for suffix in ["a", "b"] : "${var.region}-${suffix}"]
+  base_instance_name               = "${var.name}-${each.key}"
+  target_size                      = var.group_sizes[each.key]
   version { instance_template = google_compute_instance_template.service[each.key].self_link }
   named_port {
     name = "http"
     port = each.value.port
+  }
+  dynamic "auto_healing_policies" {
+    for_each = var.autoheal[each.key] ? [each.key] : []
+    content {
+      health_check      = google_compute_region_health_check.repair[each.key].id
+      initial_delay_sec = 600
+    }
+  }
+  # M3 changes the template only for AI. Roll it out before measuring the next mode.
+  update_policy {
+    type                  = "PROACTIVE"
+    minimal_action        = "REPLACE"
+    max_surge_fixed       = 2
+    max_unavailable_fixed = 0
+  }
+  lifecycle {
+    precondition {
+      condition     = each.key != "ai" || var.ai_storage == "gcsfuse" || var.group_sizes.ai == 1
+      error_message = "Local AI storage requires exactly one worker."
+    }
   }
   depends_on = [module.storage, module.database, module.iam, module.network]
 }

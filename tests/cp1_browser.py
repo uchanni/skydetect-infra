@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+from cp2_clips import load_clip, upload_geometry
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,7 +31,7 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def run_job(page, clip, folder, index, record):
+def run_job(page, clip, folder, index, record, fixture=None):
     page.locator(".parts .part").click()
     # Set full-clip analysis rather than the UI's default 10-second excerpt.
     page.locator('[aria-controls="upload-setup"]').click()
@@ -42,27 +43,36 @@ def run_job(page, clip, folder, index, record):
         page.locator("input[type=file]").set_input_files(clip)
     record["upload_status"] = upload.value.status
     assert upload.value.ok, "upload"
+    uploaded = upload.value.json()
+    meta = uploaded["metadata"]
+    width, height = meta["width"], meta["height"]
+    bbox = upload_geometry(fixture, uploaded) if fixture else [160, 320, 48, 48]
+    expected_frames = int(fixture["stream"]["nb_frames"]) if fixture else 260
     page.wait_for_function(
-        "document.querySelector('.upload__video')?.videoWidth === 1280"
+        "w => document.querySelector('.upload__video')?.videoWidth === w", arg=width
     )
     page.locator(".upload__select button").first.click()
     canvas = page.locator(".upload__stage canvas").first
     canvas.scroll_into_view_if_needed()
     rect = canvas.bounding_box()
-    scale = min(rect["width"] / 1280, rect["height"] / 720)
-    x = rect["x"] + (rect["width"] - 1280 * scale) / 2
-    y = rect["y"] + (rect["height"] - 720 * scale) / 2
-    page.mouse.move(x + 160 * scale, y + 320 * scale)
+    scale = min(rect["width"] / width, rect["height"] / height)
+    x = rect["x"] + (rect["width"] - width * scale) / 2
+    y = rect["y"] + (rect["height"] - height * scale) / 2
+    left, top, box_width, box_height = bbox
+    page.mouse.move(x + left * scale, y + top * scale)
     page.mouse.down()
-    page.mouse.move(x + 208 * scale, y + 368 * scale, steps=5)
+    page.mouse.move(
+        x + (left + box_width) * scale, y + (top + box_height) * scale, steps=5
+    )
     page.mouse.up()
-    # Normalize manual drawing to identical original-pixel coordinates on every run.
+    # setBoxField rounds untouched centers. Write the fractional center last.
+    centers = [("중심 X", left + box_width / 2), ("중심 Y", top + box_height / 2)]
+    centers.sort(key=lambda field: field[1] % 1)
     for label, val in [
-        ("bbox W", 49),
-        ("bbox W", 48),
-        ("bbox H", 48),
-        ("중심 X", 184),
-        ("중심 Y", 344),
+        ("bbox W", box_width + 1),
+        ("bbox W", box_width),
+        ("bbox H", box_height),
+        *centers,
     ]:
         field = page.get_by_label(label, exact=True)
         field.fill(str(val))
@@ -81,12 +91,7 @@ def run_job(page, clip, folder, index, record):
         for key, value in settings.items()
         if key not in ("video_path", "source_video_id")
     }
-    assert settings["init_frame_index"] == 0 and settings["target_bbox"] == [
-        160,
-        320,
-        48,
-        48,
-    ]
+    assert settings["init_frame_index"] == 0 and settings["target_bbox"] == bbox
     assert settings.get("max_seconds") is None
     assert response.ok, "analysis"
     link = page.locator(".upload__downloads a").filter(has_text="Overlay")
@@ -109,7 +114,7 @@ def run_job(page, clip, folder, index, record):
             str(target),
         )
     )["streams"][0]
-    assert int(stream["nb_frames"]) == 260, "incomplete overlay"
+    assert int(stream["nb_frames"]) == expected_frames, "incomplete overlay"
     record.update(
         download_bytes=target.stat().st_size, download_sha256=sha(target), video=stream
     )
@@ -123,11 +128,21 @@ def main():
     parser.add_argument("clip", type=Path)
     parser.add_argument("evidence", type=Path)
     parser.add_argument("--runs", type=int, default=5)
+    parser.add_argument("--cp2-clip", choices=["A", "B"])
     args = parser.parse_args()
     if args.runs < 1:
         parser.error("runs must be positive")
     clip = args.clip.resolve()
     folder = args.evidence.resolve()
+    fixture = None
+    if args.cp2_clip:
+        approved, fixture = load_clip(args.cp2_clip)
+        if not clip.samefile(approved) or not folder.is_relative_to(
+            ROOT / ".build/cp2"
+        ):
+            parser.error(
+                "Use the approved MOV and a private .build/cp2 output directory"
+            )
     folder.mkdir(parents=True, exist_ok=False)
     project = output("gcloud", "config", "get-value", "project")
     registry = output(
@@ -218,7 +233,7 @@ def main():
                 row = {"index": index, "started_kst": now(), "passed": False}
                 evidence["runs"].append(row)
                 try:
-                    run_job(page, clip, folder, index, row)
+                    run_job(page, clip, folder, index, row, fixture)
                 finally:
                     row["finished_kst"] = now()
                     save()
