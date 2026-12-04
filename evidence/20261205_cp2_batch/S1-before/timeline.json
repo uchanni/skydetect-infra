@@ -1,0 +1,161 @@
+{
+  "label": "S1-before",
+  "target": {
+    "vm": "skyd-ai-pw1g",
+    "id": "7530493487431508382",
+    "zone": "asia-northeast3-b",
+    "state": "RUNNING",
+    "action": "NONE",
+    "template": "skyd-ai-20261204154227238100000002"
+  },
+  "initial": {
+    "target": 1,
+    "stable": true,
+    "repair": false,
+    "template": "skyd-ai-20261204154227238100000002",
+    "members": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "id": "7530493487431508382",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204154227238100000002"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-pw1g",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "docker_pre": "running 0 0 on-failure",
+  "before": true,
+  "initial_created_at": "2026-12-04T07:42:42.158-08:00",
+  "load_start": "2026-12-05T01:24:27.478+09:00",
+  "injection": "2026-12-04T16:29:35.256+00:00",
+  "kill_returned": "2026-12-04T16:29:35.877+00:00",
+  "docker_immediate": "exited 137 0 on-failure",
+  "docker_ps_after": "ai exited Exited (137) 8 seconds ago",
+  "lb_unhealthy_first_seen": "2026-12-05T01:29:44.561+09:00",
+  "at_15min": {
+    "target": 1,
+    "stable": true,
+    "repair": false,
+    "template": "skyd-ai-20261204154227238100000002",
+    "members": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "id": "7530493487431508382",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204154227238100000002"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-pw1g",
+        "UNHEALTHY"
+      ]
+    ]
+  },
+  "docker_before_manual_start": "exited 137 0 on-failure",
+  "manual_start_returned": "2026-12-05T01:44:47.384+09:00",
+  "healthy_recovered": "2026-12-05T01:45:02.824+09:00",
+  "recovered_state": {
+    "target": 1,
+    "stable": true,
+    "repair": false,
+    "template": "skyd-ai-20261204154227238100000002",
+    "members": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "id": "7530493487431508382",
+        "zone": "asia-northeast3-b",
+        "state": "RUNNING",
+        "action": "NONE",
+        "template": "skyd-ai-20261204154227238100000002"
+      }
+    ],
+    "health": [
+      [
+        "skyd-ai-pw1g",
+        "HEALTHY"
+      ]
+    ]
+  },
+  "stable_observed_until": "2026-12-05T01:45:47.864+09:00",
+  "final_creations": [
+    {
+      "vm": "skyd-ai-pw1g",
+      "id": "7530493487431508382",
+      "zone": "asia-northeast3-b",
+      "created_at": "2026-12-04T07:42:42.158-08:00"
+    }
+  ],
+  "load_exit": 1,
+  "first_error_observed": "2026-12-05T01:29:38.944+09:00",
+  "first_new_success_finished": "2026-12-05T01:45:25.877+09:00",
+  "first_new_success_after_error": "2026-12-05T01:45:25.877+09:00",
+  "inflight": [],
+  "windows": {
+    "baseline": {
+      "start": "2026-12-05T01:24:27.478000+09:00",
+      "end": "2026-12-04T16:29:35.256000+00:00",
+      "wholly_inside": 20,
+      "failed": 2,
+      "failure_rate": 0.1,
+      "completions_by_finish": 18,
+      "jobs_per_min": 3.5090227371676987,
+      "e2e_s": {
+        "median": 31.8905,
+        "p95": 32.755,
+        "min": 31.352,
+        "max": 32.755
+      },
+      "analysis_s": {
+        "median": 21.196,
+        "p95": 21.448,
+        "min": 20.874,
+        "max": 21.448
+      }
+    },
+    "fault_to_recovery": {
+      "start": "2026-12-04T16:29:35.256000+00:00",
+      "end": "2026-12-05T01:45:02.824000+09:00",
+      "wholly_inside": 345,
+      "failed": 345,
+      "failure_rate": 1.0,
+      "completions_by_finish": 0,
+      "jobs_per_min": 0.0,
+      "e2e_s": {},
+      "analysis_s": {}
+    },
+    "recovered": {
+      "start": "2026-12-05T01:45:02.824000+09:00",
+      "end": "2026-12-05T01:45:47.864000+09:00",
+      "wholly_inside": 0,
+      "failed": 0,
+      "failure_rate": null,
+      "completions_by_finish": 2,
+      "jobs_per_min": 2.664298401420959,
+      "e2e_s": {},
+      "analysis_s": {}
+    },
+    "lb_degraded": {
+      "start": "2026-12-05T01:29:44.561000+09:00",
+      "end": "2026-12-05T01:45:02.824000+09:00",
+      "wholly_inside": 341,
+      "failed": 341,
+      "failure_rate": 1.0,
+      "completions_by_finish": 0,
+      "jobs_per_min": 0.0,
+      "e2e_s": {},
+      "analysis_s": {}
+    }
+  },
+  "attempts": 369,
+  "completed": 22
+}

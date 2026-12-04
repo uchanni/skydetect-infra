@@ -1,0 +1,47 @@
+{
+  "scope": "Each 60-second VM CPU observation vs client phase intervals across ALL concurrent requests. Coverage is a per-phase time union. A request is not assigned to a particular backend. CPU cannot be attributed to a phase.",
+  "observations": [
+    {
+      "vm_id": "7530493487431508382",
+      "end": "2026-12-04T16:16:00Z",
+      "cpu_pct": 85.4117,
+      "client_phase_seconds": {
+        "upload": 20.098,
+        "analysis": 29.923,
+        "download": 0
+      }
+    },
+    {
+      "vm_id": "7530493487431508382",
+      "end": "2026-12-04T16:17:00Z",
+      "cpu_pct": 95.339,
+      "client_phase_seconds": {
+        "upload": 26.201,
+        "analysis": 58.609,
+        "download": 1.863
+      }
+    },
+    {
+      "vm_id": "7530493487431508382",
+      "end": "2026-12-04T16:18:00Z",
+      "cpu_pct": 97.4625,
+      "client_phase_seconds": {
+        "upload": 32.973,
+        "analysis": 60.0,
+        "download": 1.871
+      }
+    },
+    {
+      "vm_id": "7530493487431508382",
+      "end": "2026-12-04T16:19:00Z",
+      "cpu_pct": 95.8389,
+      "client_phase_seconds": {
+        "upload": 29.786,
+        "analysis": 60.0,
+        "download": 2.899
+      }
+    }
+  ],
+  "sample_count": 4,
+  "upload_and_analysis_overlap_count": 4
+}
