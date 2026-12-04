@@ -1,0 +1,58 @@
+{
+  "time": "2026-12-04T21:39:16+09:00",
+  "cert": "ACTIVE",
+  "app": {
+    "members": [
+      {
+        "vm": "skyd-app-1vc2",
+        "zone": "asia-northeast3-a",
+        "running": "RUNNING",
+        "action": "NONE"
+      },
+      {
+        "vm": "skyd-app-pctm",
+        "zone": "asia-northeast3-b",
+        "running": "RUNNING",
+        "action": "NONE"
+      }
+    ],
+    "health": [
+      {
+        "vm": "skyd-app-1vc2",
+        "health": "HEALTHY"
+      },
+      {
+        "vm": "skyd-app-pctm",
+        "health": "HEALTHY"
+      }
+    ]
+  },
+  "ai": {
+    "members": [
+      {
+        "vm": "skyd-ai-0q8m",
+        "zone": "asia-northeast3-a",
+        "running": "RUNNING",
+        "action": "NONE"
+      },
+      {
+        "vm": "skyd-ai-fb8b",
+        "zone": "asia-northeast3-b",
+        "running": "RUNNING",
+        "action": "NONE"
+      }
+    ],
+    "health": [
+      {
+        "vm": "skyd-ai-0q8m",
+        "health": "HEALTHY"
+      },
+      {
+        "vm": "skyd-ai-fb8b",
+        "health": "HEALTHY"
+      }
+    ]
+  },
+  "web": 200,
+  "anonymous": 401
+}

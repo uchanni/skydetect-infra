@@ -1,0 +1,12 @@
+{
+  "apply_started": "2026-12-04T21:23:18+0900",
+  "apply_ended": "2026-12-04T21:31:59+0900",
+  "created": 63,
+  "changed": 0,
+  "destroyed": 0,
+  "plan_sha256": "97a8501f04f92e3f3804530c69e368795762250cfe55b30b7f2c418f69d8eddd",
+  "frontend_started": "2026-12-04T21:32:00+0900",
+  "frontend_finished": "2026-12-04T21:32:12+0900",
+  "published_files": 10,
+  "https_healthy_first_observed": "2026-12-04T21:39:16+09:00"
+}

@@ -1,0 +1,35 @@
+{
+  "started": "2026-12-04T21:32:13+09:00",
+  "finished": "2026-12-04T21:32:22+09:00",
+  "sha256": "f0289dbfc75bfbe5449b8c63979743442235c48c9f30ccae4f5d19e33b93ba53",
+  "create": 0,
+  "update": 1,
+  "delete": 1,
+  "changes": [
+    {
+      "address": "google_compute_region_health_check.repair[\"ai\"]",
+      "actions": [
+        "delete"
+      ]
+    },
+    {
+      "address": "google_compute_region_instance_group_manager.service[\"ai\"]",
+      "actions": [
+        "update"
+      ]
+    }
+  ],
+  "groups": {
+    "ai": 1,
+    "app": 2
+  },
+  "autoheal": {
+    "ai": false,
+    "app": true
+  },
+  "ai_storage": "gcsfuse",
+  "image_digests": {
+    "ai": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+    "app": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+  }
+}

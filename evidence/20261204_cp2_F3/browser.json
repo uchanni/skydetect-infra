@@ -1,0 +1,54 @@
+{
+  "started_kst": "2026-12-04T21:40:30+09:00",
+  "fixture_sha256": "300887c96863fe2f1da418fbdf010f3db66ce47a63e7827bfc489a05d83d1780",
+  "requested_runs": 1,
+  "runs": [
+    {
+      "index": 1,
+      "started_kst": "2026-12-04T21:40:37+09:00",
+      "passed": true,
+      "upload_status": 200,
+      "analysis_status": 200,
+      "analysis_s": 14.307,
+      "request": {
+        "init_frame_index": 0,
+        "target_bbox": [
+          938,
+          612.5,
+          17,
+          11
+        ],
+        "stabilize": true,
+        "resize_width": 1280,
+        "write_overlay": true,
+        "tuning": {
+          "tracker_variant": "d0",
+          "klt_accept_conf": 0.4,
+          "recovery_conf": 0.58,
+          "update_conf": 0.76,
+          "search_radius_multiplier": 2.5,
+          "online_update_enabled": false
+        }
+      },
+      "end_to_end_s": 23.585,
+      "download_bytes": 2330009,
+      "download_sha256": "ee029b7a8cac4a9bf302b3e6a94cf446dfbda1383fc7affdae824e714f053c8d",
+      "video": {
+        "codec_name": "mpeg4",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "170"
+      },
+      "finished_kst": "2026-12-04T21:41:01+09:00"
+    }
+  ],
+  "browser": "158.0.8127.108",
+  "anonymous_status": [
+    401,
+    401,
+    401
+  ],
+  "login_status": 200,
+  "secure_httponly_session": true,
+  "finished_kst": "2026-12-04T21:41:01+09:00"
+}

@@ -1,0 +1,12 @@
+{"event": "start", "time": "2026-12-04T21:39:23.784+09:00", "mode": "session", "clip": "A", "concurrency": 1, "runs": null}
+{"attempt": 1, "time": "2026-12-04T21:39:27.056+09:00", "app": "skyd-app-pctm", "passed": true, "status": 200}
+{"attempt": 2, "time": "2026-12-04T21:39:27.193+09:00", "app": "skyd-app-1vc2", "passed": true, "status": 200}
+{"attempt": 3, "time": "2026-12-04T21:39:27.353+09:00", "app": "skyd-app-pctm", "passed": true, "status": 200}
+{"attempt": 4, "time": "2026-12-04T21:39:27.410+09:00", "app": "skyd-app-1vc2", "passed": true, "status": 200}
+{"attempt": 5, "time": "2026-12-04T21:39:27.475+09:00", "app": "skyd-app-1vc2", "passed": true, "status": 200}
+{"attempt": 6, "time": "2026-12-04T21:39:27.546+09:00", "app": "skyd-app-1vc2", "passed": true, "status": 200}
+{"attempt": 7, "time": "2026-12-04T21:39:27.614+09:00", "app": "skyd-app-pctm", "passed": true, "status": 200}
+{"attempt": 8, "time": "2026-12-04T21:39:27.675+09:00", "app": "skyd-app-1vc2", "passed": true, "status": 200}
+{"attempt": 9, "time": "2026-12-04T21:39:27.736+09:00", "app": "skyd-app-1vc2", "passed": true, "status": 200}
+{"attempt": 10, "time": "2026-12-04T21:39:27.794+09:00", "app": "skyd-app-pctm", "passed": true, "status": 200}
+{"event": "end", "time": "2026-12-04T21:39:27.853+09:00", "passed": true}

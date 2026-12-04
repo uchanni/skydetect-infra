@@ -1,0 +1,11 @@
+{
+  "source_sha256": "300887c96863fe2f1da418fbdf010f3db66ce47a63e7827bfc489a05d83d1780",
+  "browser_sha256": "ee029b7a8cac4a9bf302b3e6a94cf446dfbda1383fc7affdae824e714f053c8d",
+  "http_sha256": "ee029b7a8cac4a9bf302b3e6a94cf446dfbda1383fc7affdae824e714f053c8d",
+  "same_sha256": true,
+  "same_bytes": true,
+  "same_frames": true,
+  "same_roi": true,
+  "browser_seconds": 23.585,
+  "http_seconds": 21.841
+}
