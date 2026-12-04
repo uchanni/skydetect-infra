@@ -1,0 +1,23 @@
+{
+  "started_kst": "2026-12-04T19:47:19+0900",
+  "ended_kst": "2026-12-04T19:54:04+0900",
+  "verified_kst": "2026-12-04T19:54:34+09:00",
+  "added": 0,
+  "changed": 0,
+  "destroyed": 61,
+  "main_state_entries": 0,
+  "active_cp1_resources": {
+    "compute_instances": 0,
+    "vm_disks": 0,
+    "forwarding_rules": 0,
+    "lb_backends": 0,
+    "reserved_ips": 0,
+    "cloud_routers": 0,
+    "vpc": 0,
+    "sql": 0
+  },
+  "active_test_buckets": 0,
+  "bootstrap_managed_entries": 14,
+  "state_bucket_active": true,
+  "registry_digests_verified": 2
+}

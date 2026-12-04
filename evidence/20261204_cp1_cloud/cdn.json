@@ -1,0 +1,37 @@
+{
+  "asset": "/assets/index-DyS9RfXj.js",
+  "requests": [
+    {
+      "kst": "2026-12-04T19:44:49+09:00",
+      "status": 200,
+      "cache_control": "public,max-age=31536000,immutable",
+      "age_seconds": null,
+      "download_bytes": 825827,
+      "elapsed_s": 0.188
+    },
+    {
+      "kst": "2026-12-04T19:44:51+09:00",
+      "status": 200,
+      "cache_control": "public,max-age=31536000,immutable",
+      "age_seconds": "2",
+      "download_bytes": 825827,
+      "elapsed_s": 0.124
+    },
+    {
+      "kst": "2026-12-04T19:44:54+09:00",
+      "status": 200,
+      "cache_control": "public,max-age=31536000,immutable",
+      "age_seconds": "4",
+      "download_bytes": 825827,
+      "elapsed_s": 0.139
+    },
+    {
+      "kst": "2026-12-04T19:44:56+09:00",
+      "status": 200,
+      "cache_control": "public,max-age=31536000,immutable",
+      "age_seconds": "7",
+      "download_bytes": 825827,
+      "elapsed_s": 0.112
+    }
+  ]
+}

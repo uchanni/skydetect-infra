@@ -1,0 +1,39 @@
+{
+  "observed_kst": "2026-12-04T19:38:42+09:00",
+  "apply_started": "2026-12-04T19:27:18+0900",
+  "apply_finished": "2026-12-04T19:36:16+0900",
+  "apply_result": "Apply complete! Resources: 61 added, 0 changed, 0 destroyed.",
+  "published_digests": {
+    "backend": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8",
+    "ai-multirocket": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f"
+  },
+  "lb_backends": {
+    "app": [
+      "HEALTHY"
+    ],
+    "ai": [
+      "HEALTHY"
+    ]
+  },
+  "sql": {
+    "state": "RUNNABLE",
+    "tier": "db-g1-small",
+    "version": "MYSQL_8_4",
+    "availability": "ZONAL",
+    "public_ipv4": false,
+    "ssl_mode": "ENCRYPTED_ONLY"
+  },
+  "bucket_access": {
+    "ai": {
+      "allUsers_roles": []
+    },
+    "clips": {
+      "allUsers_roles": []
+    },
+    "web": {
+      "allUsers_roles": [
+        "roles/storage.objectViewer"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "denominator": 5,
+  "success": 5,
+  "method": "nearest-rank p95; single worker; sequential browser jobs; automated selection included in E2E",
+  "end_to_end_seconds": [
+    12.714,
+    11.065,
+    10.777,
+    10.509,
+    10.698
+  ],
+  "analysis_seconds": [
+    9.765,
+    8.714,
+    8.455,
+    8.316,
+    8.519
+  ],
+  "end_to_end_median_s": 10.777,
+  "end_to_end_p95_s": 12.714,
+  "analysis_median_s": 8.519,
+  "analysis_p95_s": 9.765
+}

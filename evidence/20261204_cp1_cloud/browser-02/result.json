@@ -1,0 +1,206 @@
+{
+  "started_kst": "2026-12-04T19:46:01+09:00",
+  "fixture_sha256": "cc956040fbc928e4481a813c55e9d19a0c3c7f2d5695bcc8026a494294a8c00a",
+  "requested_runs": 5,
+  "runs": [
+    {
+      "index": 1,
+      "started_kst": "2026-12-04T19:46:05+09:00",
+      "passed": true,
+      "upload_status": 200,
+      "analysis_status": 200,
+      "analysis_s": 9.765,
+      "request": {
+        "init_frame_index": 0,
+        "target_bbox": [
+          160,
+          320,
+          48,
+          48
+        ],
+        "stabilize": true,
+        "resize_width": 1280,
+        "write_overlay": true,
+        "tuning": {
+          "tracker_variant": "d0",
+          "klt_accept_conf": 0.4,
+          "recovery_conf": 0.58,
+          "update_conf": 0.76,
+          "search_radius_multiplier": 2.5,
+          "online_update_enabled": false
+        }
+      },
+      "end_to_end_s": 12.714,
+      "download_bytes": 895893,
+      "download_sha256": "a511877b9e74336c5010e7a4a8246643c7522ae569041caba8475978eee9bd29",
+      "video": {
+        "codec_name": "mpeg4",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "260"
+      },
+      "finished_kst": "2026-12-04T19:46:18+09:00"
+    },
+    {
+      "index": 2,
+      "started_kst": "2026-12-04T19:46:18+09:00",
+      "passed": true,
+      "upload_status": 200,
+      "analysis_status": 200,
+      "analysis_s": 8.714,
+      "request": {
+        "init_frame_index": 0,
+        "target_bbox": [
+          160,
+          320,
+          48,
+          48
+        ],
+        "stabilize": true,
+        "resize_width": 1280,
+        "write_overlay": true,
+        "tuning": {
+          "tracker_variant": "d0",
+          "klt_accept_conf": 0.4,
+          "recovery_conf": 0.58,
+          "update_conf": 0.76,
+          "search_radius_multiplier": 2.5,
+          "online_update_enabled": false
+        }
+      },
+      "end_to_end_s": 11.065,
+      "download_bytes": 895893,
+      "download_sha256": "a511877b9e74336c5010e7a4a8246643c7522ae569041caba8475978eee9bd29",
+      "video": {
+        "codec_name": "mpeg4",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "260"
+      },
+      "finished_kst": "2026-12-04T19:46:29+09:00"
+    },
+    {
+      "index": 3,
+      "started_kst": "2026-12-04T19:46:29+09:00",
+      "passed": true,
+      "upload_status": 200,
+      "analysis_status": 200,
+      "analysis_s": 8.455,
+      "request": {
+        "init_frame_index": 0,
+        "target_bbox": [
+          160,
+          320,
+          48,
+          48
+        ],
+        "stabilize": true,
+        "resize_width": 1280,
+        "write_overlay": true,
+        "tuning": {
+          "tracker_variant": "d0",
+          "klt_accept_conf": 0.4,
+          "recovery_conf": 0.58,
+          "update_conf": 0.76,
+          "search_radius_multiplier": 2.5,
+          "online_update_enabled": false
+        }
+      },
+      "end_to_end_s": 10.777,
+      "download_bytes": 895893,
+      "download_sha256": "a511877b9e74336c5010e7a4a8246643c7522ae569041caba8475978eee9bd29",
+      "video": {
+        "codec_name": "mpeg4",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "260"
+      },
+      "finished_kst": "2026-12-04T19:46:40+09:00"
+    },
+    {
+      "index": 4,
+      "started_kst": "2026-12-04T19:46:40+09:00",
+      "passed": true,
+      "upload_status": 200,
+      "analysis_status": 200,
+      "analysis_s": 8.316,
+      "request": {
+        "init_frame_index": 0,
+        "target_bbox": [
+          160,
+          320,
+          48,
+          48
+        ],
+        "stabilize": true,
+        "resize_width": 1280,
+        "write_overlay": true,
+        "tuning": {
+          "tracker_variant": "d0",
+          "klt_accept_conf": 0.4,
+          "recovery_conf": 0.58,
+          "update_conf": 0.76,
+          "search_radius_multiplier": 2.5,
+          "online_update_enabled": false
+        }
+      },
+      "end_to_end_s": 10.509,
+      "download_bytes": 895893,
+      "download_sha256": "a511877b9e74336c5010e7a4a8246643c7522ae569041caba8475978eee9bd29",
+      "video": {
+        "codec_name": "mpeg4",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "260"
+      },
+      "finished_kst": "2026-12-04T19:46:51+09:00"
+    },
+    {
+      "index": 5,
+      "started_kst": "2026-12-04T19:46:51+09:00",
+      "passed": true,
+      "upload_status": 200,
+      "analysis_status": 200,
+      "analysis_s": 8.519,
+      "request": {
+        "init_frame_index": 0,
+        "target_bbox": [
+          160,
+          320,
+          48,
+          48
+        ],
+        "stabilize": true,
+        "resize_width": 1280,
+        "write_overlay": true,
+        "tuning": {
+          "tracker_variant": "d0",
+          "klt_accept_conf": 0.4,
+          "recovery_conf": 0.58,
+          "update_conf": 0.76,
+          "search_radius_multiplier": 2.5,
+          "online_update_enabled": false
+        }
+      },
+      "end_to_end_s": 10.698,
+      "download_bytes": 895893,
+      "download_sha256": "a511877b9e74336c5010e7a4a8246643c7522ae569041caba8475978eee9bd29",
+      "video": {
+        "codec_name": "mpeg4",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "260"
+      },
+      "finished_kst": "2026-12-04T19:47:02+09:00"
+    }
+  ],
+  "browser": "158.0.8127.108",
+  "anonymous_status": [
+    401,
+    401,
+    401
+  ],
+  "login_status": 200,
+  "secure_httponly_session": true,
+  "finished_kst": "2026-12-04T19:47:02+09:00"
+}

@@ -1,0 +1,22 @@
+{
+  "started_kst": "2026-12-04T19:44:48+09:00",
+  "fixture_sha256": "cc956040fbc928e4481a813c55e9d19a0c3c7f2d5695bcc8026a494294a8c00a",
+  "requested_runs": 5,
+  "runs": [
+    {
+      "index": 1,
+      "started_kst": "2026-12-04T19:44:52+09:00",
+      "passed": false,
+      "finished_kst": "2026-12-04T19:45:22+09:00"
+    }
+  ],
+  "browser": "158.0.8127.108",
+  "anonymous_status": [
+    401,
+    401,
+    401
+  ],
+  "login_status": 200,
+  "secure_httponly_session": true,
+  "finished_kst": "2026-12-04T19:45:22+09:00"
+}
