@@ -1,0 +1,79 @@
+{
+  "started_utc": "2026-12-05T07:01:13.552208+00:00",
+  "run_id": "86d82101b6a94e02aa88a0e7197dc76f",
+  "events": {
+    "incident_utc": "2026-12-05T07:01:50.667390+00:00",
+    "archive_ready_utc": "2026-12-05T07:01:50.812988+00:00",
+    "recovery_start_utc": "2026-12-05T07:01:50.813005+00:00",
+    "restore_db_ready_utc": "2026-12-05T07:01:55.415921+00:00",
+    "replay_complete_utc": "2026-12-05T07:01:55.638547+00:00",
+    "app_read_utc": "2026-12-05T07:01:55.894671+00:00"
+  },
+  "ledger_interval_s": 10,
+  "harness_sha256": "53e5475f12e2b46ff64b59cb02f1ebfb2c24d2804bd147e702ff5dc71bb5a5d6",
+  "probe_sha256": "6e6cbfce73eef8fb9a065467cbf166d55e3d952e1735ccb9f59b8e97215acbc1",
+  "image": "sha256:dda33f32f0a2dce4cdbf3ffc3ea4db2a99d8f3fa4f22ad41986995f5b9fa46e5",
+  "mysqlbinlog": "mysqlbinlog  Ver 9.6.0 for macos26.4 on arm64 (Homebrew)",
+  "mysql_version": "8.4.13",
+  "source_uuid": "a961bff3-f079-11f1-89a1-e1943e7cb30c",
+  "snapshot": {
+    "bytes": 2367,
+    "sha256": "3489994c1e83f87b68cca4c5b0a207deee92e4f482ae85521a8f939d79159296",
+    "file": "binlog.000004",
+    "position": 158
+  },
+  "target_utc": "2026-12-05T07:01:32Z",
+  "binlog": {
+    "bytes": 1174,
+    "sha256": "d2a885cf166d3020241750b06b0bc4741cc641f218fa4e3c0b666ed7cc17da34"
+  },
+  "base_sequences": [
+    "1"
+  ],
+  "restored_uuid": "befa5750-f079-11f1-acbb-de72a4f6f988",
+  "http_status": 200,
+  "app_response": {
+    "run_id": "86d82101b6a94e02aa88a0e7197dc76f",
+    "rows": [
+      [
+        "befa5750-f079-11f1-acbb-de72a4f6f988",
+        "1",
+        "2026-12-05T07:01:20.566358Z"
+      ],
+      [
+        "befa5750-f079-11f1-acbb-de72a4f6f988",
+        "2",
+        "2026-12-05T07:01:30.609081Z"
+      ]
+    ]
+  },
+  "source_rows": [
+    [
+      "1",
+      "2026-12-05T07:01:20.566358Z"
+    ],
+    [
+      "2",
+      "2026-12-05T07:01:30.609081Z"
+    ],
+    [
+      "3",
+      "2026-12-05T07:01:40.591504Z"
+    ],
+    [
+      "4",
+      "2026-12-05T07:01:50.588641Z"
+    ]
+  ],
+  "metrics": {
+    "rpo_ack_seconds": 19.96941,
+    "incident_to_restored_ack_seconds": 20.036135,
+    "rto_app_seconds": 5.081733,
+    "missing_sequences": [
+      3,
+      4
+    ]
+  },
+  "passed": true,
+  "finished_utc": "2026-12-05T07:01:56.314502+00:00"
+}
