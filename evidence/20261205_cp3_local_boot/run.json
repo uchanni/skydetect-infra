@@ -1,0 +1,55 @@
+{
+  "started_kst": "2026-12-05T15:51:21+09:00",
+  "local_shell_image": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+  "cases": [
+    {
+      "role": "app",
+      "docker_and_image_present": false,
+      "runtime_sha256": "9cc86f3725a568f2c8acd44ba5f6245e8e3f56b8f3496378755ca4dc8036a1ef",
+      "exit": 100,
+      "calls": [
+        "apt-get -o Acquire::Retries=3 update"
+      ],
+      "expected_exit": 100,
+      "passed": true
+    },
+    {
+      "role": "app",
+      "docker_and_image_present": true,
+      "runtime_sha256": "9cc86f3725a568f2c8acd44ba5f6245e8e3f56b8f3496378755ca4dc8036a1ef",
+      "exit": 100,
+      "calls": [
+        "systemctl start docker",
+        "docker image inspect",
+        "apt-get -o Acquire::Retries=3 update"
+      ],
+      "expected_exit": 100,
+      "passed": true
+    },
+    {
+      "role": "ai",
+      "docker_and_image_present": false,
+      "runtime_sha256": "f9ac22f14bf1f8f78751d62888d973837374eff96aabbc152acd3c7c6097c62d",
+      "exit": 100,
+      "calls": [
+        "apt-get -o Acquire::Retries=3 update"
+      ],
+      "expected_exit": 100,
+      "passed": true
+    },
+    {
+      "role": "ai",
+      "docker_and_image_present": true,
+      "runtime_sha256": "f9ac22f14bf1f8f78751d62888d973837374eff96aabbc152acd3c7c6097c62d",
+      "exit": 22,
+      "calls": [
+        "systemctl start docker",
+        "docker image inspect",
+        "curl package-key"
+      ],
+      "expected_exit": 22,
+      "passed": true
+    }
+  ],
+  "finished_kst": "2026-12-05T15:51:22+09:00"
+}
