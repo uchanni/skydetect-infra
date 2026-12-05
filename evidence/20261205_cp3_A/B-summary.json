@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-12-05T07:29:40Z",
+  "sha256": "406a4d7c9b5404894ca1428a08aaf9c0c24ac7dac071373b89e5d45d26c725f1",
+  "matches_B": true,
+  "changes": [
+    {
+      "address": "google_compute_firewall.cp3_allow[\"ai\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_compute_firewall.cp3_allow[\"google\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_compute_firewall.cp3_allow[\"sql\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_dns_managed_zone.cp3[\"googleapis\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_dns_managed_zone.cp3[\"registry\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_dns_record_set.cp3_vip[\"googleapis\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_dns_record_set.cp3_vip[\"registry\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_dns_record_set.cp3_wildcard[\"googleapis\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_dns_record_set.cp3_wildcard[\"registry\"]",
+      "actions": [
+        "create"
+      ]
+    },
+    {
+      "address": "google_project_service.cp3_dns[0]",
+      "actions": [
+        "create"
+      ]
+    }
+  ]
+}
