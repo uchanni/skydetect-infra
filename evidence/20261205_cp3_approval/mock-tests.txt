@@ -1,0 +1,10 @@
+tests/cp3_egress.tftest.hcl... in progress
+  run "baseline"... pass
+  run "prepare"... pass
+  run "app_only"... pass
+  run "ai_only"... pass
+  run "unprepared"... pass
+tests/cp3_egress.tftest.hcl... tearing down
+tests/cp3_egress.tftest.hcl... pass
+
+Success! 5 passed, 0 failed.
