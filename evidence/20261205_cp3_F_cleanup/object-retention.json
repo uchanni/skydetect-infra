@@ -1,0 +1,157 @@
+{
+  "web": {
+    "active_or_archived_before": 0,
+    "soft_before": 0,
+    "individual_times_observed": 0,
+    "bucket_hard_delete_bound": "2026-12-12T10:51:57.034Z",
+    "versions": []
+  },
+  "ai": {
+    "active_or_archived_before": 17,
+    "soft_before": 3,
+    "individual_times_observed": 20,
+    "bucket_hard_delete_bound": "2026-12-12T10:52:06.608Z",
+    "versions": [
+      {
+        "name_sha256": "3205757c5e149b0a4d15ab357a93e7d48792c4ddc3cb92b236fa37b4acff02ae",
+        "generation": "1796455694308969",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.528Z",
+        "hard_delete_time": "2026-12-12T10:51:06.528Z"
+      },
+      {
+        "name_sha256": "6e91ffb99b09116d44e4ee13c394364fc0f11b3f59a25d3f2e25ef51f10ee199",
+        "generation": "1796455694385790",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.526Z",
+        "hard_delete_time": "2026-12-12T10:51:06.526Z"
+      },
+      {
+        "name_sha256": "25576dac5ae344e1807662ba28a28ac203e1c806d8d7ba2ff8d24a0b433467a7",
+        "generation": "1796462339343640",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.525Z",
+        "hard_delete_time": "2026-12-12T10:51:06.525Z"
+      },
+      {
+        "name_sha256": "aabf842a9a32a7005fd0b2f52bbc31f9aa9cd6556a6c60f02b92e7634aa09f1f",
+        "generation": "1796462339438040",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.527Z",
+        "hard_delete_time": "2026-12-12T10:51:06.527Z"
+      },
+      {
+        "name_sha256": "05c82e27d26c54e4cb33799e54b2ce2e31925d1f11fdfea5307afe538db450f8",
+        "generation": "1796462339585863",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.529Z",
+        "hard_delete_time": "2026-12-12T10:51:06.529Z"
+      },
+      {
+        "name_sha256": "b347cee75af99b69a4bb47e68f59eaaea7b343c555b5781bed22b6e0c6386f1c",
+        "generation": "1796462340323399",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.529Z",
+        "hard_delete_time": "2026-12-12T10:51:06.529Z"
+      },
+      {
+        "name_sha256": "db2a08203d60a51a6a82ab068616b449d452d1cf961dbe7fcc341888f4b14ca5",
+        "generation": "1796462339764415",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.528Z",
+        "hard_delete_time": "2026-12-12T10:51:06.528Z"
+      },
+      {
+        "name_sha256": "58f1fa8bbdd2b039ac8dc0b8a54594a8918f30f746723b88bdb9fa2ec693bed2",
+        "generation": "1796462340102365",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.522Z",
+        "hard_delete_time": "2026-12-12T10:51:06.522Z"
+      },
+      {
+        "name_sha256": "5eb74127b6dc18aa83e9764a3a5a8dea8851c386b9c4bf8a4f1bc853cd303dab",
+        "generation": "1796462341730704",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.528Z",
+        "hard_delete_time": "2026-12-12T10:51:06.528Z"
+      },
+      {
+        "name_sha256": "5eb74127b6dc18aa83e9764a3a5a8dea8851c386b9c4bf8a4f1bc853cd303dab",
+        "generation": "1796462341864571",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.564Z",
+        "hard_delete_time": "2026-12-12T10:51:06.564Z"
+      },
+      {
+        "name_sha256": "0a5c91da6bedf6dab596548763aaaa67b258d6535ca9f8a748963fca91989908",
+        "generation": "1796462339930810",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.572Z",
+        "hard_delete_time": "2026-12-12T10:51:06.572Z"
+      },
+      {
+        "name_sha256": "9d28adf44d2722becaa6c1d4bc8a887a5d81996f1cb3feb7ac499eafa882e602",
+        "generation": "1796462340500628",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.569Z",
+        "hard_delete_time": "2026-12-12T10:51:06.569Z"
+      },
+      {
+        "name_sha256": "ead4c99aa7a0cc420b769baaae7dd0aeaf4a2637294e7ac37819e7453086c575",
+        "generation": "1796457167461116",
+        "before": "already_soft_deleted",
+        "soft_delete_time": "2026-12-05T07:52:47.742Z",
+        "hard_delete_time": "2026-12-12T07:52:47.742Z"
+      },
+      {
+        "name_sha256": "e932c61297158ad967ecb39dcb7aa40412f32fe8b8dc92bde8cab86df205108d",
+        "generation": "1796457173887591",
+        "before": "already_soft_deleted",
+        "soft_delete_time": "2026-12-05T07:52:54.171Z",
+        "hard_delete_time": "2026-12-12T07:52:54.171Z"
+      },
+      {
+        "name_sha256": "406ba1f8c461508235f9dafe050501460e39bab156884ee49a26be4797b2daeb",
+        "generation": "1796455694159998",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.569Z",
+        "hard_delete_time": "2026-12-12T10:51:06.569Z"
+      },
+      {
+        "name_sha256": "49b63665a77b108229b3bb82fc95c74b8751bd13a34297c3ff7301933e227d3b",
+        "generation": "1796455694246023",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.568Z",
+        "hard_delete_time": "2026-12-12T10:51:06.568Z"
+      },
+      {
+        "name_sha256": "d00ef2c209b37adcc99a4f55308b491f3b1941520faec4f246b8f8ad76926978",
+        "generation": "1796462320999063",
+        "before": "already_soft_deleted",
+        "soft_delete_time": "2026-12-05T09:18:46.489Z",
+        "hard_delete_time": "2026-12-12T09:18:46.489Z"
+      },
+      {
+        "name_sha256": "31414ae628a0ed6c1feeb411b2cdd2d7e47d05f385951ff6549114b2cb2fc531",
+        "generation": "1796462326615827",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.571Z",
+        "hard_delete_time": "2026-12-12T10:51:06.571Z"
+      },
+      {
+        "name_sha256": "960b42713855f96397a558ef77536d328c5b89ca0639c69bb29e69d7b2176986",
+        "generation": "1796462326010544",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.569Z",
+        "hard_delete_time": "2026-12-12T10:51:06.569Z"
+      },
+      {
+        "name_sha256": "960b42713855f96397a558ef77536d328c5b89ca0639c69bb29e69d7b2176986",
+        "generation": "1796462326247525",
+        "before": "active_version",
+        "soft_delete_time": "2026-12-05T10:51:06.574Z",
+        "hard_delete_time": "2026-12-12T10:51:06.574Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "checked": "2026-12-05T10:52:27.386+00:00",
+  "zones": {
+    "skyd-cp3-googleapis": {
+      "time": "2026-12-05T10:47:29.676139Z",
+      "method": "dns.managedZones.delete",
+      "event_id": "xm5iovf1gqloq"
+    },
+    "skyd-cp3-registry": {
+      "time": "2026-12-05T10:47:29.683937Z",
+      "method": "dns.managedZones.delete",
+      "event_id": "8mf0clf16bxeo"
+    }
+  },
+  "service_accounts": {
+    "skyd-app": {
+      "deleted_at": "2026-12-05T10:51:07.250069210Z",
+      "recoverable_until_estimate": "2027-01-04T10:51:07.250069+00:00",
+      "event_id": "rhqjiaeb9nef"
+    },
+    "skyd-ai": {
+      "deleted_at": "2026-12-05T10:51:07.250911821Z",
+      "recoverable_until_estimate": "2027-01-04T10:51:07.250911+00:00",
+      "event_id": "hhjhqpf13i6ss"
+    }
+  }
+}

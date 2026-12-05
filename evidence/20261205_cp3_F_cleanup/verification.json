@@ -1,0 +1,144 @@
+{
+  "started_utc": "2026-12-05T10:54:35.479+00:00",
+  "finished_utc": "2026-12-05T10:54:52.724+00:00",
+  "passed": true,
+  "compute": {
+    "instances": 0,
+    "disks": 0,
+    "snapshots": 0,
+    "instance-templates": 0,
+    "instance-groups managed": 0,
+    "instance-groups": 0,
+    "addresses": 0,
+    "forwarding-rules": 0,
+    "backend-services": 0,
+    "backend-buckets": 0,
+    "health-checks": 0,
+    "ssl-certificates": 0,
+    "target-https-proxies": 0,
+    "url-maps": 0,
+    "routers": 0,
+    "firewall-rules": 0,
+    "networks subnets": 0,
+    "networks": 0,
+    "router_nat": 0,
+    "vpc_peerings": 0
+  },
+  "sql": {
+    "sql_instances": 0,
+    "sql_backups": 0,
+    "specific_backup_ids_present": []
+  },
+  "iam": {
+    "secrets": 0,
+    "service_accounts": 0,
+    "project_test_iam": 0,
+    "registry_test_iam": 0
+  },
+  "storage": {
+    "active_test_buckets": 0,
+    "bootstrap_bucket_active": true,
+    "soft_deleted_buckets": [
+      {
+        "bucket_alias": "5f165b-ai",
+        "role": "ai",
+        "from_F": false,
+        "generation": "1796380041884920120",
+        "soft_delete_time": "2026-12-04T10:50:34.732Z",
+        "hard_delete_time": "2026-12-11T10:51:34.414Z"
+      },
+      {
+        "bucket_alias": "5f165b-clips",
+        "role": "clips",
+        "from_F": false,
+        "generation": "1796380040804517023",
+        "soft_delete_time": "2026-12-04T10:50:35.066Z",
+        "hard_delete_time": "2026-12-11T10:51:34.222Z"
+      },
+      {
+        "bucket_alias": "5f165b-web",
+        "role": "web",
+        "from_F": false,
+        "generation": "1796380040905801031",
+        "soft_delete_time": "2026-12-04T10:50:34.453Z",
+        "hard_delete_time": "2026-12-11T10:51:33.646Z"
+      },
+      {
+        "bucket_alias": "7ef39c-ai",
+        "role": "ai",
+        "from_F": false,
+        "generation": "1796398608302568120",
+        "soft_delete_time": "2026-12-04T18:57:55.645Z",
+        "hard_delete_time": "2026-12-11T18:58:55.316Z"
+      },
+      {
+        "bucket_alias": "7ef39c-web",
+        "role": "web",
+        "from_F": false,
+        "generation": "1796398608395475602",
+        "soft_delete_time": "2026-12-04T18:57:34.618Z",
+        "hard_delete_time": "2026-12-11T18:58:33.302Z"
+      },
+      {
+        "bucket_alias": "caf743-ai",
+        "role": "ai",
+        "from_F": true,
+        "generation": "1796455208101306901",
+        "soft_delete_time": "2026-12-05T10:51:07.459Z",
+        "hard_delete_time": "2026-12-12T10:52:06.608Z"
+      },
+      {
+        "bucket_alias": "caf743-web",
+        "role": "web",
+        "from_F": true,
+        "generation": "1796455208730317298",
+        "soft_delete_time": "2026-12-05T10:50:57.676Z",
+        "hard_delete_time": "2026-12-12T10:51:57.034Z"
+      },
+      {
+        "bucket_alias": "ee1e4e-ai",
+        "role": "ai",
+        "from_F": false,
+        "generation": "1796387001635354574",
+        "soft_delete_time": "2026-12-04T15:03:41.630Z",
+        "hard_delete_time": "2026-12-11T15:04:40.783Z"
+      },
+      {
+        "bucket_alias": "ee1e4e-clips",
+        "role": "clips",
+        "from_F": false,
+        "generation": "1796387000734078722",
+        "soft_delete_time": "2026-12-04T15:03:39.353Z",
+        "hard_delete_time": "2026-12-11T15:04:39.050Z"
+      },
+      {
+        "bucket_alias": "ee1e4e-web",
+        "role": "web",
+        "from_F": false,
+        "generation": "1796387000686756444",
+        "soft_delete_time": "2026-12-04T15:03:33.144Z",
+        "hard_delete_time": "2026-12-11T15:04:32.315Z"
+      }
+    ]
+  },
+  "bootstrap": {
+    "managed_count": 14,
+    "same_addresses": true,
+    "refresh_plan_exit": 0,
+    "matched_digests": {
+      "ai-multirocket": "sha256:33b308a2f56a3cd771976492a9f04771a7d4075b5fb73240937d60101025bb0f",
+      "backend": "sha256:22319a2efb1ab5e19152cbeca6eb8bbc9d3c7d94318d2054b61a3822f55368c8"
+    },
+    "both_match": true
+  },
+  "dns": {
+    "enabled_api_matches": 0,
+    "zones_remaining_from_preapply_inventory": 0,
+    "basis": "full inventory just before apply and matching successful deletion audits; final list unavailable after API disable"
+  },
+  "psa": {
+    "http": 200,
+    "connections": 0
+  },
+  "state": []
+}
