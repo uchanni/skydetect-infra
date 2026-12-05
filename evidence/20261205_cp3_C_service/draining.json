@@ -1,0 +1,6 @@
+{
+  "connectionDraining": {
+    "drainingTimeoutSec": 300
+  },
+  "name": "skyd-app"
+}

@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-05T09:19:23Z",
+  "sha256": "71f761f7e87bca70dbd892a02cf13a3bee705aab3e28a816a14dcdd31c04ffa8",
+  "address": "google_compute_firewall.cp3_deny[\"ai\"]",
+  "actions": [
+    "create"
+  ],
+  "counts": {
+    "create": 1,
+    "update": 0,
+    "delete": 0
+  },
+  "settings": {
+    "name": "skyd-cp3-deny-ai",
+    "direction": "EGRESS",
+    "priority": 1000,
+    "target_tags": [
+      "ai"
+    ],
+    "destination_ranges": [
+      "0.0.0.0/0"
+    ],
+    "deny": [
+      {
+        "ports": [],
+        "protocol": "all"
+      }
+    ],
+    "log_config": [
+      {
+        "metadata": "INCLUDE_ALL_METADATA"
+      }
+    ]
+  }
+}

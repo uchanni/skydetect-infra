@@ -1,0 +1,17 @@
+{
+  "start": "2026-12-05T18:18:59.596+09:00",
+  "end": "2026-12-05T18:19:04.740+09:00",
+  "state": "RUNNABLE",
+  "version": "MYSQL_8_4",
+  "region": "asia-northeast3",
+  "private_ip_matches_terraform": true,
+  "public_ipv4_enabled": false,
+  "rows": [
+    {
+      "time": "2026-12-05T18:19:04.740+09:00",
+      "status": 200,
+      "app": null,
+      "clip_count": 0
+    }
+  ]
+}
