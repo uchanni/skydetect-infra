@@ -1,0 +1,26 @@
+[
+  {
+    "round": "S1-after-1",
+    "operation_insert_start_kst": "2026-12-05T02:50:19.196000+09:00",
+    "operation_insert_end_kst": "2026-12-05T02:56:21.921000+09:00",
+    "operation_gap_s": 362.725,
+    "audit_remove_to_update_s": 360.66678,
+    "matching_entries": 3
+  },
+  {
+    "round": "S1-after-2",
+    "operation_insert_start_kst": "2026-12-05T03:15:37.199000+09:00",
+    "operation_insert_end_kst": "2026-12-05T03:21:40.051000+09:00",
+    "operation_gap_s": 362.852,
+    "audit_remove_to_update_s": 360.701553,
+    "matching_entries": 3
+  },
+  {
+    "round": "S1-after-3",
+    "operation_insert_start_kst": "2026-12-05T03:37:15.872000+09:00",
+    "operation_insert_end_kst": "2026-12-05T03:43:18.692000+09:00",
+    "operation_gap_s": 362.82,
+    "audit_remove_to_update_s": 360.665939,
+    "matching_entries": 3
+  }
+]

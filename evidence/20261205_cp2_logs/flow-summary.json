@@ -1,0 +1,206 @@
+[
+  {
+    "condition": "M2-1-c2",
+    "first_kst": "2026-12-05T01:09:52.779+09:00",
+    "last_kst": "2026-12-05T01:15:09.658+09:00",
+    "source_rows_returned_after_time_filter": 71,
+    "excluded": {
+      "unmatched_source_or_forwarding_rule": 33,
+      "src_reporter_rows": 24
+    },
+    "dest_rows": 14,
+    "attributed_connections": 14,
+    "src_only_tuples": 15,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "zone": "b",
+        "unique_tuples": 14,
+        "bytes_sent": 206737696,
+        "below": 7,
+        "near": 0,
+        "above": 7
+      }
+    ]
+  },
+  {
+    "condition": "M2-1-c4",
+    "first_kst": "2026-12-05T01:15:13.281+09:00",
+    "last_kst": "2026-12-05T01:19:45.458+09:00",
+    "source_rows_returned_after_time_filter": 85,
+    "excluded": {
+      "unmatched_source_or_forwarding_rule": 38,
+      "src_reporter_rows": 28
+    },
+    "dest_rows": 19,
+    "attributed_connections": 19,
+    "src_only_tuples": 15,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "zone": "b",
+        "unique_tuples": 19,
+        "bytes_sent": 232115260,
+        "below": 11,
+        "near": 0,
+        "above": 8
+      }
+    ]
+  },
+  {
+    "condition": "M2-1-c8",
+    "first_kst": "2026-12-05T01:19:49.721+09:00",
+    "last_kst": "2026-12-05T01:24:15.128+09:00",
+    "source_rows_returned_after_time_filter": 69,
+    "excluded": {
+      "unmatched_source_or_forwarding_rule": 23,
+      "src_reporter_rows": 24
+    },
+    "dest_rows": 22,
+    "attributed_connections": 19,
+    "src_only_tuples": 13,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-pw1g",
+        "zone": "b",
+        "unique_tuples": 19,
+        "bytes_sent": 284170240,
+        "below": 9,
+        "near": 0,
+        "above": 10
+      }
+    ]
+  },
+  {
+    "condition": "M2-2-c1",
+    "first_kst": "2026-12-05T02:17:58.848+09:00",
+    "last_kst": "2026-12-05T02:28:23.093+09:00",
+    "source_rows_returned_after_time_filter": 337,
+    "excluded": {
+      "unmatched_source_or_forwarding_rule": 276,
+      "src_reporter_rows": 34
+    },
+    "dest_rows": 27,
+    "attributed_connections": 25,
+    "src_only_tuples": 13,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "zone": "a",
+        "unique_tuples": 6,
+        "bytes_sent": 61591552,
+        "below": 4,
+        "near": 0,
+        "above": 2
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "zone": "b",
+        "unique_tuples": 19,
+        "bytes_sent": 224139312,
+        "below": 11,
+        "near": 0,
+        "above": 8
+      }
+    ]
+  },
+  {
+    "condition": "M2-2-c2",
+    "first_kst": "2026-12-05T02:28:26.645+09:00",
+    "last_kst": "2026-12-05T02:35:03.510+09:00",
+    "source_rows_returned_after_time_filter": 230,
+    "excluded": {
+      "unmatched_source_or_forwarding_rule": 169,
+      "src_reporter_rows": 39
+    },
+    "dest_rows": 22,
+    "attributed_connections": 21,
+    "src_only_tuples": 18,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "zone": "a",
+        "unique_tuples": 9,
+        "bytes_sent": 89627648,
+        "below": 6,
+        "near": 0,
+        "above": 3
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "zone": "b",
+        "unique_tuples": 12,
+        "bytes_sent": 168352832,
+        "below": 6,
+        "near": 0,
+        "above": 6
+      }
+    ]
+  },
+  {
+    "condition": "M2-2-c4",
+    "first_kst": "2026-12-05T02:35:07.429+09:00",
+    "last_kst": "2026-12-05T02:38:51.370+09:00",
+    "source_rows_returned_after_time_filter": 116,
+    "excluded": {
+      "src_reporter_rows": 29,
+      "unmatched_source_or_forwarding_rule": 73
+    },
+    "dest_rows": 14,
+    "attributed_connections": 14,
+    "src_only_tuples": 18,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "zone": "a",
+        "unique_tuples": 10,
+        "bytes_sent": 21628388,
+        "below": 9,
+        "near": 0,
+        "above": 1
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "zone": "b",
+        "unique_tuples": 4,
+        "bytes_sent": 60082176,
+        "below": 2,
+        "near": 0,
+        "above": 2
+      }
+    ]
+  },
+  {
+    "condition": "M2-2-c8",
+    "first_kst": "2026-12-05T02:38:56.949+09:00",
+    "last_kst": "2026-12-05T02:43:51.704+09:00",
+    "source_rows_returned_after_time_filter": 193,
+    "excluded": {
+      "unmatched_source_or_forwarding_rule": 142,
+      "src_reporter_rows": 25
+    },
+    "dest_rows": 26,
+    "attributed_connections": 22,
+    "src_only_tuples": 12,
+    "per_vm": [
+      {
+        "vm": "skyd-ai-f0fg",
+        "zone": "a",
+        "unique_tuples": 10,
+        "bytes_sent": 117151232,
+        "below": 6,
+        "near": 0,
+        "above": 4
+      },
+      {
+        "vm": "skyd-ai-tqqk",
+        "zone": "b",
+        "unique_tuples": 12,
+        "bytes_sent": 276981932,
+        "below": 3,
+        "near": 0,
+        "above": 9
+      }
+    ]
+  }
+]
