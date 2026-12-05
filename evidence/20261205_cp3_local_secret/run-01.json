@@ -1,0 +1,121 @@
+{
+  "started_kst": "2026-12-05T15:27:20.118+09:00",
+  "finished_kst": "2026-12-05T15:27:20.732+09:00",
+  "versions": {
+    "git": "git version 2.53.0",
+    "gitleaks": "8.30.1"
+  },
+  "harness_sha256": "0e17c44a57e3f8f75dd0fc45653601e3dbe8c09f2b816d8739d0231d43e6ed9b",
+  "remotes": [],
+  "clean_tree_preserved": true,
+  "objects_absent_after_gc": {
+    "exposure_commit": true,
+    "fixture_blob": true
+  },
+  "scans": [
+    {
+      "stage": "baseline",
+      "scope": "git",
+      "time_kst": "2026-12-05T15:27:20.325+09:00",
+      "head": "5f541bae3e912aa673a7a1c55f46ebf6825ec85a",
+      "commits_on_refs": 1,
+      "command": "gitleaks git . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner '--log-opts=--all --full-history'",
+      "exit": 0,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "stage": "dummy_committed",
+      "scope": "dir",
+      "time_kst": "2026-12-05T15:27:20.386+09:00",
+      "head": "d977119a48308fa27455e5c081d12252ab3f5aef",
+      "commits_on_refs": 2,
+      "command": "gitleaks dir . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner",
+      "exit": 10,
+      "count": 1,
+      "findings": [
+        {
+          "RuleID": "generic-api-key",
+          "File": "settings.ini",
+          "StartLine": 3,
+          "EndLine": 3,
+          "Commit": "",
+          "Secret": "[MASKED]"
+        }
+      ]
+    },
+    {
+      "stage": "dummy_committed",
+      "scope": "git",
+      "time_kst": "2026-12-05T15:27:20.431+09:00",
+      "head": "d977119a48308fa27455e5c081d12252ab3f5aef",
+      "commits_on_refs": 2,
+      "command": "gitleaks git . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner '--log-opts=--all --full-history'",
+      "exit": 10,
+      "count": 1,
+      "findings": [
+        {
+          "RuleID": "generic-api-key",
+          "File": "settings.ini",
+          "StartLine": 3,
+          "EndLine": 3,
+          "Commit": "d977119a48308fa27455e5c081d12252ab3f5aef",
+          "Secret": "[MASKED]"
+        }
+      ]
+    },
+    {
+      "stage": "value_removed",
+      "scope": "dir",
+      "time_kst": "2026-12-05T15:27:20.481+09:00",
+      "head": "58a868c1563b3e4a2e961ccee33b206e64780f4d",
+      "commits_on_refs": 3,
+      "command": "gitleaks dir . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner",
+      "exit": 0,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "stage": "value_removed",
+      "scope": "git",
+      "time_kst": "2026-12-05T15:27:20.535+09:00",
+      "head": "58a868c1563b3e4a2e961ccee33b206e64780f4d",
+      "commits_on_refs": 3,
+      "command": "gitleaks git . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner '--log-opts=--all --full-history'",
+      "exit": 10,
+      "count": 1,
+      "findings": [
+        {
+          "RuleID": "generic-api-key",
+          "File": "settings.ini",
+          "StartLine": 3,
+          "EndLine": 3,
+          "Commit": "d977119a48308fa27455e5c081d12252ab3f5aef",
+          "Secret": "[MASKED]"
+        }
+      ]
+    },
+    {
+      "stage": "history_rewritten",
+      "scope": "dir",
+      "time_kst": "2026-12-05T15:27:20.606+09:00",
+      "head": "da680b358066cc0c3651fe6bd26a6cd4328812ea",
+      "commits_on_refs": 2,
+      "command": "gitleaks dir . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner",
+      "exit": 0,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "stage": "history_rewritten",
+      "scope": "git",
+      "time_kst": "2026-12-05T15:27:20.650+09:00",
+      "head": "da680b358066cc0c3651fe6bd26a6cd4328812ea",
+      "commits_on_refs": 2,
+      "command": "gitleaks git . --redact=100 --exit-code=10 --report-format=json --report-path <temporary-report> --no-banner '--log-opts=--all --full-history'",
+      "exit": 0,
+      "count": 0,
+      "findings": []
+    }
+  ]
+}
