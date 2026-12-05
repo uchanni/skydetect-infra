@@ -1,0 +1,32 @@
+{
+  "read_at_utc": "2026-12-05T08:05:07.805857+00:00",
+  "external_client_anonymous_http_status": "401",
+  "proposal_only": true,
+  "target": {
+    "vm": "skyd-app-drkt",
+    "zone": "asia-northeast3-b",
+    "id": "982613667683893862",
+    "runtime_status": "RUNNING",
+    "last_start": "2026-12-04T23:26:11.957-08:00",
+    "boot_disks": [
+      {
+        "boot": true,
+        "autoDelete": true
+      }
+    ]
+  },
+  "survivor": {
+    "vm": "skyd-app-2ct8",
+    "zone": "asia-northeast3-a",
+    "id": "7351665712244327014",
+    "runtime_status": "RUNNING",
+    "last_start": "2026-12-04T23:26:08.760-08:00",
+    "boot_disks": [
+      {
+        "boot": true,
+        "autoDelete": true
+      }
+    ]
+  },
+  "selection": "All five target-VM firewall records include the named deny rule; other zone remains healthy."
+}

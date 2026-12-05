@@ -1,0 +1,322 @@
+{
+  "query_masked": "log_id(\"compute.googleapis.com/firewall\") AND jsonPayload.disposition=\"DENIED\" AND jsonPayload.connection.dest_ip=\"<EXTERNAL_LB_IP>\" AND jsonPayload.connection.dest_port=443 AND jsonPayload.connection.protocol=6 AND jsonPayload.connection.src_port>=45000 AND jsonPayload.connection.src_port<=45009 AND timestamp>=\"2026-12-05T08:03:18.687000Z\" AND timestamp<=\"2026-12-05T08:04:31.958000Z\"",
+  "queried_utc": "2026-12-05T08:06:20.533367Z",
+  "returned_log_rows": 10,
+  "timing_tolerance_s": {
+    "before_start": 2,
+    "after_end": 15
+  },
+  "confirmed": 10,
+  "attempts": [
+    {
+      "vm": "skyd-app-2ct8",
+      "zone": "asia-northeast3-a",
+      "src_port": 45000,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:20.687+00:00",
+      "end_utc": "2026-12-05T08:03:25.700+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:20.700455048Z",
+          "receive_timestamp": "2026-12-05T08:03:23.852349275Z",
+          "insert_id": "fjhthnfytgywt",
+          "disposition": "DENIED",
+          "direction": null,
+          "priority": null,
+          "rule": null,
+          "exact_rule": false,
+          "rule_detail_fields": [],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-2ct8",
+      "zone": "asia-northeast3-a",
+      "src_port": 45001,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:25.700+00:00",
+      "end_utc": "2026-12-05T08:03:30.710+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:25.707106032Z",
+          "receive_timestamp": "2026-12-05T08:03:28.743077064Z",
+          "insert_id": "12uub13g12i6cwq",
+          "disposition": "DENIED",
+          "direction": null,
+          "priority": null,
+          "rule": null,
+          "exact_rule": false,
+          "rule_detail_fields": [],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-2ct8",
+      "zone": "asia-northeast3-a",
+      "src_port": 45002,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:30.710+00:00",
+      "end_utc": "2026-12-05T08:03:35.720+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:30.716527243Z",
+          "receive_timestamp": "2026-12-05T08:03:33.049631849Z",
+          "insert_id": "18oeo8af19zn7s",
+          "disposition": "DENIED",
+          "direction": null,
+          "priority": null,
+          "rule": null,
+          "exact_rule": false,
+          "rule_detail_fields": [],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-2ct8",
+      "zone": "asia-northeast3-a",
+      "src_port": 45003,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:35.720+00:00",
+      "end_utc": "2026-12-05T08:03:40.729+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:35.726166088Z",
+          "receive_timestamp": "2026-12-05T08:03:38.352874767Z",
+          "insert_id": "79ljogff13nlw",
+          "disposition": "DENIED",
+          "direction": null,
+          "priority": null,
+          "rule": null,
+          "exact_rule": false,
+          "rule_detail_fields": [],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-2ct8",
+      "zone": "asia-northeast3-a",
+      "src_port": 45004,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:40.729+00:00",
+      "end_utc": "2026-12-05T08:03:45.739+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:40.735717453Z",
+          "receive_timestamp": "2026-12-05T08:03:43.122110262Z",
+          "insert_id": "1n3u01hfcoo9ns",
+          "disposition": "DENIED",
+          "direction": null,
+          "priority": null,
+          "rule": null,
+          "exact_rule": false,
+          "rule_detail_fields": [],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-drkt",
+      "zone": "asia-northeast3-b",
+      "src_port": 45005,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:51.898+00:00",
+      "end_utc": "2026-12-05T08:03:56.909+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:51.926030566Z",
+          "receive_timestamp": "2026-12-05T08:03:53.253891941Z",
+          "insert_id": "1g89oxff1erchi",
+          "disposition": "DENIED",
+          "direction": "EGRESS",
+          "priority": 1000,
+          "rule": "skyd-cp3-deny-app",
+          "exact_rule": true,
+          "rule_detail_fields": [
+            "action",
+            "destination_range",
+            "direction",
+            "ip_port_info",
+            "priority",
+            "reference",
+            "target_tag"
+          ],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-drkt",
+      "zone": "asia-northeast3-b",
+      "src_port": 45006,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:03:56.909+00:00",
+      "end_utc": "2026-12-05T08:04:01.921+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:03:56.936596129Z",
+          "receive_timestamp": "2026-12-05T08:03:59.736742707Z",
+          "insert_id": "2iy1b9f9g80xi",
+          "disposition": "DENIED",
+          "direction": "EGRESS",
+          "priority": 1000,
+          "rule": "skyd-cp3-deny-app",
+          "exact_rule": true,
+          "rule_detail_fields": [
+            "action",
+            "destination_range",
+            "direction",
+            "ip_port_info",
+            "priority",
+            "reference",
+            "target_tag"
+          ],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-drkt",
+      "zone": "asia-northeast3-b",
+      "src_port": 45007,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:04:01.921+00:00",
+      "end_utc": "2026-12-05T08:04:06.934+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:04:01.950007880Z",
+          "receive_timestamp": "2026-12-05T08:04:05.569312149Z",
+          "insert_id": "1sy13flfystcz6",
+          "disposition": "DENIED",
+          "direction": "EGRESS",
+          "priority": 1000,
+          "rule": "skyd-cp3-deny-app",
+          "exact_rule": true,
+          "rule_detail_fields": [
+            "action",
+            "destination_range",
+            "direction",
+            "ip_port_info",
+            "priority",
+            "reference",
+            "target_tag"
+          ],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-drkt",
+      "zone": "asia-northeast3-b",
+      "src_port": 45008,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:04:06.934+00:00",
+      "end_utc": "2026-12-05T08:04:11.947+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:04:06.963081885Z",
+          "receive_timestamp": "2026-12-05T08:04:12.247596484Z",
+          "insert_id": "3c1ehffw8i9th",
+          "disposition": "DENIED",
+          "direction": "EGRESS",
+          "priority": 1000,
+          "rule": "skyd-cp3-deny-app",
+          "exact_rule": true,
+          "rule_detail_fields": [
+            "action",
+            "destination_range",
+            "direction",
+            "ip_port_info",
+            "priority",
+            "reference",
+            "target_tag"
+          ],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "vm": "skyd-app-drkt",
+      "zone": "asia-northeast3-b",
+      "src_port": 45009,
+      "destination": "same assigned external HTTPS LB as B",
+      "dst_port": 443,
+      "protocol": "TCP",
+      "start_utc": "2026-12-05T08:04:11.947+00:00",
+      "end_utc": "2026-12-05T08:04:16.958+00:00",
+      "curl_exit": 28,
+      "curl_result": "000 0",
+      "matched_events": [
+        {
+          "timestamp": "2026-12-05T08:04:11.974729833Z",
+          "receive_timestamp": "2026-12-05T08:04:16.170103278Z",
+          "insert_id": "dlhjspg12ln6e8",
+          "disposition": "DENIED",
+          "direction": "EGRESS",
+          "priority": 1000,
+          "rule": "skyd-cp3-deny-app",
+          "exact_rule": true,
+          "rule_detail_fields": [
+            "action",
+            "destination_range",
+            "direction",
+            "ip_port_info",
+            "priority",
+            "reference",
+            "target_tag"
+          ],
+          "vm_and_5tuple_match": true
+        }
+      ],
+      "confirmed": true
+    }
+  ]
+}
