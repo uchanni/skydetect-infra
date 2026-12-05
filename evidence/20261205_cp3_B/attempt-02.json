@@ -1,0 +1,302 @@
+[
+  {
+    "start_utc": "2026-12-05T07:52:33.288+00:00",
+    "checks": {
+      "dns_asia-northeast3-docker.pkg.dev": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_logging.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_monitoring.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_secretmanager.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "tls_asia-northeast3-docker.pkg.dev": {
+        "ok": true
+      },
+      "tls_logging.googleapis.com": {
+        "ok": true
+      },
+      "tls_monitoring.googleapis.com": {
+        "ok": true
+      },
+      "tls_secretmanager.googleapis.com": {
+        "ok": true
+      },
+      "metadata_token": {
+        "ok": true
+      },
+      "authenticated_pinned_manifest": {
+        "ok": true
+      },
+      "db_secret_access": {
+        "ok": true
+      },
+      "operator_secret_login_jdbc_clips_read": {
+        "ok": true
+      },
+      "private_sql_handshake": {
+        "ok": true
+      },
+      "internal_ai_lb_health": {
+        "ok": true
+      }
+    },
+    "baseline": [],
+    "end_utc": "2026-12-05T07:52:34.834+00:00",
+    "role": "app",
+    "vm": "skyd-app-2ct8",
+    "zone": "asia-northeast3-a"
+  },
+  {
+    "start_utc": "2026-12-05T07:52:39.648+00:00",
+    "checks": {
+      "dns_asia-northeast3-docker.pkg.dev": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_logging.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_monitoring.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_secretmanager.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "tls_asia-northeast3-docker.pkg.dev": {
+        "ok": true
+      },
+      "tls_logging.googleapis.com": {
+        "ok": true
+      },
+      "tls_monitoring.googleapis.com": {
+        "ok": true
+      },
+      "tls_secretmanager.googleapis.com": {
+        "ok": true
+      },
+      "metadata_token": {
+        "ok": true
+      },
+      "authenticated_pinned_manifest": {
+        "ok": true
+      },
+      "db_secret_access": {
+        "ok": true
+      },
+      "operator_secret_login_jdbc_clips_read": {
+        "ok": true
+      },
+      "private_sql_handshake": {
+        "ok": true
+      },
+      "internal_ai_lb_health": {
+        "ok": true
+      }
+    },
+    "baseline": [],
+    "end_utc": "2026-12-05T07:52:41.640+00:00",
+    "role": "app",
+    "vm": "skyd-app-drkt",
+    "zone": "asia-northeast3-b"
+  },
+  {
+    "start_utc": "2026-12-05T07:52:46.866+00:00",
+    "checks": {
+      "dns_asia-northeast3-docker.pkg.dev": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_logging.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_monitoring.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_storage.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "tls_asia-northeast3-docker.pkg.dev": {
+        "ok": true
+      },
+      "tls_logging.googleapis.com": {
+        "ok": true
+      },
+      "tls_monitoring.googleapis.com": {
+        "ok": true
+      },
+      "tls_storage.googleapis.com": {
+        "ok": true
+      },
+      "metadata_token": {
+        "ok": true
+      },
+      "authenticated_pinned_manifest": {
+        "ok": true
+      },
+      "local_ai_health": {
+        "ok": true
+      },
+      "fuse_write_api_and_mount_read_cleanup": {
+        "ok": true
+      }
+    },
+    "baseline": [
+      {
+        "utc": "2026-12-05T07:52:47.742+00:00",
+        "port": 44010,
+        "result": "401 44010",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:47.806+00:00",
+        "port": 44011,
+        "result": "401 44011",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:47.873+00:00",
+        "port": 44012,
+        "result": "401 44012",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:47.934+00:00",
+        "port": 44013,
+        "result": "401 44013",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:48.000+00:00",
+        "port": 44014,
+        "result": "401 44014",
+        "curl_exit": 0,
+        "ok": true
+      }
+    ],
+    "end_utc": "2026-12-05T07:52:48.065+00:00",
+    "role": "ai",
+    "vm": "skyd-ai-ztpj",
+    "zone": "asia-northeast3-a"
+  },
+  {
+    "start_utc": "2026-12-05T07:52:53.166+00:00",
+    "checks": {
+      "dns_asia-northeast3-docker.pkg.dev": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_logging.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_monitoring.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_storage.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "tls_asia-northeast3-docker.pkg.dev": {
+        "ok": true
+      },
+      "tls_logging.googleapis.com": {
+        "ok": true
+      },
+      "tls_monitoring.googleapis.com": {
+        "ok": true
+      },
+      "tls_storage.googleapis.com": {
+        "ok": true
+      },
+      "metadata_token": {
+        "ok": true
+      },
+      "authenticated_pinned_manifest": {
+        "ok": true
+      },
+      "local_ai_health": {
+        "ok": true
+      },
+      "fuse_write_api_and_mount_read_cleanup": {
+        "ok": true
+      }
+    },
+    "baseline": [
+      {
+        "utc": "2026-12-05T07:52:54.135+00:00",
+        "port": 44015,
+        "result": "401 44015",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:54.218+00:00",
+        "port": 44016,
+        "result": "401 44016",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:54.295+00:00",
+        "port": 44017,
+        "result": "401 44017",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:54.377+00:00",
+        "port": 44018,
+        "result": "401 44018",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:54.464+00:00",
+        "port": 44019,
+        "result": "401 44019",
+        "curl_exit": 0,
+        "ok": true
+      }
+    ],
+    "end_utc": "2026-12-05T07:52:54.545+00:00",
+    "role": "ai",
+    "vm": "skyd-ai-snw1",
+    "zone": "asia-northeast3-b"
+  }
+]

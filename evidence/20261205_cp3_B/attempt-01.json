@@ -1,0 +1,208 @@
+[
+  {
+    "start_utc": "2026-12-05T07:51:55.152+00:00",
+    "checks": {
+      "dns_asia-northeast3-docker.pkg.dev": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_logging.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_monitoring.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_secretmanager.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "tls_asia-northeast3-docker.pkg.dev": {
+        "ok": true
+      },
+      "tls_logging.googleapis.com": {
+        "ok": true
+      },
+      "tls_monitoring.googleapis.com": {
+        "ok": true
+      },
+      "tls_secretmanager.googleapis.com": {
+        "ok": true
+      },
+      "metadata_token": {
+        "ok": true
+      },
+      "authenticated_pinned_manifest": {
+        "ok": true
+      },
+      "db_secret_access": {
+        "ok": true
+      },
+      "operator_secret_login_jdbc_clips_read": {
+        "ok": false,
+        "error": "AttributeError"
+      },
+      "private_sql_handshake": {
+        "ok": true
+      },
+      "internal_ai_lb_health": {
+        "ok": true
+      }
+    },
+    "baseline": [
+      {
+        "utc": "2026-12-05T07:51:56.057+00:00",
+        "port": 44000,
+        "result": "401 44000",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:51:56.168+00:00",
+        "port": 44001,
+        "result": "401 44001",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:51:56.241+00:00",
+        "port": 44002,
+        "result": "401 44002",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:51:56.303+00:00",
+        "port": 44003,
+        "result": "401 44003",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:51:56.361+00:00",
+        "port": 44004,
+        "result": "401 44004",
+        "curl_exit": 0,
+        "ok": true
+      }
+    ],
+    "end_utc": "2026-12-05T07:51:56.423+00:00",
+    "role": "app",
+    "vm": "skyd-app-2ct8",
+    "zone": "asia-northeast3-a"
+  },
+  {
+    "start_utc": "2026-12-05T07:52:02.518+00:00",
+    "checks": {
+      "dns_asia-northeast3-docker.pkg.dev": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_logging.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_monitoring.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "dns_secretmanager.googleapis.com": {
+        "ok": true,
+        "distinct_ipv4": 4,
+        "all_private_google_vip": true
+      },
+      "tls_asia-northeast3-docker.pkg.dev": {
+        "ok": true
+      },
+      "tls_logging.googleapis.com": {
+        "ok": true
+      },
+      "tls_monitoring.googleapis.com": {
+        "ok": true
+      },
+      "tls_secretmanager.googleapis.com": {
+        "ok": true
+      },
+      "metadata_token": {
+        "ok": true
+      },
+      "authenticated_pinned_manifest": {
+        "ok": true
+      },
+      "db_secret_access": {
+        "ok": true
+      },
+      "operator_secret_login_jdbc_clips_read": {
+        "ok": false,
+        "error": "AttributeError"
+      },
+      "private_sql_handshake": {
+        "ok": true
+      },
+      "internal_ai_lb_health": {
+        "ok": true
+      }
+    },
+    "baseline": [
+      {
+        "utc": "2026-12-05T07:52:03.799+00:00",
+        "port": 44005,
+        "result": "401 44005",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:03.893+00:00",
+        "port": 44006,
+        "result": "401 44006",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:03.981+00:00",
+        "port": 44007,
+        "result": "401 44007",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:04.067+00:00",
+        "port": 44008,
+        "result": "401 44008",
+        "curl_exit": 0,
+        "ok": true
+      },
+      {
+        "utc": "2026-12-05T07:52:04.153+00:00",
+        "port": 44009,
+        "result": "401 44009",
+        "curl_exit": 0,
+        "ok": true
+      }
+    ],
+    "end_utc": "2026-12-05T07:52:04.236+00:00",
+    "role": "app",
+    "vm": "skyd-app-drkt",
+    "zone": "asia-northeast3-b"
+  },
+  {
+    "ssh_exit": 1,
+    "role": "ai",
+    "vm": "skyd-ai-ztpj",
+    "zone": "asia-northeast3-a"
+  },
+  {
+    "ssh_exit": 1,
+    "role": "ai",
+    "vm": "skyd-ai-snw1",
+    "zone": "asia-northeast3-b"
+  }
+]

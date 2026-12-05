@@ -1,0 +1,7 @@
+{
+  "start_kst": "2026-12-05T16:49:54.125876+09:00",
+  "end_kst": "2026-12-05T16:50:16.971981+09:00",
+  "duration_s": 22.846105,
+  "plan_sha256": "406a4d7c9b5404894ca1428a08aaf9c0c24ac7dac071373b89e5d45d26c725f1",
+  "receipt": "Apply complete! Resources: 10 added, 0 changed, 0 destroyed."
+}
