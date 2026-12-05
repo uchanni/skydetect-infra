@@ -1,0 +1,12 @@
+{
+  "operation": "44040e6b-5dac-4247-ab57-047a00000042",
+  "operation_status": "DONE",
+  "observed_utc": "2026-12-05T09:35:26.756937+00:00",
+  "instance": "skyd-db",
+  "id": "1796463230668",
+  "status": "SUCCESSFUL",
+  "type": "ON_DEMAND",
+  "description": "cp3-e-before-markers-20261205",
+  "startTime": "2026-12-05T09:33:50.674Z",
+  "endTime": "2026-12-05T09:35:21.839Z"
+}

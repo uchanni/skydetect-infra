@@ -1,0 +1,17 @@
+{"event": "source_verified", "recorded_utc": "2026-12-05T09:36:40.435731+00:00", "source": "skyd-db", "uuid": "c711d4ac-f07c-11f1-8b8f-42010aadc002", "tls_cipher": "ECDHE-RSA-AES128-GCM-SHA256", "tls_ca_verified": true, "run_id": "9fbd46ce13704202bebac1c878be47f8"}
+{"event": "schema_created", "recorded_utc": "2026-12-05T09:36:40.579869+00:00", "schema": "rehearsal"}
+{"event": "table_created", "recorded_utc": "2026-12-05T09:36:40.676253+00:00", "table": "rehearsal.markers"}
+{"event": "user_created", "recorded_utc": "2026-12-05T09:36:40.831772+00:00", "user": "cp3_marker_writer"}
+{"event": "grant_applied", "recorded_utc": "2026-12-05T09:36:40.912107+00:00", "user": "cp3_marker_writer", "table": "rehearsal.markers", "privileges": "SELECT, INSERT, DELETE"}
+{"event": "user_created", "recorded_utc": "2026-12-05T09:36:41.026673+00:00", "user": "probe"}
+{"event": "grant_applied", "recorded_utc": "2026-12-05T09:36:41.105075+00:00", "user": "probe", "table": "rehearsal.markers", "privileges": "SELECT"}
+{"event": "rights_verified", "recorded_utc": "2026-12-05T09:36:42.673041+00:00", "user": "cp3_marker_writer", "role": "NONE", "table": "rehearsal.markers", "privileges": ["SELECT", "INSERT", "DELETE"]}
+{"event": "rights_verified", "recorded_utc": "2026-12-05T09:36:42.822096+00:00", "user": "probe", "role": "NONE", "table": "rehearsal.markers", "privileges": ["SELECT"]}
+{"event": "insert_committed", "recorded_utc": "2026-12-05T09:36:43.201161+00:00", "seq": 1, "db_written_utc": "2026-12-05T09:36:42.991241Z", "commit_sent_utc": "2026-12-05T09:36:43.125417+00:00", "ack_utc": "2026-12-05T09:36:43.201141+00:00"}
+{"event": "insert_committed", "recorded_utc": "2026-12-05T09:36:53.182647+00:00", "seq": 2, "db_written_utc": "2026-12-05T09:36:53.015098Z", "commit_sent_utc": "2026-12-05T09:36:53.102676+00:00", "ack_utc": "2026-12-05T09:36:53.182604+00:00"}
+{"event": "insert_committed", "recorded_utc": "2026-12-05T09:37:03.153458+00:00", "seq": 3, "db_written_utc": "2026-12-05T09:37:02.979287Z", "commit_sent_utc": "2026-12-05T09:37:03.073989+00:00", "ack_utc": "2026-12-05T09:37:03.153427+00:00"}
+{"event": "insert_committed", "recorded_utc": "2026-12-05T09:37:13.136838+00:00", "seq": 4, "db_written_utc": "2026-12-05T09:37:12.955803Z", "commit_sent_utc": "2026-12-05T09:37:13.051014+00:00", "ack_utc": "2026-12-05T09:37:13.136801+00:00"}
+{"event": "delete_committed", "recorded_utc": "2026-12-05T09:37:16.557469+00:00", "locked_sequences": [1, 2, 3, 4], "affected_rows": 4, "db_predelete_utc": "2026-12-05T09:37:16.341938Z", "target_utc": "2026-12-05T09:37:15.341938Z", "commit_sent_utc": "2026-12-05T09:37:16.480411+00:00", "ack_utc": "2026-12-05T09:37:16.557404+00:00"}
+{"event": "postdelete_read", "recorded_utc": "2026-12-05T09:37:16.629845+00:00", "rows": []}
+{"event": "insert_committed", "recorded_utc": "2026-12-05T09:37:17.006655+00:00", "seq": 5, "db_written_utc": "2026-12-05T09:37:16.763558Z", "commit_sent_utc": "2026-12-05T09:37:16.851683+00:00", "ack_utc": "2026-12-05T09:37:17.006620+00:00"}
+{"event": "control_read", "recorded_utc": "2026-12-05T09:37:17.080331+00:00", "rows": [{"seq": 5, "written_utc": "2026-12-05T09:37:16.763558Z"}]}

@@ -1,0 +1,26 @@
+{
+  "status": "awaiting approval",
+  "source": "skyd-db",
+  "destination": "skyd-db-pitr-20261205-e1",
+  "destination_exists_at_check": false,
+  "checked_utc": "2026-12-05T09:39:58.889901+00:00",
+  "point_in_time_utc": "2026-12-05T09:37:15.341938Z",
+  "source_region": "asia-northeast3",
+  "source_zone": "asia-northeast3-c",
+  "source_tier": "db-g1-small",
+  "source_private_vpc": "skyd-vpc",
+  "source_public_ipv4": false,
+  "source_ssl_mode": "ENCRYPTED_ONLY",
+  "source_edition": "ENTERPRISE",
+  "source_disk_gib": "10",
+  "source_availability": "ZONAL",
+  "max_new_instances": 1,
+  "clone_executed": false,
+  "proposed_method": "sql.instances.clone",
+  "proposed_request_body": {
+    "cloneContext": {
+      "destinationInstanceName": "skyd-db-pitr-20261205-e1",
+      "pointInTime": "2026-12-05T09:37:15.341938Z"
+    }
+  }
+}
