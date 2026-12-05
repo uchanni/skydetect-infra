@@ -1,0 +1,76 @@
+{
+  "started_kst": "2026-12-05T15:43:53.952+09:00",
+  "hook_sha256": "e0ef45ab4dcd27c15b70d7cc8ddb6aeaa62d21efb16e4b1e36a1d48d65d0836d",
+  "gitleaks": "8.30.1",
+  "git": "git version 2.53.0",
+  "attempts": [
+    {
+      "case": "clean",
+      "time_kst": "2026-12-05T15:43:54.389+09:00",
+      "git_exit": 0,
+      "hook_exits": [
+        0
+      ],
+      "before": {
+        "commits": 0,
+        "head": null
+      },
+      "after": {
+        "commits": 1,
+        "head": "119f54abf8677e5fdf64ca3b143a2d20b6053186"
+      },
+      "finding": null,
+      "passed": true
+    },
+    {
+      "case": "staged_dummy",
+      "time_kst": "2026-12-05T15:43:54.462+09:00",
+      "git_exit": 1,
+      "hook_exits": [
+        10
+      ],
+      "before": {
+        "commits": 1,
+        "head": "119f54abf8677e5fdf64ca3b143a2d20b6053186"
+      },
+      "after": {
+        "commits": 1,
+        "head": "119f54abf8677e5fdf64ca3b143a2d20b6053186"
+      },
+      "finding": {
+        "rule": "generic-api-key",
+        "file": "settings.ini",
+        "secret": "[MASKED]"
+      },
+      "passed": true
+    },
+    {
+      "case": "restaged_clean",
+      "time_kst": "2026-12-05T15:43:54.520+09:00",
+      "git_exit": 0,
+      "hook_exits": [
+        0
+      ],
+      "before": {
+        "commits": 1,
+        "head": "119f54abf8677e5fdf64ca3b143a2d20b6053186"
+      },
+      "after": {
+        "commits": 2,
+        "head": "7526bc66fb1b3fdba0c7456ab769c0381ccaa97c"
+      },
+      "finding": null,
+      "passed": true
+    }
+  ],
+  "remotes": [],
+  "control": {
+    "indexed_sha256": "4f51d263c4fb7327cc9ffc6b4afdc5d69777131cae7c48e52cfeba1e12af0a31",
+    "worktree_sha256": "3be7fec342c5fc1a041324036e796a7c1ca71d69b3629b4d34ccc135079b4403",
+    "working_copy_clean": true,
+    "scan_exit": 10,
+    "expected_rule_confirmed": true,
+    "finding_count": 1
+  },
+  "finished_kst": "2026-12-05T15:43:54.522+09:00"
+}

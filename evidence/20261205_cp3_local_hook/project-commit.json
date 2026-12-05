@@ -1,0 +1,17 @@
+{
+  "started_kst": "2026-12-05T15:44:05.021+09:00",
+  "finished_kst": "2026-12-05T15:44:05.248+09:00",
+  "before": "d138f8eddd71e81e32d4e924bb71fc2be0805578",
+  "after": "e10645c739fbc0e2f3052896da5d1ebc66bdf8d6",
+  "commits_before": 28,
+  "commits_after": 29,
+  "hook": "scripts/hooks/pre-commit",
+  "hook_exit": 0,
+  "git_exit": 0,
+  "paths": [
+    ".github/workflows/gitleaks.yml",
+    "README.md",
+    "scripts/hooks/pre-commit",
+    "tests/secret_hook.py"
+  ]
+}

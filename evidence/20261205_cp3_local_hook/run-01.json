@@ -1,0 +1,46 @@
+{
+  "started_kst": "2026-12-05T15:39:18.073+09:00",
+  "hook_sha256": "e0ef45ab4dcd27c15b70d7cc8ddb6aeaa62d21efb16e4b1e36a1d48d65d0836d",
+  "gitleaks": "8.30.1",
+  "git": "git version 2.53.0",
+  "attempts": [
+    {
+      "case": "clean",
+      "time_kst": "2026-12-05T15:39:18.770+09:00",
+      "git_exit": 0,
+      "hook_exits": [
+        0
+      ],
+      "before": {
+        "commits": 0,
+        "head": null
+      },
+      "after": {
+        "commits": 1,
+        "head": "6856a2d1f5116fca297beb0e80119c631d38e2e4"
+      },
+      "finding": null,
+      "passed": true
+    },
+    {
+      "case": "staged_dummy",
+      "time_kst": "2026-12-05T15:39:18.846+09:00",
+      "git_exit": 0,
+      "hook_exits": [
+        0
+      ],
+      "before": {
+        "commits": 1,
+        "head": "6856a2d1f5116fca297beb0e80119c631d38e2e4"
+      },
+      "after": {
+        "commits": 2,
+        "head": "87e1247aa3438287afaf10a214c3835825a37e9a"
+      },
+      "finding": null,
+      "passed": false
+    }
+  ],
+  "remotes": [],
+  "finished_kst": "2026-12-05T15:39:18.848+09:00"
+}
