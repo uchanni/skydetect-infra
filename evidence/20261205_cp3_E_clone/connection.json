@@ -1,0 +1,13 @@
+{
+  "verified_utc": "2026-12-05T09:49:37.888744+00:00",
+  "source_uuid": "c711d4ac-f07c-11f1-8b8f-42010aadc002",
+  "clone_uuid": "7e7440c9-f090-11f1-89d0-42010aadc004",
+  "instance": "skyd-db-pitr-20261205-e1",
+  "private_address_distinct": true,
+  "verified_ca": true,
+  "tls_cipher": "ECDHE-RSA-AES128-GCM-SHA256",
+  "reader": "probe",
+  "table_select_only": true,
+  "relay": "skyd-app-2ct8",
+  "loopback_http_path": "/markers"
+}

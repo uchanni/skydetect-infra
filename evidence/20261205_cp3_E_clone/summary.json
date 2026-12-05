@@ -1,0 +1,51 @@
+{
+  "source": "skyd-db",
+  "clone": "skyd-db-pitr-20261205-e1",
+  "restore_utc": "2026-12-05T09:37:15.341938Z",
+  "request_utc": "2026-12-05T09:41:59.586338+00:00",
+  "first_runnable_utc": "2026-12-05T09:49:35.232377+00:00",
+  "first_valid_http_utc": "2026-12-05T09:49:37.017295+00:00",
+  "request_to_runnable_s": 455.641073,
+  "runnable_to_valid_http_s": 1.785098,
+  "request_to_valid_http_s": 457.426171,
+  "incident_commit_ack_utc": "2026-12-05T09:37:16.557404+00:00",
+  "incident_to_clone_request_s": 283.028934,
+  "incident_ack_to_valid_http_s": 740.459891,
+  "incident_ack_minus_last_preincident_marker_ack_s": 3.420603,
+  "rpo_marker_ack_difference_s": 0.0,
+  "last_preincident_marker": 4,
+  "last_contiguous_recovered_marker": 4,
+  "marker_interval_s": 10,
+  "a5_slo_s": 300,
+  "a5_met": true,
+  "matched_rows": 4,
+  "postincident_control_rows": 0,
+  "sql_state_poll_interval_s": 5,
+  "http_attempts": 1,
+  "matches": [
+    {
+      "seq": 1,
+      "source_written_utc": "2026-12-05T09:36:42.991241Z",
+      "restored_written_utc": "2026-12-05T09:36:42.991241Z",
+      "matches": true
+    },
+    {
+      "seq": 2,
+      "source_written_utc": "2026-12-05T09:36:53.015098Z",
+      "restored_written_utc": "2026-12-05T09:36:53.015098Z",
+      "matches": true
+    },
+    {
+      "seq": 3,
+      "source_written_utc": "2026-12-05T09:37:02.979287Z",
+      "restored_written_utc": "2026-12-05T09:37:02.979287Z",
+      "matches": true
+    },
+    {
+      "seq": 4,
+      "source_written_utc": "2026-12-05T09:37:12.955803Z",
+      "restored_written_utc": "2026-12-05T09:37:12.955803Z",
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "checked_utc": "2026-12-05T09:49:36.652895+00:00",
+  "only_proposed_delete": "skyd-db-pitr-20261205-e1",
+  "candidate": {
+    "name": "skyd-db-pitr-20261205-e1",
+    "state": "RUNNABLE",
+    "create_time": "2026-12-05T09:42:00.390Z",
+    "region": "asia-northeast3",
+    "zone": "asia-northeast3-c",
+    "version": "MYSQL_8_4",
+    "edition": "ENTERPRISE",
+    "tier": "db-g1-small",
+    "disk_gib": "10",
+    "public_ipv4": false,
+    "vpc": "skyd-vpc",
+    "availability": "ZONAL",
+    "deletion_protection": false,
+    "ssl_mode": "ENCRYPTED_ONLY"
+  },
+  "retain_source": {
+    "name": "skyd-db",
+    "state": "RUNNABLE",
+    "create_time": "2026-12-05T07:21:13.561Z",
+    "region": "asia-northeast3",
+    "zone": "asia-northeast3-c",
+    "version": "MYSQL_8_4",
+    "edition": "ENTERPRISE",
+    "tier": "db-g1-small",
+    "disk_gib": "10",
+    "public_ipv4": false,
+    "vpc": "skyd-vpc",
+    "availability": "ZONAL",
+    "deletion_protection": false,
+    "ssl_mode": "ENCRYPTED_ONLY"
+  },
+  "retain_on_demand_backup_id": "1796463230668",
+  "deletion_issued": false,
+  "delete_start_limit_utc": "2026-12-05T10:26:59.586338+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "903e181c-e69f-4aac-94d3-53d400000042",
+  "operationType": "CLONE",
+  "status": "DONE",
+  "targetId": "skyd-db-pitr-20261205-e1",
+  "insertTime": "2026-12-05T09:42:02.951Z",
+  "startTime": "2026-12-05T09:42:03.317Z",
+  "endTime": "2026-12-05T09:49:33.724Z"
+}

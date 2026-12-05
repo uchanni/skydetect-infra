@@ -1,0 +1,8 @@
+{
+  "received_utc": "2026-12-05T09:42:03.259497+00:00",
+  "id": "903e181c-e69f-4aac-94d3-53d400000042",
+  "target": "skyd-db-pitr-20261205-e1",
+  "type": "CLONE",
+  "status": "PENDING",
+  "insert_utc": "2026-12-05T09:42:02.951Z"
+}

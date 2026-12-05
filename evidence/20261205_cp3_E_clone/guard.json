@@ -1,0 +1,17 @@
+{
+  "source": "skyd-db",
+  "destination": "skyd-db-pitr-20261205-e1",
+  "source_created_utc": "2026-12-05T07:21:13.561Z",
+  "target_absent": true,
+  "window": {
+    "earliestRecoveryTime": "2026-12-05T07:25:35.077Z",
+    "kind": "sql#getLatestRecoveryTime",
+    "latestRecoveryTime": "2026-12-05T09:39:43.534609109Z"
+  },
+  "body": {
+    "cloneContext": {
+      "destinationInstanceName": "skyd-db-pitr-20261205-e1",
+      "pointInTime": "2026-12-05T09:37:15.341938Z"
+    }
+  }
+}
