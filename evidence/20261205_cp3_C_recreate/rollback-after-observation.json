@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-05T09:04:53Z",
+  "sha256": "f98326b2320c4c766b3cb88d6f654e1df059ed35a246f003401bd5943dfd3db4",
+  "address": "google_compute_firewall.cp3_deny[\"app\"]",
+  "actions": [
+    "delete"
+  ],
+  "counts": {
+    "create": 0,
+    "update": 0,
+    "delete": 1
+  },
+  "settings": {
+    "name": "skyd-cp3-deny-app",
+    "direction": "EGRESS",
+    "priority": 1000,
+    "target_tags": [
+      "app"
+    ],
+    "destination_ranges": [
+      "0.0.0.0/0"
+    ],
+    "deny": [
+      {
+        "ports": [],
+        "protocol": "all"
+      }
+    ],
+    "log_config": [
+      {
+        "metadata": "INCLUDE_ALL_METADATA"
+      }
+    ]
+  }
+}

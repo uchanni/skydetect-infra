@@ -1,0 +1,24 @@
+{
+  "target": "skyd-app-drkt",
+  "from_utc": "2026-12-05T08:44:41.862000+00:00",
+  "through_utc": "2026-12-05T09:04:41.862000+00:00",
+  "queried_utc": "2026-12-05T09:04:52.769+00:00",
+  "operations": [
+    {
+      "name": "repair-1796461475785-661df481dea40-050ed7ac-e92e649f",
+      "operationType": "compute.instances.repair.recreateInstance",
+      "insertTime": "2026-12-05T01:04:35.785-08:00",
+      "startTime": "2026-12-05T01:04:35.785-08:00",
+      "endTime": "2026-12-05T01:04:35.785-08:00",
+      "status": "DONE"
+    },
+    {
+      "name": "operation-1796460644679-661df16943ec5-45472162-984b7771",
+      "operationType": "update",
+      "insertTime": "2026-12-05T00:50:45.430-08:00",
+      "startTime": "2026-12-05T00:50:45.458-08:00",
+      "endTime": "2026-12-05T00:51:48.599-08:00",
+      "status": "DONE"
+    }
+  ]
+}

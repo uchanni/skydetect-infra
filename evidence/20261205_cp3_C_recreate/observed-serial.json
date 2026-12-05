@@ -1,0 +1,19 @@
+[
+  {
+    "utc": "2026-12-05T08:52:24.011+00:00",
+    "last_start": "2026-12-05T00:51:46.149-08:00",
+    "id": "982613667683893862",
+    "port": 1,
+    "query_exit": 0,
+    "markers": {
+      "kernel": 2,
+      "systemd": 224,
+      "os_login_or_sshd": 1,
+      "startup_script": 2,
+      "service_starting": 0,
+      "startup_script_exit": 0,
+      "package_repo_connection_failed": 0,
+      "startup_script_completed": 0
+    }
+  }
+]

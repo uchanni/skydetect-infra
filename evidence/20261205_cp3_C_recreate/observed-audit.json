@@ -1,0 +1,105 @@
+{
+  "query": "(log_id(\"cloudaudit.googleapis.com/activity\") OR log_id(\"cloudaudit.googleapis.com/system_event\")) AND protoPayload.serviceName=\"compute.googleapis.com\" AND timestamp >= \"2026-12-05T08:44:41.862Z\" AND timestamp <= \"2026-12-05T09:04:41.862Z\" AND (protoPayload.resourceName=~\"/(instances/skyd-app-drkt|instanceGroupManagers/skyd-app|instanceGroups/skyd-app)$\" OR protoPayload.metadata.instance_group_manager_name=\"skyd-app\")",
+  "through_utc": "2026-12-05T09:04:41.862Z",
+  "queried_utc": "2026-12-05T09:04:53.517+00:00",
+  "events": [
+    {
+      "utc": "2026-12-05T08:44:42.810476Z",
+      "event_id": "-wqi4wqd4o54",
+      "operation_id": "operation-1796460282750-661df0101a438-cd72c805-991d2b6c",
+      "log": "activity",
+      "method": "v1.compute.regionInstanceGroupManagers.recreateInstances",
+      "resource": "skyd-app",
+      "first": true,
+      "last": false,
+      "named_members": [
+        "skyd-app-drkt"
+      ],
+      "unhealthy_reason": false
+    },
+    {
+      "utc": "2026-12-05T08:44:43.382072Z",
+      "event_id": "-12e6w2ckzq",
+      "operation_id": "operation-1796460282750-661df0101a438-cd72c805-991d2b6c",
+      "log": "activity",
+      "method": "v1.compute.regionInstanceGroupManagers.recreateInstances",
+      "resource": "skyd-app",
+      "first": false,
+      "last": true,
+      "named_members": [],
+      "unhealthy_reason": false
+    },
+    {
+      "utc": "2026-12-05T08:44:43.833180Z",
+      "event_id": "9g9ynlcuj6",
+      "operation_id": "operation-1796460283857-661df011288da-055be51f-765043da",
+      "log": "activity",
+      "method": "v1.compute.instanceGroups.removeInstances",
+      "resource": "skyd-app",
+      "first": true,
+      "last": false,
+      "named_members": [],
+      "unhealthy_reason": false
+    },
+    {
+      "utc": "2026-12-05T08:50:44.466723Z",
+      "event_id": "9g9ynld1272",
+      "operation_id": "operation-1796460644679-661df16943ec5-45472162-984b7771",
+      "log": "activity",
+      "method": "v1.compute.instances.update",
+      "resource": "skyd-app-drkt",
+      "first": true,
+      "last": false,
+      "named_members": [],
+      "unhealthy_reason": false
+    },
+    {
+      "utc": "2026-12-05T08:51:48.615813Z",
+      "event_id": "-nu4z9tdpxt6",
+      "operation_id": "operation-1796460644679-661df16943ec5-45472162-984b7771",
+      "log": "activity",
+      "method": "v1.compute.instances.update",
+      "resource": "skyd-app-drkt",
+      "first": false,
+      "last": true,
+      "named_members": [],
+      "unhealthy_reason": false
+    },
+    {
+      "utc": "2026-12-05T08:51:48.792734Z",
+      "event_id": "5twys4e5q0ve",
+      "operation_id": "operation-1796460708813-661df1a66da18-614bf387-dcb0c0af",
+      "log": "activity",
+      "method": "v1.compute.instanceGroups.addInstances",
+      "resource": "skyd-app",
+      "first": true,
+      "last": true,
+      "named_members": [],
+      "unhealthy_reason": false
+    },
+    {
+      "utc": "2026-12-05T09:04:35.819780Z",
+      "event_id": "i352zwc6lw",
+      "operation_id": "repair-1796461475785-661df481dea40-050ed7ac-e92e649f",
+      "log": "system_event",
+      "method": "compute.instances.repair.recreateInstance",
+      "resource": "skyd-app-drkt",
+      "first": true,
+      "last": true,
+      "named_members": [],
+      "unhealthy_reason": true
+    },
+    {
+      "utc": "2026-12-05T09:04:36.060080Z",
+      "event_id": "1pxqoee6oe2",
+      "operation_id": "operation-1796461476077-661df48226073-3c022ccb-a8b71099",
+      "log": "activity",
+      "method": "v1.compute.instanceGroups.removeInstances",
+      "resource": "skyd-app",
+      "first": true,
+      "last": false,
+      "named_members": [],
+      "unhealthy_reason": false
+    }
+  ]
+}

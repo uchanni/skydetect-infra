@@ -1,0 +1,2388 @@
+{
+  "query": "log_id(\"compute.googleapis.com/firewall\") AND jsonPayload.instance.vm_name=\"skyd-app-drkt\" AND jsonPayload.disposition=\"DENIED\" AND (jsonPayload.connection.dest_port=80 OR jsonPayload.connection.dest_port=443) AND timestamp>=\"2026-12-05T08:51:46.149Z\" AND timestamp<=\"2026-12-05T09:04:41.862Z\"",
+  "queried_utc": "2026-12-05T09:04:54.189+00:00",
+  "entry_limit": 5000,
+  "count": 340,
+  "events": [
+    {
+      "utc": "2026-12-05T08:52:17.288754219Z",
+      "id": "1kn5d5qfso0h8g",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:17.296637870Z",
+      "id": "1kn5d5qfso0h8e",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:17.539007305Z",
+      "id": "1kn5d5qfso0h8d",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:17.547146983Z",
+      "id": "1kn5d5qfso0h8h",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:17.789806982Z",
+      "id": "1kn5d5qfso0h8c",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:17.797968883Z",
+      "id": "1kn5d5qfso0h8f",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:18.040651549Z",
+      "id": "1mbq9nnfsxdpsu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:18.048819471Z",
+      "id": "1mbq9nnfsxdpss",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:18.299495899Z",
+      "id": "1mbq9nnfsxdpsr",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:18.549925173Z",
+      "id": "1mbq9nnfsxdpst",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:24.436831068Z",
+      "id": "102tp2cftb3ei8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:24.437141260Z",
+      "id": "102tp2cftb3ei1",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:24.692925110Z",
+      "id": "102tp2cftb3ei9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:24.693276746Z",
+      "id": "102tp2cftb3ei3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:24.948878769Z",
+      "id": "102tp2cftb3ei5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:24.949157345Z",
+      "id": "102tp2cftb3ei0",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:25.204876915Z",
+      "id": "102tp2cftb3ei2",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:25.205658939Z",
+      "id": "102tp2cftb3ei7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:25.461193174Z",
+      "id": "102tp2cftb3ei6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:25.717301516Z",
+      "id": "102tp2cftb3ei4",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:32.629926493Z",
+      "id": "1ea7htif4w9lt9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:32.630056444Z",
+      "id": "1ea7htif4w9lta",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:32.885613767Z",
+      "id": "1ea7htif4w9lt8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:32.885896418Z",
+      "id": "1ea7htif4w9ltc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:33.142073838Z",
+      "id": "1ea7htif4w9lt7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:33.145659235Z",
+      "id": "1ea7htif4w9lt6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:33.397643896Z",
+      "id": "1ea7htif4w9lt4",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:33.398147770Z",
+      "id": "1ea7htif4w9ltb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:33.654012327Z",
+      "id": "1ea7htif4w9ltd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:33.909966110Z",
+      "id": "1ea7htif4w9lt5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:48.759779100Z",
+      "id": "1187wz5fv3t8nm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:57.490442979Z",
+      "id": "nvuzp4fv2c0xa",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:57.740590645Z",
+      "id": "nvuzp4fv2c0xb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:57.991150428Z",
+      "id": "nvuzp4fv2c0xd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:52:58.241835314Z",
+      "id": "nvuzp4fv2c0xc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:04.630505648Z",
+      "id": "15cseyfg1a9ugdp",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:04.886441711Z",
+      "id": "15cseyfg1a9ugdq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:05.142409762Z",
+      "id": "15cseyfg1a9ugdo",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:05.398443076Z",
+      "id": "15cseyfg1a9ugdr",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:12.822912072Z",
+      "id": "1e1dh9fr4g0yb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:13.078538703Z",
+      "id": "1e1dh9fr4g0yc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:13.334569897Z",
+      "id": "1e1dh9fr4g0yd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:13.590618678Z",
+      "id": "1e1dh9fr4g0ye",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.208328066Z",
+      "id": "198aw2aeaebfz",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.233574457Z",
+      "id": "198aw2aeaebg4",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.459021908Z",
+      "id": "198aw2aeaebfx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.483791217Z",
+      "id": "198aw2aeaebg1",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.709952455Z",
+      "id": "198aw2aeaebfy",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.734473690Z",
+      "id": "198aw2aeaebg6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.960471641Z",
+      "id": "198aw2aeaebg5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:56.985257586Z",
+      "id": "198aw2aeaebg0",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:57.211228308Z",
+      "id": "198aw2aeaebg2",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:53:57.461697178Z",
+      "id": "198aw2aeaebg3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:03.257074171Z",
+      "id": "a0a6bhg1bcvty6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:03.512648688Z",
+      "id": "a0a6bhg1bcvty5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:03.513221727Z",
+      "id": "a0a6bhg1bcvty9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:03.768519188Z",
+      "id": "a0a6bhg1bcvty4",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:03.768919494Z",
+      "id": "a0a6bhg1bcvty7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:04.024480777Z",
+      "id": "a0a6bhg1bcvty8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:04.024746397Z",
+      "id": "a0a6bhg1bcvtyc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:04.280490553Z",
+      "id": "a0a6bhg1bcvtyb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:04.280849284Z",
+      "id": "a0a6bhg1bcvtya",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:04.536863229Z",
+      "id": "a0a6bhg1bcvty3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:11.448652683Z",
+      "id": "d1l28gg1cw9gni",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:11.704456057Z",
+      "id": "d1l28gg1cw9gnh",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:11.704560678Z",
+      "id": "d1l28gg1cw9gnj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:11.960020989Z",
+      "id": "d1l28gg1cw9gng",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:11.960474617Z",
+      "id": "d1l28gg1cw9gnk",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:12.216052042Z",
+      "id": "d1l28gg1cw9gnl",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:12.216459794Z",
+      "id": "d1l28gg1cw9gnm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:12.472084425Z",
+      "id": "d1l28gg1cw9gnf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:12.472657757Z",
+      "id": "d1l28gg1cw9gnn",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:12.728529631Z",
+      "id": "d1l28gg1cw9gno",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:27.577425224Z",
+      "id": "1kc2umpfqwqjzj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:36.422335723Z",
+      "id": "18493tfe7p8lv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:36.672438111Z",
+      "id": "18493tfe7p8lw",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:36.923106756Z",
+      "id": "18493tfe7p8lu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:37.173698278Z",
+      "id": "18493tfe7p8lx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:43.704130237Z",
+      "id": "k0lirbg1ab9t6t",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:43.960040455Z",
+      "id": "k0lirbg1ab9t6u",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:44.216092413Z",
+      "id": "k0lirbg1ab9t6v",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:44.472066934Z",
+      "id": "k0lirbg1ab9t6w",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:51.896647272Z",
+      "id": "102tp2cftb6rrs",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:52.152302458Z",
+      "id": "102tp2cftb6rrp",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:52.408370834Z",
+      "id": "102tp2cftb6rru",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:54:52.664335284Z",
+      "id": "102tp2cftb6rrv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:34.700757188Z",
+      "id": "11giaawfu3obcd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:34.719599946Z",
+      "id": "11giaawfu3obce",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:34.951223971Z",
+      "id": "11giaawfu3obcc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:34.969364455Z",
+      "id": "11giaawfu3obck",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:35.201965623Z",
+      "id": "11giaawfu3obcg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:35.219938387Z",
+      "id": "11giaawfu3obcf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:35.453048726Z",
+      "id": "11giaawfu3obcj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:35.470692084Z",
+      "id": "11giaawfu3obcl",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:35.703909421Z",
+      "id": "11giaawfu3obci",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:35.954237539Z",
+      "id": "11giaawfu3obch",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:41.818956193Z",
+      "id": "32kllafi9vvrv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:41.819360500Z",
+      "id": "32kllafi9vvrw",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.074962685Z",
+      "id": "19t1bpiejxs7f",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.075601383Z",
+      "id": "19t1bpiejxs7a",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.330991348Z",
+      "id": "19t1bpiejxs7b",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.331478067Z",
+      "id": "19t1bpiejxs7c",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.587000799Z",
+      "id": "19t1bpiejxs7e",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.587381032Z",
+      "id": "19t1bpiejxs7d",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:42.843354612Z",
+      "id": "19t1bpiejxs7h",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:43.099795654Z",
+      "id": "19t1bpiejxs7g",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.011773687Z",
+      "id": "1osrcujfj5zgye",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.011856397Z",
+      "id": "1osrcujfj5zgy8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.267494740Z",
+      "id": "1osrcujfj5zgy9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.268048054Z",
+      "id": "1osrcujfj5zgy7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.523468044Z",
+      "id": "1osrcujfj5zgya",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.523811454Z",
+      "id": "1osrcujfj5zgyd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.779472745Z",
+      "id": "1osrcujfj5zgyb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:50.779766698Z",
+      "id": "1osrcujfj5zgyc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:51.035850427Z",
+      "id": "1osrcujfj5zgyg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:55:51.292048045Z",
+      "id": "1osrcujfj5zgyf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:06.140315749Z",
+      "id": "1mlj2r8g15zmxbk",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:14.642010052Z",
+      "id": "32kllafi9wq72",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:14.892135575Z",
+      "id": "32kllafi9wq71",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:15.142876999Z",
+      "id": "teul7pf49wf51",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:15.393515531Z",
+      "id": "teul7pf49wf54",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:21.754861798Z",
+      "id": "ivbskmg14h3oec",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:22.010856040Z",
+      "id": "ivbskmg14h3oee",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:22.266803921Z",
+      "id": "ivbskmg14h3oed",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:22.522801214Z",
+      "id": "ivbskmg14h3oeb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:29.947063101Z",
+      "id": "1ca39v2g17f5sei",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:30.202485450Z",
+      "id": "1ca39v2g17f5seh",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:30.458510460Z",
+      "id": "1ca39v2g17f5sek",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:56:30.714527289Z",
+      "id": "1ca39v2g17f5sej",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:12.950262887Z",
+      "id": "12uub13g12khetp",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:12.966995757Z",
+      "id": "12uub13g12kheto",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.201349341Z",
+      "id": "12uub13g12khetq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.216913279Z",
+      "id": "12uub13g12khetr",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.451940905Z",
+      "id": "12uub13g12khetm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.467478968Z",
+      "id": "12uub13g12khetu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.702980934Z",
+      "id": "12uub13g12khetn",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.718355235Z",
+      "id": "12uub13g12khets",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:13.953326196Z",
+      "id": "12uub13g12khett",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:14.204103652Z",
+      "id": "pjolfffkhp2lj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.121919626Z",
+      "id": "ftfogqfwfocfa",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.122317597Z",
+      "id": "ftfogqfwfocfg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.377855900Z",
+      "id": "ftfogqfwfocfh",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.378241037Z",
+      "id": "ftfogqfwfocf3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.633937209Z",
+      "id": "ftfogqfwfocfi",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.634468897Z",
+      "id": "ftfogqfwfocf5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.889933852Z",
+      "id": "ftfogqfwfocfc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:20.890284941Z",
+      "id": "ftfogqfwfocff",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:21.146274521Z",
+      "id": "ftfogqfwfocfe",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:21.402217397Z",
+      "id": "ftfogqfwfocf7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:28.314538394Z",
+      "id": "14kipvbg1aija9v",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:28.314647749Z",
+      "id": "14kipvbg1aija9z",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:28.569998024Z",
+      "id": "14kipvbg1aija9t",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:28.570398909Z",
+      "id": "14kipvbg1aija9w",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:28.826046058Z",
+      "id": "14kipvbg1aija9x",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:28.826418203Z",
+      "id": "14kipvbg1aijaa1",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:29.082059385Z",
+      "id": "14kipvbg1aija9y",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:29.082582350Z",
+      "id": "14kipvbg1aijaa2",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:29.338351898Z",
+      "id": "14kipvbg1aijaa0",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:29.594359638Z",
+      "id": "14kipvbg1aija9u",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:44.442563763Z",
+      "id": "fjhthnfyvo5ap",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:53.058254498Z",
+      "id": "1osrcujfj62ak7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:53.308531979Z",
+      "id": "1osrcujfj62ak6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:53.559090612Z",
+      "id": "1osrcujfj62ak8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:57:53.809638138Z",
+      "id": "1osrcujfj62ak9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:00.314692514Z",
+      "id": "1pmcpz5f367qai",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:00.570756953Z",
+      "id": "1pmcpz5f367qak",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:00.826746066Z",
+      "id": "1pmcpz5f367qaq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:01.082747750Z",
+      "id": "1pmcpz5f367qan",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:08.507564303Z",
+      "id": "kkci9kfptqgh6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:08.763001879Z",
+      "id": "kkci9kfptqgh7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:09.019051079Z",
+      "id": "kkci9kfptqgh4",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:09.275020322Z",
+      "id": "kkci9kfptqgh9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.207201067Z",
+      "id": "14jrk16f2jlgss",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.227646218Z",
+      "id": "14jrk16f2jlgsu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.457646107Z",
+      "id": "14jrk16f2jlgsq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.477470321Z",
+      "id": "14jrk16f2jlgsv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.708052221Z",
+      "id": "14jrk16f2jlgt3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.728088872Z",
+      "id": "14jrk16f2jlgsy",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.958737998Z",
+      "id": "14jrk16f2jlgso",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:51.978682561Z",
+      "id": "14jrk16f2jlgsp",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:52.209741720Z",
+      "id": "14jrk16f2jlgsz",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:52.459941247Z",
+      "id": "14jrk16f2jlgt1",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:58.428835964Z",
+      "id": "1osrcujfj63tu7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:58.429110391Z",
+      "id": "1osrcujfj63tu6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:58.684847749Z",
+      "id": "1osrcujfj63tu8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:58.685214007Z",
+      "id": "1osrcujfj63tud",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:58.940875407Z",
+      "id": "1osrcujfj63tua",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:58.941333489Z",
+      "id": "1osrcujfj63tu9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:59.196918655Z",
+      "id": "1osrcujfj63tub",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:59.197212409Z",
+      "id": "1osrcujfj63tu5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:59.453532999Z",
+      "id": "1osrcujfj63tuc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:58:59.709216946Z",
+      "id": "1osrcujfj63tue",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:06.621603521Z",
+      "id": "1ny0j8yf6z3t2l",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:06.621717361Z",
+      "id": "1ny0j8yf6z3t2h",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:06.877185916Z",
+      "id": "1ny0j8yf6z3t2p",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:06.877719860Z",
+      "id": "1ny0j8yf6z3t2j",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:07.133191719Z",
+      "id": "1ny0j8yf6z3t2w",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:07.133610506Z",
+      "id": "1ny0j8yf6z3t2r",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:07.389164887Z",
+      "id": "1ny0j8yf6z3t2z",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:07.389614570Z",
+      "id": "1ny0j8yf6z3t2t",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:07.645635160Z",
+      "id": "1ny0j8yf6z3t2e",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:07.901617192Z",
+      "id": "1ny0j8yf6z3t2x",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:31.209061313Z",
+      "id": "1187wz5fv43cze",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:31.458724608Z",
+      "id": "1187wz5fv43czf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:31.709365775Z",
+      "id": "1187wz5fv43czg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:31.960084346Z",
+      "id": "1187wz5fv43czh",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:38.366688718Z",
+      "id": "whd68meo8mrr",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:38.622618145Z",
+      "id": "whd68meo8mrs",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:38.878594852Z",
+      "id": "whd68meo8mru",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:39.134649131Z",
+      "id": "whd68meo8mrt",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:46.559453365Z",
+      "id": "1e6qanfvkyzui",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:46.814989319Z",
+      "id": "1e6qanfvkyzuh",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:47.070985246Z",
+      "id": "1e6qanfvkyzuk",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T08:59:47.327111832Z",
+      "id": "1e6qanfvkyzuj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:29.465030969Z",
+      "id": "qn2o3ifs7xcjo",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:29.486029675Z",
+      "id": "qn2o3ifs7xcjm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:29.715597937Z",
+      "id": "qn2o3ifs7xcjl",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:29.736044188Z",
+      "id": "qn2o3ifs7xcjn",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:29.966032241Z",
+      "id": "qn2o3ifs7xcju",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:29.986651875Z",
+      "id": "qn2o3ifs7xcjp",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:30.217298364Z",
+      "id": "qn2o3ifs7xcjq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:30.237335413Z",
+      "id": "qn2o3ifs7xcjt",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:30.467559384Z",
+      "id": "qn2o3ifs7xcjr",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:30.718167132Z",
+      "id": "qn2o3ifs7xcjs",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:36.735383990Z",
+      "id": "1689khng14on4ac",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:36.735748118Z",
+      "id": "1689khng14on4af",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:36.991399999Z",
+      "id": "1689khng14on4ab",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:36.991813269Z",
+      "id": "1689khng14on4ad",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:37.247370020Z",
+      "id": "1689khng14on4ae",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:37.247753144Z",
+      "id": "1689khng14on4aj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:37.503532964Z",
+      "id": "1689khng14on4ag",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:37.504072178Z",
+      "id": "1689khng14on4ah",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:37.760464553Z",
+      "id": "1689khng14on4ai",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:38.015704001Z",
+      "id": "go1ocufus54y8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:44.927346518Z",
+      "id": "h7wdgyffpjxso",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:44.927473225Z",
+      "id": "h7wdgyffpjxsq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.182992835Z",
+      "id": "h7wdgyffpjxsv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.183784561Z",
+      "id": "h7wdgyffpjxss",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.438983936Z",
+      "id": "h7wdgyffpjxsm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.439665190Z",
+      "id": "h7wdgyffpjxsz",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.694982858Z",
+      "id": "h7wdgyffpjxsu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.695487765Z",
+      "id": "h7wdgyffpjxsk",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:45.951501096Z",
+      "id": "h7wdgyffpjxsx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:00:46.207695454Z",
+      "id": "h7wdgyffpjxt0",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:09.612771589Z",
+      "id": "1sy13flfyv8zsv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:09.862910080Z",
+      "id": "1sy13flfyv8zsw",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:10.113634002Z",
+      "id": "1sy13flfyv8zsy",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:10.364229745Z",
+      "id": "1sy13flfyv8zsx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:16.670655457Z",
+      "id": "2sipddf4vdn21",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:16.925851347Z",
+      "id": "2sipddf4vdn23",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:17.181842506Z",
+      "id": "2sipddf4vdn22",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:17.437864256Z",
+      "id": "2sipddf4vdn20",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:24.862149801Z",
+      "id": "7hwyokfyk2b1m",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:25.117695351Z",
+      "id": "7hwyokfyk2b1n",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:25.373650377Z",
+      "id": "7hwyokfyk2b1o",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:01:25.629696239Z",
+      "id": "7hwyokfyk2b1l",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:07.963548490Z",
+      "id": "fjhthnfyvum0u",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:07.985599501Z",
+      "id": "1y4p9yg10ml5tj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.214314035Z",
+      "id": "1y4p9yg10ml5tq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.235914119Z",
+      "id": "1y4p9yg10ml5tk",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.465034078Z",
+      "id": "1y4p9yg10ml5to",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.486537007Z",
+      "id": "1y4p9yg10ml5tl",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.715729917Z",
+      "id": "1y4p9yg10ml5tp",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.737106625Z",
+      "id": "1y4p9yg10ml5tr",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:08.966394310Z",
+      "id": "1y4p9yg10ml5tm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:09.217101548Z",
+      "id": "1y4p9yg10ml5tn",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.037029043Z",
+      "id": "32in0ofe0ouxw",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.037320381Z",
+      "id": "32in0ofe0ouxz",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.293034022Z",
+      "id": "32in0ofe0ouxx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.293422859Z",
+      "id": "32in0ofe0ouxy",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.549029879Z",
+      "id": "32in0ofe0ouxv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.549371876Z",
+      "id": "32in0ofe0ouxu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.805057266Z",
+      "id": "32in0ofe0ouy0",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:15.805483905Z",
+      "id": "32in0ofe0ouxt",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:16.061432229Z",
+      "id": "32in0ofe0ouy1",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:16.317488750Z",
+      "id": "32in0ofe0ouy2",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.229708343Z",
+      "id": "misou4f6hsefw",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.229872129Z",
+      "id": "misou4f6hseg0",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.485693268Z",
+      "id": "misou4f6hsefu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.485789761Z",
+      "id": "misou4f6hsefx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.741027260Z",
+      "id": "misou4f6hsefv",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.741376023Z",
+      "id": "misou4f6hsefy",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.996994748Z",
+      "id": "misou4f6hseg3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:23.997319425Z",
+      "id": "misou4f6hseg5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:24.253417628Z",
+      "id": "misou4f6hseg6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:24.509467280Z",
+      "id": "misou4f6hseg7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:39.357431970Z",
+      "id": "1l7epyofedlfqj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:47.922477908Z",
+      "id": "5l7xehfoosz1i",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:48.172662701Z",
+      "id": "5l7xehfoosz1j",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:48.423337072Z",
+      "id": "5l7xehfoosz1l",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:48.674023388Z",
+      "id": "5l7xehfoosz1k",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:54.973089137Z",
+      "id": "1lhrywmfqak09y",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:55.229120981Z",
+      "id": "1lhrywmfqak09w",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:55.485107008Z",
+      "id": "1lhrywmfqak09v",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:02:55.741115857Z",
+      "id": "1lhrywmfqak09x",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:03.165701022Z",
+      "id": "1a41vxtfpiwqx2",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:03.421169296Z",
+      "id": "1a41vxtfpiwqx3",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:03.677193120Z",
+      "id": "1a41vxtfpiwqx4",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:03.933213508Z",
+      "id": "1a41vxtfpiwqx5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.219738713Z",
+      "id": "1ojlkcyg1b33azi",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.246558623Z",
+      "id": "1ojlkcyg1b33azf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.470468508Z",
+      "id": "1ojlkcyg1b33azm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.496033385Z",
+      "id": "1ojlkcyg1b33azo",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.721152577Z",
+      "id": "1ojlkcyg1b33azq",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.746672302Z",
+      "id": "1ojlkcyg1b33azg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.971770987Z",
+      "id": "1ojlkcyg1b33azs",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:46.997244004Z",
+      "id": "1ojlkcyg1b33azl",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:47.222460364Z",
+      "id": "1ojlkcyg1b33azu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:47.472835890Z",
+      "id": "1ojlkcyg1b33azj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:53.341920434Z",
+      "id": "1lhrywmfqalqhf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:53.342280650Z",
+      "id": "1lhrywmfqalqhh",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:53.597921678Z",
+      "id": "1lhrywmfqalqhg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:53.598340556Z",
+      "id": "1lhrywmfqalqhj",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:53.853945453Z",
+      "id": "1lhrywmfqalqhe",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:53.854485913Z",
+      "id": "1lhrywmfqalqhi",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:54.109958293Z",
+      "id": "1lhrywmfqalqhm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:54.110369653Z",
+      "id": "1lhrywmfqalqhl",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:54.366292392Z",
+      "id": "1lhrywmfqalqhk",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:03:54.622343375Z",
+      "id": "1lhrywmfqalqhd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:01.534505781Z",
+      "id": "1p2yboceqphmd",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:01.534603159Z",
+      "id": "1p2yboceqphma",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:01.790101719Z",
+      "id": "1p2yboceqphm9",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:01.790424238Z",
+      "id": "1p2yboceqphmb",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:02.046072517Z",
+      "id": "1p2yboceqphm8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:02.046410629Z",
+      "id": "1p2yboceqphm7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:02.302083374Z",
+      "id": "1p2yboceqphmc",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:02.302539123Z",
+      "id": "1p2yboceqphmg",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:02.558403746Z",
+      "id": "1p2yboceqphme",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:02.814526565Z",
+      "id": "1p2yboceqphmf",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:17.662683965Z",
+      "id": "18oeo8af1cjzcx",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:26.162456131Z",
+      "id": "95x8qpfq62ww6",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:26.412604044Z",
+      "id": "95x8qpfq62ww7",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:26.663347663Z",
+      "id": "95x8qpfq62ww8",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:26.914060816Z",
+      "id": "95x8qpfq62ww5",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:33.278787482Z",
+      "id": "64l0pqfuaxtet",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:33.534767280Z",
+      "id": "64l0pqfuaxtes",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:33.790771901Z",
+      "id": "64l0pqfuaxteu",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:34.046823928Z",
+      "id": "64l0pqfuaxtev",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:41.472011902Z",
+      "id": "1so3v1dfisfbgm",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    },
+    {
+      "utc": "2026-12-05T09:04:41.726994473Z",
+      "id": "1so3v1dfisfbgn",
+      "dst_port": 443,
+      "rule": "firewall:skyd-cp3-deny-app",
+      "priority": 1000
+    }
+  ]
+}
