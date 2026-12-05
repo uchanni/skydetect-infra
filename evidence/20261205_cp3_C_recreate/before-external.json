@@ -1,0 +1,23 @@
+[
+  {
+    "start_utc": "2026-12-05T08:42:22.864+00:00",
+    "status": 200,
+    "host": "skyd-app-2ct8",
+    "principal_ok": true,
+    "end_utc": "2026-12-05T08:42:23.012+00:00"
+  },
+  {
+    "start_utc": "2026-12-05T08:42:23.012+00:00",
+    "status": 200,
+    "host": "skyd-app-drkt",
+    "principal_ok": true,
+    "end_utc": "2026-12-05T08:42:23.216+00:00"
+  },
+  {
+    "start_utc": "2026-12-05T08:42:23.216+00:00",
+    "status": 200,
+    "host": "skyd-app-drkt",
+    "principal_ok": true,
+    "end_utc": "2026-12-05T08:42:23.292+00:00"
+  }
+]
