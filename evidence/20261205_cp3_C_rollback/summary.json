@@ -1,0 +1,36 @@
+{
+  "target": "skyd-app-drkt",
+  "survivor": "skyd-app-2ct8",
+  "local_apply_wall_s": 24.166,
+  "first_lb_healthy_utc": "2026-12-05T09:14:31.981+00:00",
+  "second_consecutive_lb_healthy_utc": "2026-12-05T09:14:44.131+00:00",
+  "previous_lb_sample_utc": "2026-12-05T09:14:23.876+00:00",
+  "previous_target_lb_state": "UNHEALTHY",
+  "apply_start_to_first_observed_healthy_s": 115.298,
+  "apply_exit_to_first_observed_healthy_s": 91.132,
+  "from_apply_start_until_first_healthy": {
+    "total": 12,
+    "success": 12,
+    "by_host": {
+      "skyd-app-2ct8": 12
+    }
+  },
+  "from_apply_exit_until_first_healthy": {
+    "total": 9,
+    "success": 9,
+    "by_host": {
+      "skyd-app-2ct8": 9
+    }
+  },
+  "through_confirmation": {
+    "total": 13,
+    "success": 13,
+    "by_host": {
+      "skyd-app-2ct8": 13
+    }
+  },
+  "survivor_healthy_samples_to_first_healthy": 12,
+  "samples_to_first_healthy": 12,
+  "max_probe_start_interval_s": 10.006,
+  "health_query_errors": 0
+}

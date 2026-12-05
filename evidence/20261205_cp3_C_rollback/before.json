@@ -1,0 +1,40 @@
+{
+  "snapshot": {
+    "utc": "2026-12-05T09:12:32.616+00:00",
+    "size": 2,
+    "stable": false,
+    "autoheal": true,
+    "lb": {
+      "skyd-app-2ct8": "HEALTHY",
+      "skyd-app-drkt": "UNHEALTHY"
+    },
+    "members": [
+      {
+        "vm": "skyd-app-2ct8",
+        "zone": "asia-northeast3-a",
+        "id": "7351665712244327014",
+        "action": "NONE",
+        "running": "RUNNING",
+        "mig_health": "HEALTHY",
+        "errors": []
+      },
+      {
+        "vm": "skyd-app-drkt",
+        "zone": "asia-northeast3-b",
+        "id": "982613667683893862",
+        "action": "VERIFYING",
+        "running": "RUNNING",
+        "mig_health": "TIMEOUT",
+        "errors": []
+      }
+    ]
+  },
+  "request": {
+    "start_utc": "2026-12-05T09:12:36.623+00:00",
+    "status": 200,
+    "host": "skyd-app-2ct8",
+    "principal_ok": true,
+    "end_utc": "2026-12-05T09:12:36.682+00:00"
+  },
+  "plan_sha256": "f98326b2320c4c766b3cb88d6f654e1df059ed35a246f003401bd5943dfd3db4"
+}
