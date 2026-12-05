@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Test the CP1 gateway against real Spring, MySQL and MultiRocket containers."""
+import argparse
 from datetime import datetime
 from hashlib import sha256
 from http.client import HTTPConnection
@@ -13,6 +14,7 @@ from urllib.parse import urlencode
 from uuid import uuid4
 from zoneinfo import ZoneInfo
 
+from gateway_comparison import LISTENERS, comparison_config, measure
 from session_jdbc import ROOT, docker, request, wait_until
 
 NGINX = "nginx@sha256:552e7481ca93ffccd046aa658dbbed22caefbc09c66fa7cd247cbb90b8a5c609"
@@ -20,6 +22,10 @@ KST = ZoneInfo("Asia/Seoul")
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--auth-comparison", action="store_true", help="Compare loopback health listeners with and without session checks")
+    compare = parser.parse_args().auth_comparison
+    comparison = {}
     started = datetime.now(KST).isoformat(timespec="seconds")
     net = "skyd-gate-" + uuid4().hex[:10]
     containers = []
@@ -50,7 +56,13 @@ def main():
 
     with TemporaryDirectory() as tmp:
         config = Path(tmp) / "default.conf"
-        config.write_text(template.replace("${ai_ip}", "worker"))
+        rendered = template.replace("${ai_ip}", "worker")
+        bindings = ["-p", "127.0.0.1::80"]
+        if compare:
+            rendered = comparison_config(rendered)
+            for listener in LISTENERS.values():
+                bindings.extend(["-p", f"127.0.0.1::{listener}"])
+        config.write_text(rendered)
         docker("network", "create", net)
         try:
             db = launch("db", "mysql:8.4", environment={
@@ -63,7 +75,7 @@ def main():
                     stderr=subprocess.DEVNULL).returncode == 0
             wait_until(mysql_ready, "MySQL")
             launch("worker", images["ai-multirocket"], ["--platform", "linux/amd64"])
-            gateway = launch("gateway", NGINX, ["-p", "127.0.0.1::80",
+            gateway = launch("gateway", NGINX, [*bindings,
                 "-v", f"{config}:/etc/nginx/conf.d/default.conf:ro"])
             app = launch("app", images["backend"], ["--platform", "linux/amd64"], {
                 "SPRING_DATASOURCE_URL": "jdbc:mysql://db:3306/skydetect?sslMode=REQUIRED",
@@ -111,12 +123,22 @@ def main():
                 check(prefix + " operator GET", request(port, "GET", prefix + "/health", session)[0], 200)
                 check(prefix + " operator POST empty upload reaches FastAPI validation",
                       request(port, "POST", prefix + "/api/videos/upload", session)[0], 422)
+            if compare:
+                ports = {mode: int(docker("port", gateway, f"{n}/tcp").split(":")[-1])
+                         for mode, n in LISTENERS.items()}
+                for mode, test_port in ports.items():
+                    check(mode + " other API is closed", request(test_port, "GET", "/api/auth/me")[0], 404)
+                    check(mode + " internal location is closed", request(test_port, "GET", "/_session")[0], 404)
+                comparison["auth_comparison"] = measure(ports, session)
+                comparison["mysql_image_id"] = docker("image", "inspect", "--format", "{{.Id}}", "mysql:8.4")
             docker("stop", "-t", "1", app)
             check("Spring stopped, readiness fails", request(port, "GET", "/healthz")[0], 502)
             print(json.dumps({"started_kst": started, "finished_kst": datetime.now(KST).isoformat(timespec="seconds"),
                 "gateway_template_sha256": sha256(template.encode()).hexdigest(), "nginx": NGINX,
                 "images": {name: docker("image","inspect","--format","{{.Descriptor.digest}}",tag)
-                           for name,tag in images.items()}, "checks": checks}, indent=2))
+                           for name,tag in images.items()}, "checks": checks, **comparison}, indent=2))
+            if compare and not comparison["auth_comparison"]["passed"]:
+                raise AssertionError("Local auth comparison failed; see request records")
         finally:
             for name in reversed(containers):
                 subprocess.run(["docker","rm","-fv",name], stdout=subprocess.DEVNULL, check=True)
