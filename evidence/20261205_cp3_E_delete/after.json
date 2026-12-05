@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-12-05T10:34:45.163+00:00",
+  "deleted": {
+    "instance": "skyd-db-pitr-20261205-e1",
+    "describe_http_status": 404,
+    "list_name_matches": 0,
+    "observed_utc": "2026-12-05T10:34:44.120+00:00"
+  },
+  "source": {
+    "name": "skyd-db",
+    "createTime": "2026-12-05T07:21:13.561Z",
+    "region": "asia-northeast3",
+    "gceZone": "asia-northeast3-c",
+    "state": "RUNNABLE",
+    "tier": "db-g1-small",
+    "protected": false
+  },
+  "backup": {
+    "id": "1796463230668",
+    "instance": "skyd-db",
+    "type": "ON_DEMAND",
+    "status": "SUCCESSFUL",
+    "startTime": "2026-12-05T09:33:50.674Z",
+    "endTime": "2026-12-05T09:35:21.839Z",
+    "description": "cp3-e-before-markers-20261205"
+  }
+}

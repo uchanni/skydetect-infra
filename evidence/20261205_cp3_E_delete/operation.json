@@ -1,0 +1,10 @@
+{
+  "name": "7e1e3f72-f0fc-4824-9de6-dd9800000042",
+  "operationType": "DELETE",
+  "targetId": "skyd-db-pitr-20261205-e1",
+  "status": "DONE",
+  "insertTime": "2026-12-05T10:32:48.644Z",
+  "startTime": "2026-12-05T10:32:48.733Z",
+  "endTime": "2026-12-05T10:34:37.660Z",
+  "errors": []
+}

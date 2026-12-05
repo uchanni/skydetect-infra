@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-12-05T10:32:47.975+00:00",
+  "clone": {
+    "name": "skyd-db-pitr-20261205-e1",
+    "createTime": "2026-12-05T09:42:00.390Z",
+    "region": "asia-northeast3",
+    "gceZone": "asia-northeast3-c",
+    "state": "RUNNABLE",
+    "tier": "db-g1-small",
+    "protected": false
+  },
+  "source": {
+    "name": "skyd-db",
+    "createTime": "2026-12-05T07:21:13.561Z",
+    "region": "asia-northeast3",
+    "gceZone": "asia-northeast3-c",
+    "state": "RUNNABLE",
+    "tier": "db-g1-small",
+    "protected": false
+  },
+  "backup": {
+    "id": "1796463230668",
+    "instance": "skyd-db",
+    "type": "ON_DEMAND",
+    "status": "SUCCESSFUL",
+    "startTime": "2026-12-05T09:33:50.674Z",
+    "endTime": "2026-12-05T09:35:21.839Z",
+    "description": "cp3-e-before-markers-20261205"
+  }
+}
