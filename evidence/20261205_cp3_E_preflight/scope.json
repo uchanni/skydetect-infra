@@ -1,0 +1,33 @@
+{
+  "source": "skyd-db",
+  "region": "asia-northeast3",
+  "source_created_utc": "2026-12-05T07:21:13.561Z",
+  "on_demand_backups_to_create": 1,
+  "backup_description": "cp3-e-before-markers-20261205",
+  "schema": "rehearsal",
+  "table": "markers",
+  "writer": "cp3_marker_writer",
+  "reader": "probe",
+  "run_id_hex": "9fbd46ce13704202bebac1c878be47f8",
+  "committed_sequences_before_incident": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "interval_seconds": 10,
+  "transaction_to_delete": {
+    "match_run_id": "9fbd46ce13704202bebac1c878be47f8",
+    "expected_sequences": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "max_rows": 4,
+    "commits": 1
+  },
+  "post_incident_control_sequence": 5,
+  "target_seconds_before_db_predelete_utc": 1,
+  "clone_requires_separate_approval": true
+}

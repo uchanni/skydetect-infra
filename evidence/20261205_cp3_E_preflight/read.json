@@ -1,0 +1,54 @@
+{
+  "instance": {
+    "createTime": "2026-12-05T07:21:13.561Z",
+    "databaseVersion": "MYSQL_8_4",
+    "name": "skyd-db",
+    "region": "asia-northeast3",
+    "settings": {
+      "backupConfiguration": {
+        "backupRetentionSettings": {
+          "retainedBackups": 7,
+          "retentionUnit": "COUNT"
+        },
+        "backupTier": "STANDARD",
+        "binaryLogEnabled": true,
+        "enabled": true,
+        "kind": "sql#backupConfiguration",
+        "startTime": "18:00",
+        "transactionLogRetentionDays": 7,
+        "transactionalLogStorageState": "CLOUD_STORAGE"
+      },
+      "edition": "ENTERPRISE",
+      "ipConfiguration": {
+        "ipv4Enabled": false
+      },
+      "tier": "db-g1-small"
+    },
+    "state": "RUNNABLE"
+  },
+  "window": {
+    "earliestRecoveryTime": "2026-12-05T07:25:35.077Z",
+    "kind": "sql#getLatestRecoveryTime",
+    "latestRecoveryTime": "2026-12-05T09:18:13.480894590Z"
+  },
+  "backups": [
+    {
+      "endTime": "2026-12-05T07:25:35.077Z",
+      "id": "1796455521518",
+      "startTime": "2026-12-05T07:25:21.527Z",
+      "status": "SUCCESSFUL",
+      "type": "AUTOMATED",
+      "windowStartTime": "2026-12-05T07:25:21.518Z"
+    }
+  ],
+  "databases": {
+    "rehearsal": 0,
+    "skydetect": 1
+  },
+  "users": {
+    "probe": 0,
+    "cp3_marker_writer": 0
+  },
+  "start_utc": "2026-12-05T09:21:27+00:00",
+  "end_utc": "2026-12-05T09:21:28+00:00"
+}
