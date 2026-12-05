@@ -1,0 +1,27 @@
+{
+  "checked": "2026-12-05T10:44:11+00:00",
+  "original": "skyd-db",
+  "state": "RUNNABLE",
+  "created_utc": "2026-12-05T07:21:13.561Z",
+  "zone": "asia-northeast3-c",
+  "source_run_identity_matches": true,
+  "restore_clone_count": 0,
+  "active_operations": 0,
+  "retain_backups_on_delete": false,
+  "final_backup_config": null,
+  "backup_tier": "STANDARD",
+  "backups": [
+    {
+      "id": "1796463230668",
+      "type": "ON_DEMAND",
+      "status": "SUCCESSFUL",
+      "endTime": "2026-12-05T09:35:21.839Z"
+    },
+    {
+      "id": "1796455521518",
+      "type": "AUTOMATED",
+      "status": "SUCCESSFUL",
+      "endTime": "2026-12-05T07:25:35.077Z"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-05T10:44:13+00:00",
+  "zone_count": 2,
+  "cp3_zones": [
+    "skyd-cp3-googleapis",
+    "skyd-cp3-registry"
+  ],
+  "other_zone_count": 0,
+  "non_default_cp3_records": [
+    [
+      "skyd-cp3-googleapis",
+      "*.googleapis.com.",
+      "CNAME"
+    ],
+    [
+      "skyd-cp3-googleapis",
+      "private.googleapis.com.",
+      "A"
+    ],
+    [
+      "skyd-cp3-registry",
+      "*.pkg.dev.",
+      "CNAME"
+    ],
+    [
+      "skyd-cp3-registry",
+      "pkg.dev.",
+      "A"
+    ]
+  ],
+  "server_policy_count": 0,
+  "response_policy_count": 0
+}
