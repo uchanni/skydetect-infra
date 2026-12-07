@@ -14,6 +14,7 @@ resource "random_password" "operator" {
 }
 
 resource "google_sql_database_instance" "main" {
+  #checkov:skip=CKV_GCP_6:MySQL 전송 암호화는 ENCRYPTED_ONLY로 강제한다. 클라이언트 인증서 배포·교체는 후속 범위다.
   name                = "${var.name}-db"
   region              = var.region
   database_version    = "MYSQL_8_4"

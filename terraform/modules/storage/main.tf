@@ -12,12 +12,33 @@ locals {
   prefix = "${var.project_id}-${var.name}-${random_id.suffix.hex}"
 }
 
+# web 버킷은 Google 관리 키를 사용한다. 고객 관리 키의 권한·교체 운영은 후속 범위다.
+# 정적 파일의 읽기 기록은 별도 로그 저장소와 보존 정책을 정한 후 도입한다.
+#trivy:ignore:GCP-0066
+#trivy:ignore:GCP-0077
 resource "google_storage_bucket" "web" {
+  #checkov:skip=CKV_GCP_62:정적 파일의 읽기 기록은 별도 로그 저장소와 보존 정책을 정한 후 도입한다.
+  #checkov:skip=CKV_GCP_114:CDN 원본에는 프론트 배포 스크립트의 허용 목록을 통과한 정적 파일만 공개한다.
   name                        = "${local.prefix}-web"
   location                    = var.region
   uniform_bucket_level_access = true
   force_destroy               = true
   labels                      = var.labels
+
+  versioning {
+    enabled = true
+  }
+
+  # 이전 배포 파일은 7일 동안 복구할 수 있다.
+  lifecycle_rule {
+    condition {
+      days_since_noncurrent_time = 7
+      with_state                 = "ARCHIVED"
+    }
+    action {
+      type = "Delete"
+    }
+  }
 
   website {
     main_page_suffix = "index.html"
@@ -25,13 +46,21 @@ resource "google_storage_bucket" "web" {
   }
 }
 
+# 정적 웹 원본 객체의 공개 읽기를 허용한다. 버킷 주소로도 직접 읽을 수 있다.
+#trivy:ignore:GCP-0001
 resource "google_storage_bucket_iam_member" "web_public" {
+  #checkov:skip=CKV_GCP_28:정적 웹 원본에만 공개 객체 읽기를 허용한다.
   bucket = google_storage_bucket.web.name
   role   = "roles/storage.objectViewer"
   member = "allUsers"
 }
 
+# AI·클립 버킷은 Google 관리 키를 사용한다. 고객 관리 키의 권한·교체 운영은 후속 범위다.
+# 영상 읽기 추적은 후속 Data Access 감사 로그 검증 대상으로 남긴다.
+#trivy:ignore:GCP-0066
+#trivy:ignore:GCP-0077
 resource "google_storage_bucket" "private" {
+  #checkov:skip=CKV_GCP_62:영상 읽기 추적은 후속 Data Access 감사 로그 검증 대상으로 남긴다.
   for_each = toset(var.enable_camera ? ["ai", "clips"] : ["ai"])
 
   name                        = "${local.prefix}-${each.value}"
