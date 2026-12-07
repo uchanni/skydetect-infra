@@ -1,0 +1,40 @@
+name: Terraform checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  terraform-checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Install Terraform and Conftest
+        env:
+          TERRAFORM_VERSION: 1.17.3
+          TERRAFORM_SHA256: c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510
+          CONFTEST_VERSION: 0.71.1
+          CONFTEST_SHA256: c3f6b2a753bd56e377a1e51a95ae3e057f926f2e9139f7d5b5dfbbaf810f7985
+        run: |
+          set -euo pipefail
+          tool_dir=$(mktemp -d)
+          cd "$tool_dir"
+          curl -fsSL --retry 3 -o terraform.zip \
+            "https://releases.hashicorp.com/terraform/${TERRAFORM_VERSION}/terraform_${TERRAFORM_VERSION}_linux_amd64.zip"
+          curl -fsSL --retry 3 -o conftest.tar.gz \
+            "https://github.com/open-policy-agent/conftest/releases/download/v${CONFTEST_VERSION}/conftest_${CONFTEST_VERSION}_Linux_x86_64.tar.gz"
+          printf '%s  %s\n' "$TERRAFORM_SHA256" terraform.zip "$CONFTEST_SHA256" conftest.tar.gz | sha256sum -c -
+          unzip -q terraform.zip terraform
+          tar -xzf conftest.tar.gz conftest
+          echo "$tool_dir" >> "$GITHUB_PATH"
+
+      - name: Check Terraform formatting
+        run: terraform fmt -check -diff -recursive terraform
+
+      - name: Run policy controls against the saved creation plan fixture
+        run: python3 scripts/test_cp4_policy.py evidence/20261207_cp4_policy/historical.json
+
+      - name: Check the saved mock plan fixture
+        run: conftest test --policy terraform/policy evidence/20261207_cp4_policy/current-mock.json

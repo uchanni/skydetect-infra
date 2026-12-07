@@ -1,0 +1,45 @@
+[
+  {
+    "check": "install",
+    "start_kst": "2026-12-07T20:47:02+09:00",
+    "end_kst": "2026-12-07T20:47:07+09:00",
+    "exit": 0,
+    "checksums": [
+      "terraform.zip: OK",
+      "conftest.tar.gz: OK"
+    ]
+  },
+  {
+    "check": "actionlint",
+    "start_kst": "2026-12-07T20:47:08+09:00",
+    "end_kst": "2026-12-07T20:47:09+09:00",
+    "exit": 0
+  },
+  {
+    "check": "fmt",
+    "start_kst": "2026-12-07T20:47:09+09:00",
+    "end_kst": "2026-12-07T20:47:09+09:00",
+    "exit": 0
+  },
+  {
+    "check": "policy-controls",
+    "start_kst": "2026-12-07T20:47:09+09:00",
+    "end_kst": "2026-12-07T20:47:09+09:00",
+    "exit": 0,
+    "cases": 16,
+    "expected-denials": 12
+  },
+  {
+    "check": "mock",
+    "start_kst": "2026-12-07T20:47:09+09:00",
+    "end_kst": "2026-12-07T20:47:09+09:00",
+    "exit": 0,
+    "output": "8 tests, 8 passed, 0 warnings, 0 failures, 0 exceptions"
+  },
+  {
+    "check": "fmt-negative",
+    "start_kst": "2026-12-07T20:47:09+09:00",
+    "end_kst": "2026-12-07T20:47:09+09:00",
+    "exit": 3
+  }
+]
