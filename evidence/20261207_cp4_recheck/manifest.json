@@ -1,0 +1,402 @@
+{
+  "commit": "84a087ec049bd3a61ba4a4b10a7ea71cf44627dd",
+  "tree": "e9db1105ee730448516e10a90779180913e2dc9a",
+  "captured_kst": "2026-12-07T20:17:32.158+09:00",
+  "tracked_files": [
+    {
+      "path": "terraform/.terraform.lock.hcl",
+      "sha256": "1ccf69253b7fe7898cf477b5be12a749e077b8f7dd90d0248f1650e02fcea383"
+    },
+    {
+      "path": "terraform/.tflint.hcl",
+      "sha256": "352d8db8744a7eb9561812a0202cf125d88ea733fb8bb7d4f8cf76bb961fdd6e"
+    },
+    {
+      "path": "terraform/bootstrap/.terraform.lock.hcl",
+      "sha256": "7a9ab4a1618755e5bafb83042394512f22ad9e15beb6346250909cf0e3d7ba7c"
+    },
+    {
+      "path": "terraform/bootstrap/main.tf",
+      "sha256": "bb4aec65738bc1c7d8e22d8f24f5a88320fbe617357b18099295787f3d968839"
+    },
+    {
+      "path": "terraform/bootstrap/outputs.tf",
+      "sha256": "dd5565d655802f41a234ca03ae954e58eaf268cac042bbecdf0f200518252213"
+    },
+    {
+      "path": "terraform/bootstrap/terraform.tfvars.example",
+      "sha256": "15c347cc56bacf2f9c6157538abd8efa5d712f7bf1961aeb3cfd176c1a3eb543"
+    },
+    {
+      "path": "terraform/bootstrap/variables.tf",
+      "sha256": "ddbd6231223eee47a17f357f2a7f425f203125f62191f4f13655c086481985c2"
+    },
+    {
+      "path": "terraform/compute.tf",
+      "sha256": "2c4019af98f48bd743c0b212e87b806c179fae42ed3be35c76a6669a0d5c062e"
+    },
+    {
+      "path": "terraform/cp3_egress.tf",
+      "sha256": "822c7950189630e3d3ce5516e6100de4c8a9d38d78b798485a2480cbc0641d1e"
+    },
+    {
+      "path": "terraform/lb.tf",
+      "sha256": "1f804ce0f1b33f8de0d281137ae0915a29e57f405f0b32a0dce4498be6bebb36"
+    },
+    {
+      "path": "terraform/main.tf",
+      "sha256": "6ff415b081ed2f0c63fa020e08d48b86dac9aaa95a428981b5cdc7c44161ca5e"
+    },
+    {
+      "path": "terraform/modules/database/main.tf",
+      "sha256": "965670a9a3ddab3dd5bed3c71d41f199083e77268a802ca4626533f5d36b95d7"
+    },
+    {
+      "path": "terraform/modules/database/outputs.tf",
+      "sha256": "f3416909c516a77e77f4329aad8131c2ee6dd1cdbb63043a142ec8f9d739bca4"
+    },
+    {
+      "path": "terraform/modules/database/variables.tf",
+      "sha256": "95d8845fcf1577a54a7dae2a0924280b7c1ed31cf4904e585b84c81888fee82f"
+    },
+    {
+      "path": "terraform/modules/database/versions.tf",
+      "sha256": "6ac907e42fde46ae7a0fed39501d5335bc283e1600ae19eefa538d22ec5e3ed5"
+    },
+    {
+      "path": "terraform/modules/iam/main.tf",
+      "sha256": "fa7ef067a80808cc77b23742e3f7e5881b472cfdf24988d22518985ddbc7163e"
+    },
+    {
+      "path": "terraform/modules/iam/outputs.tf",
+      "sha256": "b7b6ad04cb873acb797ebbc0ce255157bf2c79b5b8af1b50c42acb463057db93"
+    },
+    {
+      "path": "terraform/modules/iam/variables.tf",
+      "sha256": "3d555edca49828b78895c6203f0a1d409acd44cbccf5a7d365b311819fc56320"
+    },
+    {
+      "path": "terraform/modules/iam/versions.tf",
+      "sha256": "6ac907e42fde46ae7a0fed39501d5335bc283e1600ae19eefa538d22ec5e3ed5"
+    },
+    {
+      "path": "terraform/modules/network/main.tf",
+      "sha256": "80b1529d46db2dde5a89e83fd5000a308e85511073d8c915cc27c98924310d2f"
+    },
+    {
+      "path": "terraform/modules/network/outputs.tf",
+      "sha256": "78679a4a4072203ffd1dccecdf62cf013f786d604c6d078c7e850108b907d93e"
+    },
+    {
+      "path": "terraform/modules/network/variables.tf",
+      "sha256": "ab8d433afd57b4b80d756463e8471756c206a87390ca8b3df9206099404ec94b"
+    },
+    {
+      "path": "terraform/modules/network/versions.tf",
+      "sha256": "6ac907e42fde46ae7a0fed39501d5335bc283e1600ae19eefa538d22ec5e3ed5"
+    },
+    {
+      "path": "terraform/modules/storage/main.tf",
+      "sha256": "35cefc5e0123555cc630c630018ba2396fa3182b00f11574321cc5b28b0ea95f"
+    },
+    {
+      "path": "terraform/modules/storage/outputs.tf",
+      "sha256": "c1d21fb9c73d4711f13bfe65f0bf05f2f7ded6b971086ff05741461f9d379261"
+    },
+    {
+      "path": "terraform/modules/storage/variables.tf",
+      "sha256": "47f1e85ee61d81f1878187b644f8f68dabe0f5f173a97e63294e492c0abfeb3e"
+    },
+    {
+      "path": "terraform/modules/storage/versions.tf",
+      "sha256": "6ac907e42fde46ae7a0fed39501d5335bc283e1600ae19eefa538d22ec5e3ed5"
+    },
+    {
+      "path": "terraform/outputs.tf",
+      "sha256": "35854600c0e7b6852aac14170060ce1f4e6de1923a0f107ea76238e37080be8e"
+    },
+    {
+      "path": "terraform/startup/ai.sh.tftpl",
+      "sha256": "239aacb79fc5a91ac1642512778df29431e8839e01e0b2cbdb8311873ba4689b"
+    },
+    {
+      "path": "terraform/startup/app.sh.tftpl",
+      "sha256": "6658e5dee5535e065cfd2dc226e9232b6d02eb518f0b60c1adda8944abfed803"
+    },
+    {
+      "path": "terraform/startup/common.sh.tftpl",
+      "sha256": "b2b9671b3c4b945dffef0b04fbe00c4b40f15415d40b7c53747df1b3fa0b9327"
+    },
+    {
+      "path": "terraform/startup/gateway.conf.tftpl",
+      "sha256": "6b26f3d2cfb2a97414518d7caf5a72399a87ffa635cf01e93da0b86fe6851f42"
+    },
+    {
+      "path": "terraform/startup/install.sh.tftpl",
+      "sha256": "53470f4b74523906ac836e5bd2129be96ca28acc182896d100ae9b7ec139a9d1"
+    },
+    {
+      "path": "terraform/terraform.tfvars.example",
+      "sha256": "8f6d03f4211ffd818436a85b77b2f0caab1a08aa6a277005b11a1bcb4a686c74"
+    },
+    {
+      "path": "terraform/tests/cp2_camera.tftest.hcl",
+      "sha256": "fdda83da7a16925b275349189b61c1772c0a7bc44897699521e28a34326ba72b"
+    },
+    {
+      "path": "terraform/tests/cp3_egress.tftest.hcl",
+      "sha256": "860e164c26b1776a942854308517bd9beed2681f2332b5a3cd51e03e38b7dcb0"
+    },
+    {
+      "path": "terraform/variables.tf",
+      "sha256": "f8f10ba299d855459510dbb097ecc00e90eb24a2a8879efab6a88c4dba1265a0"
+    },
+    {
+      "path": "terraform/versions.tf",
+      "sha256": "9b9f4136d83f2f3c7f7efdb00b3a3ed32853895292c06fae8630d90cae341268"
+    }
+  ],
+  "versions": {
+    "terraform": "{\n  \"format_version\": \"1.0\",\n  \"terraform_version\": \"1.17.3\",\n  \"platform\": \"darwin_arm64\",\n  \"provider_selections\": {},\n  \"terraform_outdated\": false\n}",
+    "tflint": "TFLint version 0.66.0\n+ ruleset.terraform (0.17.0-bundled)",
+    "trivy": "Version: 0.76.2\nCheck Bundle:\n  Digest: sha256:b591e9190cff4aa4e385b1a25bccfd9ecf178d3c77fd194e1410b7ce7e1df058\n  DownloadedAt: 2026-12-03 15:42:29.627674 +0000 UTC",
+    "checkov": "3.4.14",
+    "conftest": "Conftest: 0.71.1\nOPA: 1.21.1"
+  },
+  "tflint_google_configured": "0.32.0",
+  "platform": "macOS-26.4-arm64-arm-64bit-Mach-O",
+  "local_hosts": 1,
+  "cloud_resources_used": 0,
+  "providers": {
+    "main": {
+      "google": "7.46.2",
+      "random": "3.9.1"
+    },
+    "bootstrap": {
+      "google": "7.46.2"
+    }
+  },
+  "google_ruleset_binary_sha256": "ad46a5e7d8ab53d5d5044ad5a8247b94f3fec4039804427abc7afbdd30767129",
+  "checkov_rule_sources": {
+    "GoogleCloudSqlDatabaseRequireSsl.py": "37ca1cb3a7d556552bd897e88260c3708c5d3c39b9d461a121943293e5a66ec5",
+    "ArtifactRegsitryEncryptedWithCMK.py": "d4fd0dd1aaee2185df8e4b07ad3e227d988a37fb16dffdfacc3b61b0fa87f0f2"
+  },
+  "runs": [
+    {
+      "argv": [
+        "terraform",
+        "version",
+        "-json"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:27.602+09:00",
+      "end_kst": "2026-12-07T20:17:27.763+09:00",
+      "exit": 0,
+      "id": "version-terraform",
+      "stdout_sha256": "bcddb44986692e0870536f9c41f40e6a2f153a15e1847a0afef4c59e6ea8c411",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "tflint",
+        "--version"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:27.764+09:00",
+      "end_kst": "2026-12-07T20:17:28.493+09:00",
+      "exit": 0,
+      "id": "version-tflint",
+      "stdout_sha256": "05ba9ef372b9d081242860fd05da99a137d57673fdb4b0fd7411c351138d7803",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "trivy",
+        "--version"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:28.493+09:00",
+      "end_kst": "2026-12-07T20:17:28.553+09:00",
+      "exit": 0,
+      "id": "version-trivy",
+      "stdout_sha256": "4b0a0f38b7a2a3b2e634dd356eb838e6b69cade4777827b3762b44c29d007b9a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "checkov",
+        "--version"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:28.553+09:00",
+      "end_kst": "2026-12-07T20:17:32.138+09:00",
+      "exit": 0,
+      "id": "version-checkov",
+      "stdout_sha256": "297097526c307d71ea12afc64038069bf89ef0bbca696baced4714fa95c4cc14",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "conftest",
+        "--version"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:32.138+09:00",
+      "end_kst": "2026-12-07T20:17:32.154+09:00",
+      "exit": 0,
+      "id": "version-conftest",
+      "stdout_sha256": "2d8716e1c5b652b98989a5ee5ce12b6459c1941aa494f90bd7e89e098e41b2c2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "terraform",
+        "fmt",
+        "-check",
+        "-recursive",
+        "terraform"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:32.159+09:00",
+      "end_kst": "2026-12-07T20:17:32.192+09:00",
+      "exit": 0,
+      "id": "fmt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "terraform",
+        "init",
+        "-backend=false",
+        "-lockfile=readonly",
+        "-input=false",
+        "-no-color"
+      ],
+      "cwd": "terraform",
+      "start_kst": "2026-12-07T20:17:32.193+09:00",
+      "end_kst": "2026-12-07T20:17:32.333+09:00",
+      "exit": 0,
+      "id": "main-init",
+      "stdout_sha256": "61926897bae208ba2e4da227e64dce00b1952000a54d86ab09d0c5806d10a213",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "terraform",
+        "validate",
+        "-json"
+      ],
+      "cwd": "terraform",
+      "start_kst": "2026-12-07T20:17:32.333+09:00",
+      "end_kst": "2026-12-07T20:17:32.729+09:00",
+      "exit": 0,
+      "id": "main-validate",
+      "stdout_sha256": "4cd9eddc4d07c5aff74dadb6b3544f98186f6705ac60e0d94d545fc42b45b9b6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "terraform",
+        "init",
+        "-backend=false",
+        "-lockfile=readonly",
+        "-input=false",
+        "-no-color"
+      ],
+      "cwd": "terraform/bootstrap",
+      "start_kst": "2026-12-07T20:17:32.729+09:00",
+      "end_kst": "2026-12-07T20:17:32.835+09:00",
+      "exit": 0,
+      "id": "bootstrap-init",
+      "stdout_sha256": "33980e3b022afd52aaaead3e319114b291f6def29eba7109a95bbb3738ec2bed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "terraform",
+        "validate",
+        "-json"
+      ],
+      "cwd": "terraform/bootstrap",
+      "start_kst": "2026-12-07T20:17:32.835+09:00",
+      "end_kst": "2026-12-07T20:17:33.106+09:00",
+      "exit": 0,
+      "id": "bootstrap-validate",
+      "stdout_sha256": "4cd9eddc4d07c5aff74dadb6b3544f98186f6705ac60e0d94d545fc42b45b9b6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "terraform",
+        "test",
+        "-no-color"
+      ],
+      "cwd": "terraform",
+      "start_kst": "2026-12-07T20:17:33.106+09:00",
+      "end_kst": "2026-12-07T20:17:33.842+09:00",
+      "exit": 0,
+      "id": "mock",
+      "stdout_sha256": "f0bc42c2bd520c12c527e64a1a430999982bef45d2980b29299ebceeb6574521",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "tflint",
+        "--recursive",
+        "--config=<snapshot>/terraform/.tflint.hcl",
+        "--format=json"
+      ],
+      "cwd": "terraform",
+      "start_kst": "2026-12-07T20:17:33.879+09:00",
+      "end_kst": "2026-12-07T20:17:34.136+09:00",
+      "exit": 0,
+      "id": "tflint",
+      "stdout_sha256": "eb0c9cd9ebc8cea0750088a7780d57e38d0340be03492abf96fd262edc821b6a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "checkov",
+        "-d",
+        "terraform",
+        "--framework",
+        "terraform",
+        "--skip-download",
+        "--download-external-modules",
+        "false",
+        "--output",
+        "json"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:33.880+09:00",
+      "end_kst": "2026-12-07T20:17:35.215+09:00",
+      "exit": 1,
+      "id": "checkov",
+      "stdout_sha256": "72deb424c2751d758c5d3598a28df8b51eb0044a0b4867e12146f324c93efead",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "trivy",
+        "config",
+        "--skip-check-update",
+        "--misconfig-scanners",
+        "terraform",
+        "--include-non-failures",
+        "--format",
+        "json",
+        "--exit-code",
+        "1",
+        "terraform"
+      ],
+      "cwd": ".",
+      "start_kst": "2026-12-07T20:17:33.881+09:00",
+      "end_kst": "2026-12-07T20:17:34.437+09:00",
+      "exit": 1,
+      "id": "trivy",
+      "stdout_sha256": "42d3b5b25592d10219388f1ad1f768052a84f1cbbd57dcc35f85d6ee0849796b",
+      "stderr_sha256": "2cffa24e92b24bf69ede95e2d07b2469a874cf1e2c7b0eaa1afced76464ffe38"
+    }
+  ]
+}

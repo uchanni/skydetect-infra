@@ -1,0 +1,71 @@
+## fmt | exit 0 | .
+(stdout empty)
+(stderr empty)
+
+## main-init | exit 0 | terraform
+Initializing modules...
+- iam in modules/iam
+- network in modules/network
+- database in modules/database
+- storage in modules/storage
+
+Initializing provider plugins...
+- Reusing version 7.46.2 of hashicorp/google from the dependency lock file
+- Reusing version 3.9.1 of hashicorp/random from the dependency lock file
+- Installing hashicorp/google v7.46.2...
+- Installed hashicorp/google v7.46.2 (unauthenticated)
+- Installing hashicorp/random v3.9.1...
+- Installed hashicorp/random v3.9.1 (unauthenticated)
+
+Terraform has been successfully initialized!
+(stderr empty)
+
+## main-validate | exit 0 | terraform
+{
+  "format_version": "1.0",
+  "valid": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "diagnostics": []
+}
+(stderr empty)
+
+## bootstrap-init | exit 0 | terraform/bootstrap
+Initializing provider plugins...
+- Reusing version 7.46.2 of hashicorp/google from the dependency lock file
+- Installing hashicorp/google v7.46.2...
+- Installed hashicorp/google v7.46.2 (unauthenticated)
+
+Terraform has been successfully initialized!
+(stderr empty)
+
+## bootstrap-validate | exit 0 | terraform/bootstrap
+{
+  "format_version": "1.0",
+  "valid": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "diagnostics": []
+}
+(stderr empty)
+
+## mock | exit 0 | terraform
+tests/cp2_camera.tftest.hcl... in progress
+  run "p1_default"... pass
+  run "p2_local"... pass
+  run "p3_dual"... pass
+  run "camera_off_with_publisher"... pass
+  run "camera_on_with_publisher"... pass
+tests/cp2_camera.tftest.hcl... tearing down
+tests/cp2_camera.tftest.hcl... pass
+tests/cp3_egress.tftest.hcl... in progress
+  run "baseline"... pass
+  run "prepare"... pass
+  run "app_only"... pass
+  run "ai_only"... pass
+  run "unprepared"... pass
+tests/cp3_egress.tftest.hcl... tearing down
+tests/cp3_egress.tftest.hcl... pass
+
+Success! 10 passed, 0 failed.
+(stderr empty)

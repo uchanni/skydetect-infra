@@ -1,0 +1,118 @@
+{
+  "start_kst": "2026-12-07T20:20:48.329+09:00",
+  "end_kst": "2026-12-07T20:20:49.676+09:00",
+  "saved_plan_sha256": "8b1a269913bbe46bcfe3b7bedce696f55c471f49f0003b7f37eedb2389d97f3d",
+  "mock_filter": "tests/cp2_camera.tftest.hcl:p1_default",
+  "cases": [
+    {
+      "case": "normal",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "case": "public-ssh",
+      "exit": 1,
+      "messages": [
+        "CP4-SSH module.network.google_compute_firewall.iap_ssh"
+      ]
+    },
+    {
+      "case": "external-ip",
+      "exit": 1,
+      "messages": [
+        "CP4-IP google_compute_instance_template.service[\"app\"]"
+      ]
+    },
+    {
+      "case": "machine",
+      "exit": 1,
+      "messages": [
+        "CP4-MACHINE google_compute_instance_template.service[\"ai\"]"
+      ]
+    },
+    {
+      "case": "implicit-ingress",
+      "exit": 1,
+      "messages": [
+        "CP4-SSH module.network.google_compute_firewall.iap_ssh"
+      ]
+    },
+    {
+      "case": "missing-owner",
+      "exit": 1,
+      "messages": [
+        "CP4-LABEL google_compute_instance_template.service[\"app\"] owner"
+      ]
+    },
+    {
+      "case": "tcp-all",
+      "exit": 1,
+      "messages": [
+        "CP4-SSH module.network.google_compute_firewall.iap_ssh"
+      ]
+    },
+    {
+      "case": "range",
+      "exit": 1,
+      "messages": [
+        "CP4-SSH module.network.google_compute_firewall.iap_ssh"
+      ]
+    },
+    {
+      "case": "protocol-all",
+      "exit": 1,
+      "messages": [
+        "CP4-SSH module.network.google_compute_firewall.iap_ssh"
+      ]
+    },
+    {
+      "case": "implicit-source",
+      "exit": 1,
+      "messages": [
+        "CP4-SSH module.network.google_compute_firewall.iap_ssh"
+      ]
+    },
+    {
+      "case": "disabled-public-ssh",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "case": "egress-ssh",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "case": "udp-22",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "case": "unknown-input",
+      "exit": 1,
+      "messages": [
+        "CP4-INPUT unknown fields google_compute_instance_template.service[\"app\"]"
+      ]
+    },
+    {
+      "case": "empty-templates",
+      "exit": 1,
+      "messages": [
+        "CP4-INPUT missing app/AI template"
+      ]
+    },
+    {
+      "case": "empty-firewalls",
+      "exit": 1,
+      "messages": [
+        "CP4-INPUT missing IAP SSH firewall",
+        "CP4-INPUT missing firewall inventory"
+      ]
+    }
+  ],
+  "mock": {
+    "case": "current-mock",
+    "exit": 0,
+    "messages": []
+  }
+}

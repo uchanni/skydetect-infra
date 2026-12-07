@@ -1,0 +1,1867 @@
+{
+  "summary": {
+    "passed": 161,
+    "failed": 2,
+    "skipped": 5,
+    "parsing_errors": 0,
+    "resource_count": 74,
+    "checkov_version": "3.4.14"
+  },
+  "results": {
+    "passed_checks": [
+      {
+        "check_id": "CKV_GCP_114",
+        "check_name": "Ensure public access prevention is enforced on Cloud Storage bucket",
+        "resource": "google_storage_bucket.tfstate",
+        "file_path": "/bootstrap/main.tf",
+        "file_line_range": [
+          54,
+          74
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_29",
+        "check_name": "Ensure that Cloud Storage buckets have uniform bucket-level access enabled",
+        "resource": "google_storage_bucket.tfstate",
+        "file_path": "/bootstrap/main.tf",
+        "file_line_range": [
+          54,
+          74
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_78",
+        "check_name": "Ensure Cloud storage has versioning enabled",
+        "resource": "google_storage_bucket.tfstate",
+        "file_path": "/bootstrap/main.tf",
+        "file_line_range": [
+          54,
+          74
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_31",
+        "check_name": "Ensure that instances are not configured to use the default service account with full access to all Cloud APIs",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_36",
+        "check_name": "Ensure that IP forwarding is not enabled on Instances",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_34",
+        "check_name": "Ensure that no instance in the project overrides the project setting for enabling OSLogin(OSLogin needs to be enabled in project metadata for all instances)",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_32",
+        "check_name": "Ensure 'Block Project-wide SSH keys' is enabled for VM instances",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_30",
+        "check_name": "Ensure that instances are not configured to use the default service account",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_35",
+        "check_name": "Ensure 'Enable connecting to serial ports' is not enabled for VM Instance",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_39",
+        "check_name": "Ensure Compute instances are launched with Shielded VM enabled",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_40",
+        "check_name": "Ensure that Compute instances do not have public IP addresses",
+        "resource": "google_compute_instance_template.service[\"ai\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_31",
+        "check_name": "Ensure that instances are not configured to use the default service account with full access to all Cloud APIs",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_36",
+        "check_name": "Ensure that IP forwarding is not enabled on Instances",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_34",
+        "check_name": "Ensure that no instance in the project overrides the project setting for enabling OSLogin(OSLogin needs to be enabled in project metadata for all instances)",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_32",
+        "check_name": "Ensure 'Block Project-wide SSH keys' is enabled for VM instances",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_30",
+        "check_name": "Ensure that instances are not configured to use the default service account",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_35",
+        "check_name": "Ensure 'Enable connecting to serial ports' is not enabled for VM Instance",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_39",
+        "check_name": "Ensure Compute instances are launched with Shielded VM enabled",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_40",
+        "check_name": "Ensure that Compute instances do not have public IP addresses",
+        "resource": "google_compute_instance_template.service[\"app\"]",
+        "file_path": "/compute.tf",
+        "file_line_range": [
+          56,
+          104
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_17",
+        "check_name": "Ensure that RSASHA1 is not used for the zone-signing and key-signing keys in Cloud DNS DNSSEC",
+        "resource": "google_dns_managed_zone.cp3",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          31,
+          42
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "google_compute_firewall.cp3_allow",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          70,
+          82
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "google_compute_firewall.cp3_deny",
+        "file_path": "/cp3_egress.tf",
+        "file_line_range": [
+          84,
+          105
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_11",
+        "check_name": "Ensure that Cloud SQL database Instances are not open to the world",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_79",
+        "check_name": "Ensure SQL database is using latest Major version",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_138",
+        "check_name": "Ensure MySQL database 'skip_show_database' flag is set to 'on'",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_60",
+        "check_name": "Ensure Cloud SQL database does not have public IP",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_50",
+        "check_name": "Ensure MySQL database 'local_infile' flag is set to 'off'",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_14",
+        "check_name": "Ensure all Cloud SQL database instance have backup configuration enabled",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_41",
+        "check_name": "Ensure that IAM users are not assigned the Service Account User or Service Account Token Creator roles at project level",
+        "resource": "module.iam.google_project_iam_member.observability",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          18,
+          23
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_42",
+        "check_name": "Ensure that Service Account has no Admin privileges",
+        "resource": "module.iam.google_project_iam_member.observability",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          18,
+          23
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_49",
+        "check_name": "Ensure roles do not impersonate or manage Service Accounts used at project level",
+        "resource": "module.iam.google_project_iam_member.observability",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          18,
+          23
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_46",
+        "check_name": "Ensure Default Service account is not used at a project level",
+        "resource": "module.iam.google_project_iam_member.observability",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          18,
+          23
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_117",
+        "check_name": "Ensure basic roles are not used at project level.",
+        "resource": "module.iam.google_project_iam_member.observability",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          18,
+          23
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_101",
+        "check_name": "Ensure that Artifact Registry repositories are not anonymously or publicly accessible",
+        "resource": "module.iam.google_artifact_registry_repository_iam_member.reader[\"ai\"]",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          26,
+          33
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_101",
+        "check_name": "Ensure that Artifact Registry repositories are not anonymously or publicly accessible",
+        "resource": "module.iam.google_artifact_registry_repository_iam_member.reader[\"app\"]",
+        "file_path": "/modules/iam/main.tf",
+        "file_line_range": [
+          26,
+          33
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_74",
+        "check_name": "Ensure that private_ip_google_access is enabled for Subnet",
+        "resource": "module.network.google_compute_subnetwork.subnets",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          24,
+          39
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_26",
+        "check_name": "Ensure that VPC Flow Logs is enabled for every subnet in a VPC Network",
+        "resource": "module.network.google_compute_subnetwork.subnets",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          24,
+          39
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "module.network.google_compute_firewall.lb_to_app",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          62,
+          73
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "module.network.google_compute_firewall.hc_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          75,
+          86
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "module.network.google_compute_firewall.internal_to_ai",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          88,
+          99
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "module.network.google_compute_firewall.rtsp_publish[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          139,
+          151
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "module.network.google_compute_firewall.webrtc_media[0]",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          153,
+          169
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_130",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_88",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted mysql access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_75",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted FTP access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_135",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_133",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_134",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_77",
+        "check_name": "Ensure Google compute firewall ingress does not allow on ftp port",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_136",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_3",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted rdp access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_132",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_2",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted ssh access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_106",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_128",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_131",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_129",
+        "check_name": "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access",
+        "resource": "module.network.google_compute_firewall.iap_ssh",
+        "file_path": "/modules/network/main.tf",
+        "file_line_range": [
+          171,
+          182
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_29",
+        "check_name": "Ensure that Cloud Storage buckets have uniform bucket-level access enabled",
+        "resource": "module.storage.google_storage_bucket.web",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          19,
+          47
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_78",
+        "check_name": "Ensure Cloud storage has versioning enabled",
+        "resource": "module.storage.google_storage_bucket.web",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          19,
+          47
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_114",
+        "check_name": "Ensure public access prevention is enforced on Cloud Storage bucket",
+        "resource": "module.storage.google_storage_bucket.private",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          62,
+          97
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_29",
+        "check_name": "Ensure that Cloud Storage buckets have uniform bucket-level access enabled",
+        "resource": "module.storage.google_storage_bucket.private",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          62,
+          97
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_78",
+        "check_name": "Ensure Cloud storage has versioning enabled",
+        "resource": "module.storage.google_storage_bucket.private",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          62,
+          97
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_28",
+        "check_name": "Ensure that Cloud Storage bucket is not anonymously or publicly accessible",
+        "resource": "module.storage.google_storage_bucket_iam_member.ai_rw",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          99,
+          103
+        ],
+        "severity": null
+      }
+    ],
+    "failed_checks": [
+      {
+        "check_id": "CKV_GCP_62",
+        "check_name": "Bucket should log access",
+        "resource": "google_storage_bucket.tfstate",
+        "file_path": "/bootstrap/main.tf",
+        "file_line_range": [
+          54,
+          74
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_84",
+        "check_name": "Ensure Artifact Registry Repositories are encrypted with Customer Supplied Encryption Keys (CSEK)",
+        "resource": "google_artifact_registry_repository.images",
+        "file_path": "/bootstrap/main.tf",
+        "file_line_range": [
+          76,
+          93
+        ],
+        "severity": null
+      }
+    ],
+    "skipped_checks": [
+      {
+        "check_id": "CKV_GCP_6",
+        "check_name": "Ensure all Cloud SQL database instance requires all incoming connections to use SSL",
+        "resource": "module.database.google_sql_database_instance.main",
+        "file_path": "/modules/database/main.tf",
+        "file_line_range": [
+          16,
+          69
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_114",
+        "check_name": "Ensure public access prevention is enforced on Cloud Storage bucket",
+        "resource": "module.storage.google_storage_bucket.web",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          19,
+          47
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_62",
+        "check_name": "Bucket should log access",
+        "resource": "module.storage.google_storage_bucket.web",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          19,
+          47
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_28",
+        "check_name": "Ensure that Cloud Storage bucket is not anonymously or publicly accessible",
+        "resource": "module.storage.google_storage_bucket_iam_member.web_public",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          51,
+          56
+        ],
+        "severity": null
+      },
+      {
+        "check_id": "CKV_GCP_62",
+        "check_name": "Bucket should log access",
+        "resource": "module.storage.google_storage_bucket.private",
+        "file_path": "/modules/storage/main.tf",
+        "file_line_range": [
+          62,
+          97
+        ],
+        "severity": null
+      }
+    ],
+    "parsing_errors": []
+  }
+}

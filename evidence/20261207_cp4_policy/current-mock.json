@@ -1,0 +1,119 @@
+{
+  "templates": [
+    {
+      "address": "google_compute_instance_template.service[\"ai\"]",
+      "unknown": false,
+      "machine": "e2-standard-4",
+      "labels_present": {
+        "service": true,
+        "owner": true,
+        "env": true
+      },
+      "external_configs": [
+        0
+      ]
+    },
+    {
+      "address": "google_compute_instance_template.service[\"app\"]",
+      "unknown": false,
+      "machine": "e2-medium",
+      "labels_present": {
+        "service": true,
+        "owner": true,
+        "env": true
+      },
+      "external_configs": [
+        0
+      ]
+    }
+  ],
+  "firewalls": [
+    {
+      "address": "module.network.google_compute_firewall.hc_to_ai",
+      "unknown": false,
+      "direction": "INGRESS",
+      "disabled": null,
+      "source_ranges": [
+        {
+          "family": 4,
+          "prefix": 22
+        },
+        {
+          "family": 4,
+          "prefix": 16
+        }
+      ],
+      "has_source_selector": false,
+      "allow": [
+        {
+          "protocol": "tcp",
+          "ports": [
+            "8000"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.iap_ssh",
+      "unknown": false,
+      "direction": "INGRESS",
+      "disabled": null,
+      "source_ranges": [
+        {
+          "family": 4,
+          "prefix": 20
+        }
+      ],
+      "has_source_selector": false,
+      "allow": [
+        {
+          "protocol": "tcp",
+          "ports": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.internal_to_ai",
+      "unknown": false,
+      "direction": "INGRESS",
+      "disabled": null,
+      "source_ranges": [],
+      "has_source_selector": true,
+      "allow": [
+        {
+          "protocol": "tcp",
+          "ports": [
+            "8000"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "module.network.google_compute_firewall.lb_to_app",
+      "unknown": false,
+      "direction": "INGRESS",
+      "disabled": null,
+      "source_ranges": [
+        {
+          "family": 4,
+          "prefix": 22
+        },
+        {
+          "family": 4,
+          "prefix": 16
+        }
+      ],
+      "has_source_selector": false,
+      "allow": [
+        {
+          "protocol": "tcp",
+          "ports": [
+            "80"
+          ]
+        }
+      ]
+    }
+  ]
+}
