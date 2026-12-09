@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8599"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3392f"/></marker>
+<style>
+.t{font-size:17px;fill:#1f2a44;font-weight:700} .s{font-size:14px;fill:#3b4560} .e{font-size:13.5px;fill:#1f2a44}
+.eg{font-size:13px;fill:#5d6779} .lbl{font-size:15px;fill:#3b4f7a;font-weight:700} .num{font-size:16px;fill:#ffffff;font-weight:700}
+.er{font-size:13.5px;fill:#b3392f}
+.main{stroke:#1f2a44;stroke-width:1.8;fill:none;marker-end:url(#a)}
+.ret{stroke:#7a8599;stroke-width:1.4;fill:none;stroke-dasharray:6 4;marker-end:url(#g)}
+.bad{stroke:#b3392f;stroke-width:1.8;fill:none;marker-end:url(#r)}
+</style></defs>
+<rect width="1600" height="1010" fill="#ffffff"/>
+
+<rect x="45" y="25" width="210" height="55" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="150.0" y="53" text-anchor="middle">운영자 브라우저</text>
+<path d="M150,80 L150,990" stroke="#b9c2d3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="315" y="25" width="210" height="70" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="420.0" y="53" text-anchor="middle">외부 HTTPS LB</text>
+<text class="s" x="420.0" y="77" text-anchor="middle">CDN</text>
+<path d="M420,95 L420,990" stroke="#b9c2d3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="595" y="25" width="210" height="70" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="700.0" y="53" text-anchor="middle">앱 VM</text>
+<text class="s" x="700.0" y="77" text-anchor="middle">nginx · Spring</text>
+<path d="M700,95 L700,990" stroke="#b9c2d3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="855" y="25" width="210" height="70" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="960.0" y="53" text-anchor="middle">Cloud SQL</text>
+<text class="s" x="960.0" y="77" text-anchor="middle">사용자 · 세션</text>
+<path d="M960,95 L960,990" stroke="#b9c2d3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="1115" y="25" width="210" height="70" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1220.0" y="53" text-anchor="middle">AI VM</text>
+<text class="s" x="1220.0" y="77" text-anchor="middle">내부 LB 경유</text>
+<path d="M1220,95 L1220,990" stroke="#b9c2d3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="1365" y="25" width="210" height="70" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1470.0" y="53" text-anchor="middle">GCS ai 버킷</text>
+<text class="s" x="1470.0" y="77" text-anchor="middle">gcsfuse</text>
+<path d="M1470,95 L1470,990" stroke="#b9c2d3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="20" y="108" width="1560" height="1" fill="#dfe4ee"/>
+<circle cx="40" cy="130" r="13" fill="#1f2a44"/><text class="num" x="40" y="135.5" text-anchor="middle">1</text>
+<text class="lbl" x="62" y="135" text-anchor="start">화면 열기</text>
+<path class="main" d="M156,165 L414,165"/>
+<text class="e" x="285.0" y="157" text-anchor="middle">GET /</text>
+<path class="ret" d="M414,195 L156,195"/>
+<text class="eg" x="285.0" y="187" text-anchor="middle">정적 파일 (CDN 캐시)</text>
+<rect x="20" y="228" width="1560" height="1" fill="#dfe4ee"/>
+<circle cx="40" cy="250" r="13" fill="#1f2a44"/><text class="num" x="40" y="255.5" text-anchor="middle">2</text>
+<text class="lbl" x="62" y="255" text-anchor="start">로그인</text>
+<path class="main" d="M156,285 L414,285"/>
+<text class="e" x="285.0" y="277" text-anchor="middle">POST /api/auth/login</text>
+<path class="main" d="M426,285 L694,285"/>
+<text class="e" x="560.0" y="277" text-anchor="middle"></text>
+<path class="main" d="M706,310 L954,310"/>
+<text class="e" x="830.0" y="302" text-anchor="middle">사용자 확인, 세션 저장</text>
+<path class="ret" d="M694,340 L156,340"/>
+<text class="eg" x="425.0" y="332" text-anchor="middle">세션 쿠키 (Secure, HttpOnly)</text>
+<rect x="20" y="373" width="1560" height="1" fill="#dfe4ee"/>
+<circle cx="40" cy="395" r="13" fill="#1f2a44"/><text class="num" x="40" y="400.5" text-anchor="middle">3</text>
+<text class="lbl" x="62" y="400" text-anchor="start">영상 업로드</text>
+<path class="main" d="M156,430 L414,430"/>
+<text class="e" x="285.0" y="422" text-anchor="middle">POST /ai-minirocket/api/videos/upload</text>
+<path class="main" d="M426,430 L694,430"/>
+<text class="e" x="560.0" y="422" text-anchor="middle"></text>
+<path class="main" d="M706,455 L954,455"/>
+<text class="e" x="830.0" y="447" text-anchor="middle">세션 확인</text>
+<path class="main" d="M706,482 L1214,482"/>
+<text class="e" x="960.0" y="474" text-anchor="middle">로그인한 요청만 전달</text>
+<path class="main" d="M1226,507 L1464,507"/>
+<text class="e" x="1345.0" y="499" text-anchor="middle">원본과 1080p 변환본 저장</text>
+<path class="ret" d="M1214,537 L156,537"/>
+<text class="eg" x="685.0" y="529" text-anchor="middle">영상 ID, 해상도</text>
+<rect x="20" y="570" width="1560" height="1" fill="#dfe4ee"/>
+<circle cx="40" cy="592" r="13" fill="#1f2a44"/><text class="num" x="40" y="597.5" text-anchor="middle">4</text>
+<text class="lbl" x="62" y="597" text-anchor="start">ROI 지정과 분석</text>
+<path class="main" d="M156,627 L414,627"/>
+<text class="e" x="285.0" y="619" text-anchor="middle">POST …/api/tracks/manual (ROI)</text>
+<path class="main" d="M426,627 L694,627"/>
+<text class="e" x="560.0" y="619" text-anchor="middle"></text>
+<path class="main" d="M706,652 L954,652"/>
+<text class="e" x="830.0" y="644" text-anchor="middle">세션 확인</text>
+<path class="main" d="M706,679 L1214,679"/>
+<text class="e" x="960.0" y="671" text-anchor="middle"></text>
+<path class="main" d="M1226,704 L1464,704"/>
+<text class="e" x="1345.0" y="696" text-anchor="middle">클립 읽기</text>
+<rect x="1105.0" y="716" width="230" height="30" rx="6" fill="#fff7e0" stroke="#d4b25a"/>
+<text class="e" x="1220" y="736" text-anchor="middle">추적 · 판정 (동기, 수십 초)</text>
+<path class="main" d="M1226,772 L1464,772"/>
+<text class="e" x="1345.0" y="764" text-anchor="middle">결과 영상 쓰기</text>
+<path class="ret" d="M1214,802 L156,802"/>
+<text class="eg" x="685.0" y="794" text-anchor="middle">판정, 점수, 결과 경로</text>
+<rect x="20" y="835" width="1560" height="1" fill="#dfe4ee"/>
+<circle cx="40" cy="857" r="13" fill="#1f2a44"/><text class="num" x="40" y="862.5" text-anchor="middle">5</text>
+<text class="lbl" x="62" y="862" text-anchor="start">결과 다운로드</text>
+<path class="main" d="M156,892 L414,892"/>
+<text class="e" x="285.0" y="884" text-anchor="middle">GET …/api/files</text>
+<path class="main" d="M426,892 L694,892"/>
+<text class="e" x="560.0" y="884" text-anchor="middle"></text>
+<path class="main" d="M706,892 L1214,892"/>
+<text class="e" x="960.0" y="884" text-anchor="middle">세션 확인 후 전달</text>
+<path class="main" d="M1226,917 L1464,917"/>
+<text class="e" x="1345.0" y="909" text-anchor="middle">결과 읽기 (업로드와 다른 VM이어도 같다)</text>
+<path class="ret" d="M1214,947 L156,947"/>
+<text class="eg" x="685.0" y="939" text-anchor="middle">결과 영상 (no-store, CDN 미사용)</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 670" width="1600" height="670" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8599"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3392f"/></marker>
+<style>
+.t{font-size:17px;fill:#1f2a44;font-weight:700} .s{font-size:14px;fill:#3b4560} .e{font-size:13.5px;fill:#1f2a44}
+.eg{font-size:13px;fill:#5d6779} .lbl{font-size:15px;fill:#3b4f7a;font-weight:700} .num{font-size:16px;fill:#ffffff;font-weight:700}
+.er{font-size:13.5px;fill:#b3392f}
+.main{stroke:#1f2a44;stroke-width:1.8;fill:none;marker-end:url(#a)}
+.ret{stroke:#7a8599;stroke-width:1.4;fill:none;stroke-dasharray:6 4;marker-end:url(#g)}
+.bad{stroke:#b3392f;stroke-width:1.8;fill:none;marker-end:url(#r)}
+</style></defs>
+<rect width="1600" height="670" fill="#ffffff"/>
+
+<text class="lbl" x="280" y="48" text-anchor="middle">① 익명 분석 요청 (SEC2)</text>
+<text class="lbl" x="800" y="48" text-anchor="middle">② 비밀값 커밋 (SEC4)</text>
+<text class="lbl" x="1320" y="48" text-anchor="middle">③ 허용하지 않은 외부 통신</text>
+<rect x="70.0" y="70" width="420" height="60" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="280.0" y="98" text-anchor="middle">브라우저가 /ai 경로로 요청</text>
+<rect x="70.0" y="166" width="420" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="280.0" y="194" text-anchor="middle">앱 VM의 nginx가 세션 확인</text>
+<text class="s" x="280.0" y="218" text-anchor="middle">auth_request → Spring 세션 조회</text>
+<path class="main" d="M280,132 L280,164"/>
+<path class="main" d="M280,250 L280,270 L170.0,270 L170.0,296"/>
+<path class="bad" d="M280,250 L280,270 L390.0,270 L390.0,296"/>
+<rect x="70.0" y="298" width="200" height="82" rx="8" fill="#e8f3ec" stroke="#2f7a4b" stroke-width="1.4"/>
+<text class="e" x="170.0" y="326" text-anchor="middle">로그인 세션 있음</text>
+<text class="s" x="170.0" y="350" text-anchor="middle">AI 서버로 전달</text>
+<rect x="290.0" y="298" width="200" height="82" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="e" x="390.0" y="326" text-anchor="middle">세션 없음</text>
+<text class="s" x="390.0" y="350" text-anchor="middle">401로 거부</text>
+<rect x="590.0" y="70" width="420" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="800.0" y="98" text-anchor="middle">커밋 직전 훅이 gitleaks 검사</text>
+<text class="s" x="800.0" y="122" text-anchor="middle">스테이징된 변경만 검사</text>
+<rect x="590.0" y="188" width="420" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="800.0" y="216" text-anchor="middle">푸시할 때 CI가 전체 이력 검사</text>
+<text class="s" x="800.0" y="240" text-anchor="middle">훅을 건너뛴 커밋도 잡는다</text>
+<path class="main" d="M800,154 L800,186"/>
+<path class="main" d="M800,272 L800,292 L690.0,292 L690.0,318"/>
+<path class="bad" d="M800,272 L800,292 L910.0,292 L910.0,318"/>
+<rect x="590.0" y="320" width="200" height="82" rx="8" fill="#e8f3ec" stroke="#2f7a4b" stroke-width="1.4"/>
+<text class="e" x="690.0" y="348" text-anchor="middle">탐지 0건</text>
+<text class="s" x="690.0" y="372" text-anchor="middle">커밋·푸시 진행</text>
+<rect x="810.0" y="320" width="200" height="82" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="e" x="910.0" y="348" text-anchor="middle">탐지됨</text>
+<text class="s" x="910.0" y="372" text-anchor="middle">커밋 거절, CI 실패</text>
+<rect x="590" y="438" width="420" height="82" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="t" x="800.0" y="466" text-anchor="middle">이미 푸시된 값이면</text>
+<text class="s" x="800.0" y="490" text-anchor="middle">발급처에서 폐기·재발급 → 이력 정리</text>
+<path class="bad" d="M910,404 L910,436"/>
+<rect x="1110.0" y="70" width="420" height="60" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1320.0" y="98" text-anchor="middle">VM에서 외부로 나가는 연결</text>
+<rect x="1110.0" y="166" width="420" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1320.0" y="194" text-anchor="middle">허용 규칙 (우선순위 800)</text>
+<text class="s" x="1320.0" y="218" text-anchor="middle">Google API, 레지스트리, DB, 내부 AI LB</text>
+<path class="main" d="M1320,132 L1320,164"/>
+<path class="main" d="M1320,250 L1320,270 L1210.0,270 L1210.0,296"/>
+<path class="bad" d="M1320,250 L1320,270 L1430.0,270 L1430.0,296"/>
+<rect x="1110.0" y="298" width="200" height="82" rx="8" fill="#e8f3ec" stroke="#2f7a4b" stroke-width="1.4"/>
+<text class="e" x="1210.0" y="326" text-anchor="middle">허용 목록에 있음</text>
+<text class="s" x="1210.0" y="350" text-anchor="middle">통과</text>
+<rect x="1330.0" y="298" width="200" height="82" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="e" x="1430.0" y="326" text-anchor="middle">그 밖의 주소</text>
+<text class="s" x="1430.0" y="350" text-anchor="middle">거부 규칙(1000)이 차단</text>
+<rect x="1110" y="416" width="420" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1320.0" y="444" text-anchor="middle">거부 로그로 시도 확인</text>
+<text class="s" x="1320.0" y="468" text-anchor="middle">VM, 시각, 출발 포트를 요청과 대조</text>
+<path class="bad" d="M1430,382 L1430,414"/>
+<rect x="1110" y="534" width="420" height="104" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="t" x="1320.0" y="562" text-anchor="middle">부작용: 새 VM의 패키지 설치도 막힌다</text>
+<text class="s" x="1320.0" y="586" text-anchor="middle">자동 복구로 만든 VM이 서비스를 못 띄움</text>
+<text class="s" x="1320.0" y="607" text-anchor="middle">그래서 차단 규칙은 기본값에서 끔 (6.2절)</text>
+<path class="bad" d="M1320,500 L1320,532"/>
+</svg>

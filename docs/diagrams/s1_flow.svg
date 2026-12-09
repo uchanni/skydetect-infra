@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8599"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3392f"/></marker>
+<style>
+.t{font-size:17px;fill:#1f2a44;font-weight:700} .s{font-size:14px;fill:#3b4560} .e{font-size:13.5px;fill:#1f2a44}
+.eg{font-size:13px;fill:#5d6779} .lbl{font-size:15px;fill:#3b4f7a;font-weight:700} .num{font-size:16px;fill:#ffffff;font-weight:700}
+.er{font-size:13.5px;fill:#b3392f}
+.main{stroke:#1f2a44;stroke-width:1.8;fill:none;marker-end:url(#a)}
+.ret{stroke:#7a8599;stroke-width:1.4;fill:none;stroke-dasharray:6 4;marker-end:url(#g)}
+.bad{stroke:#b3392f;stroke-width:1.8;fill:none;marker-end:url(#r)}
+</style></defs>
+<rect width="1600" height="760" fill="#ffffff"/>
+
+<rect x="600" y="30" width="400" height="70" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="t" x="800.0" y="58" text-anchor="middle">장애: AI VM 한 대의 컨테이너가 멈춘다</text>
+<text class="s" x="800.0" y="82" text-anchor="middle">다른 존의 AI VM은 정상</text>
+<text class="lbl" x="135" y="160" text-anchor="start">요청 경로 (트래픽용 헬스 체크)</text>
+<text class="lbl" x="1465" y="160" text-anchor="end">복구 경로 (복구용 헬스 체크)</text>
+<rect x="130" y="175" width="400" height="60" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="330.0" y="203" text-anchor="middle">5초 간격 검사가 연속 2회 실패</text>
+<rect x="130" y="275" width="400" height="60" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="330.0" y="303" text-anchor="middle">내부 LB가 해당 VM을 요청 대상에서 뺀다</text>
+<rect x="130" y="375" width="400" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="330.0" y="403" text-anchor="middle">새 분석 요청은 남은 AI VM이 처리한다</text>
+<text class="s" x="330.0" y="427" text-anchor="middle">운영자는 같은 주소로 계속 제출</text>
+<path class="main" d="M330,237 L330,273"/>
+<path class="main" d="M330,337 L330,373"/>
+<rect x="1070" y="175" width="400" height="60" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1270.0" y="203" text-anchor="middle">10초 간격 검사가 연속 6회 실패</text>
+<rect x="1070" y="275" width="400" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1270.0" y="303" text-anchor="middle">MIG가 같은 VM을 다시 시작한다</text>
+<text class="s" x="1270.0" y="327" text-anchor="middle">목표 대수 2는 그대로</text>
+<rect x="1070" y="397" width="400" height="82" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1270.0" y="425" text-anchor="middle">기동 스크립트 실행</text>
+<text class="s" x="1270.0" y="449" text-anchor="middle">컨테이너 기동, gcsfuse 마운트</text>
+<rect x="1070" y="519" width="400" height="60" rx="8" fill="#eef2fa" stroke="#3b4f7a" stroke-width="1.4"/>
+<text class="t" x="1270.0" y="547" text-anchor="middle">헬스 체크 통과, 정상 2대로 회복</text>
+<path class="main" d="M1270,237 L1270,273"/>
+<path class="main" d="M1270,359 L1270,395"/>
+<path class="main" d="M1270,481 L1270,517"/>
+<path class="main" d="M700,100 L700,120 L480,120 L480,173"/>
+<path class="main" d="M900,100 L900,120 L1120,120 L1120,173"/>
+<rect x="640" y="190" width="320" height="82" rx="8" fill="#fbe9e7" stroke="#b3392f" stroke-width="1.4"/>
+<text class="t" x="800.0" y="218" text-anchor="middle">처리 중이던 요청은 실패</text>
+<text class="s" x="800.0" y="242" text-anchor="middle">운영자가 같은 클립을 다시 제출</text>
+<path class="bad" d="M800,100 L800,188"/>
+<path d="M80,690 L1520,690" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="140" cy="690" r="6" fill="#1f2a44"/>
+<text class="e" x="140" y="720" text-anchor="middle">장애 주입</text>
+<circle cx="420" cy="690" r="6" fill="#1f2a44"/>
+<text class="e" x="420" y="720" text-anchor="middle">첫 오류 응답</text>
+<circle cx="700" cy="690" r="6" fill="#1f2a44"/>
+<text class="e" x="700" y="720" text-anchor="middle">LB의 비정상 판정</text>
+<circle cx="980" cy="690" r="6" fill="#1f2a44"/>
+<text class="e" x="980" y="720" text-anchor="middle">새 요청 다시 성공</text>
+<circle cx="1300" cy="690" r="6" fill="#1f2a44"/>
+<text class="e" x="1300" y="720" text-anchor="middle">정상 2대 회복</text>
+<text class="lbl" x="80" y="668" text-anchor="start">S1에서 초 단위로 기록하는 시각</text>
+</svg>
