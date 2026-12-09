@@ -44,6 +44,10 @@ docs/                 보고서, 구성도
 reviews/, handoff/    검토 기록과 작업 인계
 ```
 
+## 애플리케이션 소스
+
+SkyDetect 애플리케이션 소스는 이 저장소에 넣지 않았다. 백엔드와 프론트엔드 저장소에는 라이선스가 없어 복사·재배포할 권한이 없고, 팀 공동 작업물이기 때문이다. 공개된 팀 저장소 세 곳의 커밋 SHA를 `app/sources.lock`에 고정하고, 바꾼 부분만 `app/patches/`에 패치로 두었다. `scripts/build_images.sh`가 고정 커밋을 받아 패치를 적용해 이미지를 만든다. 출처와 라이선스는 [THIRD_PARTY.md](THIRD_PARTY.md)에 있다.
+
 ## 실행 방법
 
 필요한 것: GCP 프로젝트와 결제 계정, gcloud, Terraform 1.6 이상, Docker buildx, Node.js(화면 빌드).
