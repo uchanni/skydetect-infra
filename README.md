@@ -37,7 +37,7 @@ terraform/bootstrap/  state 버킷, 이미지 저장소, 예산 알림
 terraform/startup/    VM 시작 스크립트, nginx 게이트웨이 설정
 terraform/policy/     Conftest 정책 (공개 SSH, 외부 IP, 머신 유형, 라벨)
 app/                  팀 저장소 고정 커밋(sources.lock)과 본인 패치
-scripts/              이미지 빌드, 화면 배포, pre-commit 훅, 정책 입력 생성
+scripts/              이미지 빌드, 화면 배포, pre-commit 훅, 정책 입력 생성, 증빙 그래프, 보고서 PDF
 tests/                기능·부하·복원·시나리오 측정 스크립트
 evidence/             측정 증빙 (IP·계정 마스킹)
 docs/                 보고서, 구성도

@@ -38,6 +38,7 @@
 | 구성 전환 (적용한 plan 요약과 시각) | `evidence/20261205_cp2_batch/P1/`~`P4/` |
 | 감사 로그와 Flow Logs | `evidence/20261205_cp2_logs/` |
 | 측정 스크립트 | `tests/cp2_http.py` |
+| 요청 결과와 정상 서버 수 그래프 (보고서 그림 9) | `docs/figures/s1_timeline.png`, `scripts/plot_evidence.py` |
 
 ## 포스트모템 요약
 

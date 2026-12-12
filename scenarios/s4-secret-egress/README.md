@@ -35,6 +35,7 @@
 | 허용 경로 준비 (사설 DNS, 허용 규칙) | `evidence/20261205_cp3_B/` |
 | 외부 통신 차단과 거부 로그 | `evidence/20261205_cp3_C_egress/` |
 | 차단 상태에서 VM 재생성 | `evidence/20261205_cp3_C_recreate/` |
+| 재생성 중 요청 처리와 VM 상태 그래프 (보고서 그림 10) | `docs/figures/s4_recreate_timeline.png`, `scripts/plot_evidence.py` |
 | 차단 해제와 복귀 | `evidence/20261205_cp3_C_rollback/`, `evidence/20261205_cp3_C_service/` |
 | Terraform 변수와 규칙 | `terraform/cp3_egress.tf` |
 
