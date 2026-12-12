@@ -39,6 +39,7 @@
 | 감사 로그와 Flow Logs | `evidence/20261205_cp2_logs/` |
 | 측정 스크립트 | `tests/cp2_http.py` |
 | 요청 결과와 정상 서버 수 그래프 (보고서 그림 9) | `docs/figures/s1_timeline.png`, `scripts/plot_evidence.py` |
+| 자동 복구 감사 로그 콘솔 캡처 (보고서 부록 그림 B-2) | `docs/figures/console_s1_repair.png`, `evidence/20261212_console/` |
 
 ## 포스트모템 요약
 

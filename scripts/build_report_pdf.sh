@@ -85,7 +85,7 @@ python3 -I - "$work/report.html" <<'PY'
 import re, sys
 p = sys.argv[1]
 s = open(p, encoding="utf-8").read()
-s = re.sub(r'<p>(그림 \d+\.)', r'<p class="fig">\1', s)
+s = re.sub(r'<p>(그림 (?:[A-Z]-)?\d+\.)', r'<p class="fig">\1', s)
 s = re.sub(r'<p>(표 \d+\.)', r'<p class="tab">\1', s)
 s = re.sub(r'<p>(\* |\\\* )', r'<p class="note">\1', s)
 s = re.sub(r'<p>(\[\d+\] )', r'<p class="ref">\1', s)

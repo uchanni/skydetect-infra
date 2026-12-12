@@ -36,6 +36,8 @@
 | 외부 통신 차단과 거부 로그 | `evidence/20261205_cp3_C_egress/` |
 | 차단 상태에서 VM 재생성 | `evidence/20261205_cp3_C_recreate/` |
 | 재생성 중 요청 처리와 VM 상태 그래프 (보고서 그림 10) | `docs/figures/s4_recreate_timeline.png`, `scripts/plot_evidence.py` |
+| 외부 통신 거부 로그 콘솔 캡처 (보고서 부록 그림 B-3) | `docs/figures/console_s4_denied.png`, `evidence/20261212_console/` |
+| 재생성 감사 로그 콘솔 캡처 (보고서 부록 그림 B-4) | `docs/figures/console_s4_recreate.png`, `evidence/20261212_console/` |
 | 차단 해제와 복귀 | `evidence/20261205_cp3_C_rollback/`, `evidence/20261205_cp3_C_service/` |
 | Terraform 변수와 규칙 | `terraform/cp3_egress.tf` |
 
